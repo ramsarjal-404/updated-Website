@@ -1,0 +1,95 @@
+/* Resource library pages (eBooks, Whitepapers, Research, Datasheets, Policy templates): the Library shelf.
+   Hero, a featured book, a sticky bar of topic tabs and search, and a grid of paperbacks (assets/books3.css). */
+.lib-hero{padding-block:calc(var(--header-h) + 40px + env(safe-area-inset-top,0px)) 8px}
+.lib-crumb{display:flex; flex-wrap:wrap; gap:6px; font-size:13.5px; color:var(--muted); margin:0 0 18px}
+.lib-crumb a{color:var(--brand); font-weight:600; text-decoration:none}
+.lib-crumb a:hover{text-decoration:underline}
+.lib-hero h1{font-size:var(--fs-h1); line-height:var(--lh-h1); letter-spacing:-.035em; font-weight:800; margin:10px 0 14px}
+.lib-lede{font-size:var(--fs-intro); line-height:var(--lh-body); color:var(--fg); max-width:40em; margin:0;font-weight:400}
+.lib{padding-block:clamp(24px,4vh,40px) clamp(72px,11vh,120px)}
+.lib a{color:inherit; text-decoration:none}
+/* featured */
+.lib-feat{display:grid; grid-template-columns:minmax(200px,300px) minmax(0,1fr); gap:clamp(24px,4vw,48px); align-items:center; padding:clamp(18px,2.4vw,28px); border-radius:24px; background:#F8FAFC; border:1px solid #D9E2EC; margin-bottom:28px}
+.lib-feat > div{min-width:0}
+.lib-feat h2{font-size:clamp(1.4rem,1.05rem + 1.2vw,2rem); line-height:1.22; letter-spacing:-.015em; margin:6px 0 18px; max-width:24em}
+.lib-new{display:inline-flex; font-size:12px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; background:#C9221B; color:#fff; border-radius:50px; padding:3px 10px}
+.lib-feat.solo{grid-template-columns:minmax(220px,340px) minmax(0,1fr)}
+/* the bar: topics + search */
+.lib-bar{position:sticky; top:calc(var(--header-h) + 6px); z-index:5; display:flex; gap:14px; justify-content:space-between; align-items:center; flex-wrap:wrap; padding:8px 0; margin-bottom:6px}
+/* topic tabs: a sliding segment. One white track; a navy pill (.ind) slides to the picked topic (moved by assets/library.js). */
+.lib-tabs{position:relative; display:inline-flex; flex-wrap:nowrap; gap:2px; max-width:100%; min-width:0; overflow-x:auto; scrollbar-width:none; padding:5px; background:#fff; border:1px solid #D9E2EC; border-radius:50px; box-shadow:0 10px 24px -18px rgba(16,36,71,.35)}
+.lib-tabs::-webkit-scrollbar{display:none}
+.lib-tabs .ind{position:absolute; top:5px; bottom:5px; left:0; width:0; border-radius:50px; background:#102447; z-index:0; transition:transform .5s cubic-bezier(.16,1,.3,1), width .5s cubic-bezier(.16,1,.3,1)}
+.lib-tabs button{position:relative; z-index:1; display:inline-flex; align-items:center; gap:6px; white-space:nowrap; border:0; cursor:pointer; font:700 14px "Open Sans",sans-serif; color:#334155; background:none; border-radius:50px; padding:10px 16px; transition:color .3s}
+.lib-tabs button em{font-style:normal; font-weight:800; font-size:12px; color:#627188; transition:color .3s}
+.lib-tabs button:hover{color:#1C4599}
+.lib-tabs button[aria-pressed="true"]{color:#fff}
+.lib-tabs button[aria-pressed="true"] em{color:#A6D9F5}
+.lib-tabs button:focus-visible{outline:2px solid #1C4599; outline-offset:-2px}
+@media (prefers-reduced-motion: reduce){ .lib-tabs .ind{transition:none} }
+.lib-srch{display:flex; align-items:center; gap:8px; height:50px; padding:0 18px; border-radius:50px; background:#fff; border:1px solid #D9E2EC; box-shadow:0 10px 24px -18px rgba(16,36,71,.35); min-width:min(260px,100%)}
+.lib-srch:focus-within{border-color:#1C4599; box-shadow:0 0 0 3px rgba(28,69,153,.12)}
+.lib-srch svg{width:17px; height:17px; fill:none; stroke:#627188; stroke-width:2; stroke-linecap:round; flex:none}
+.lib-srch input{border:0; outline:0; background:none; font:600 14px "Open Sans",sans-serif; color:#102447; width:100%; min-width:0}
+.lib-count{font-size:13px; font-weight:700; color:#627188; margin:12px 0 18px}
+.lib-empty{padding:40px 0; text-align:center; color:#627188; font-weight:600}
+/* the grid */
+.lib-grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:36px 26px}
+.lib-it{display:block; animation:libIn .45s cubic-bezier(.16,1,.3,1) backwards}
+.lib-it[hidden]{display:none}
+@keyframes libIn{from{opacity:0; transform:translateY(10px)}}
+.lib-tt{margin:14px 0 2px; font-size:12px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:#1C4599}
+.lib-bt{margin:2px 0 10px; font-size:15px; font-weight:700; line-height:1.35; color:#102447}
+.lib-rm{display:inline-flex; align-items:center; gap:8px; font-size:13.5px; font-weight:800; color:#1C4599}
+.lib-rm i{position:relative; width:26px; height:12px; display:inline-block}
+.lib-rm i::before{content:""; position:absolute; left:0; right:1px; top:50%; height:2px; margin-top:-1px; background:currentColor; transform:scaleX(.4); transform-origin:right; transition:transform .45s cubic-bezier(.16,1,.3,1)}
+.lib-rm i::after{content:""; position:absolute; right:1px; top:50%; width:7px; height:7px; margin-top:-4px; border-top:2px solid currentColor; border-right:2px solid currentColor; transform:rotate(45deg)}
+a:hover .lib-rm i::before,a:focus-visible .lib-rm i::before{transform:scaleX(1)}
+.lib-it:focus-visible,.lib-feat:focus-visible{outline:2px solid #1C4599; outline-offset:6px; border-radius:18px}
+.lib-grid.few{grid-template-columns:repeat(auto-fill,minmax(240px,300px))}
+@media (prefers-reduced-motion: reduce){ .lib-it{animation:none} }
+@media (max-width:640px){
+  .lib-feat,.lib-feat.solo{grid-template-columns:1fr}
+  .lib-feat .b3{max-width:260px}
+  .lib-bar{position:static}
+  .lib-srch{flex:1 1 100%}
+  .lib-grid{grid-template-columns:repeat(2,minmax(0,1fr)); gap:26px 14px}
+  .lib-bt{font-size:13.5px}
+}
+/* keep tabs and search on one row on wider screens: the tab track scrolls inside itself instead of wrapping */
+@media (min-width:641px){
+  .lib-bar{flex-wrap:nowrap}
+  .lib-bar .lib-tabs{flex:0 1 auto}
+  .lib-bar .lib-srch{flex:0 0 auto; min-width:240px}
+}
+
+/* datasheet cards with their own marks (tools/datasheet_marks.py): a source's logo, a framework's seal, a product's console icon */
+.ds-sec{--dc:#1C4599; --dt:#E8EFFC} .ds-comp{--dc:#11634B; --dt:#E4F4EC} .ds-src{--dc:#0E5E8A; --dt:#E5F2FA}
+.ds-mgmt{--dc:#5B3AA0; --dt:#EFEAFB} .ds-rb{--dc:#A3460B; --dt:#FCEEDF}
+.lib-sp[class*="ds-"] .lib-tt{color:var(--dc)}
+.lib-sp[class*="ds-"] .lib-rm{color:var(--dc)}
+.lib-sp .lib-bt small{display:block; margin-bottom:1px; font-size:12px; font-weight:600; color:#5B6B82}
+.ri-ic.dsm{display:grid; place-items:center; transition:transform .35s cubic-bezier(.3,1.5,.5,1)}
+.lib-sp .ri-ic.dsm-logo, .lib-feat .ri-ic.dsm-logo{background:#fff; box-shadow:inset 0 0 0 1px #D9E2EC}
+.ri-ic.dsm-logo img{width:56%; height:56%; object-fit:contain}
+.lib-sp .ri-ic.dsm-gl{background:var(--dt); color:var(--dc)}
+.lib-sp .ri-ic.dsm-gl > svg{width:50%; height:50%}
+.lib-sp .ri-ic.dsm-seal{background:var(--dt); color:var(--dc); box-shadow:inset 0 0 0 1.5px color-mix(in srgb, var(--dc) 28%, transparent);
+  display:flex; flex-direction:column; justify-content:center; align-items:center; line-height:1; text-align:center}
+.ri-ic.dsm-seal b{font-size:12.5px; font-weight:800; letter-spacing:-.01em}
+.ri-ic.dsm-seal b + b{margin-top:2px; font-size:10.5px}
+.lib-sp .ri-lab{padding:4px 7px; border:1px solid #D9E2EC; border-radius:6px; background:#fff; font-size:10.5px; letter-spacing:.1em}
+a.lib-sp:hover .ri-ic.dsm, a.lib-sp:focus-visible .ri-ic.dsm{transform:translateY(-3px) rotate(-3deg)}
+.lib-feat .ri-ic.dsm-logo img{width:46%; height:46%}
+@media (prefers-reduced-motion: reduce){ .ri-ic.dsm{transition:none} a.lib-sp:hover .ri-ic.dsm{transform:none} }
+
+/* whitepaper topics (tools/whitepaper_marks.py) share the datasheet marks */
+.ds-ad{--dc:#1C4599; --dt:#E8EFFC} .ds-ciso{--dc:#5B3AA0; --dt:#EFEAFB} .ds-atk{--dc:#B42318; --dt:#FDECEA}
+.ds-data{--dc:#0E5E8A; --dt:#E5F2FA} .ds-ind{--dc:#A3460B; --dt:#FCEEDF}
+.ri-ic.dsm-num b{font-size:22px; letter-spacing:-.03em}
+.lib-feat[class*="ds-"] .lib-tt, .lib-feat[class*="ds-"] .lib-rm{color:var(--dc)}
+.lib-feat .ri-ic.dsm-gl{background:var(--dt); color:var(--dc)}
+.lib-feat .ri-ic.dsm-gl > svg{width:46%; height:46%}
+.lib-feat .ri-ic.dsm-seal{background:var(--dt); color:var(--dc); box-shadow:inset 0 0 0 2px color-mix(in srgb, var(--dc) 28%, transparent);
+  display:flex; flex-direction:column; justify-content:center; align-items:center; line-height:1}
+.lib-feat .ri-ic.dsm-seal b{font-size:clamp(20px, 7cqw, 30px)}

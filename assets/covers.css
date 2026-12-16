@@ -1,0 +1,120 @@
+/* Blog, Cyber Learning and News covers, drawn in code (tools/covers.py, scenes in tools/cover_art.py).
+   Radar (threat posts) and Blueprint (everything else) share the drawing classes below; each sets its own colours. */
+.lcv{position:relative; isolation:isolate; overflow:hidden; aspect-ratio:12/5; container-type:inline-size; font-family:var(--font); color:#fff; background:#0A1959; text-align:left}
+.lcv p{margin:0}
+.lcv-copy{position:absolute; z-index:2; left:5.5cqi; top:0; bottom:0; width:48%; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; gap:1.5cqi; padding:9cqi 0 4cqi}
+.lcv-copy .lcv-logo{position:absolute; top:4.2cqi; left:0}
+.lcv-logo{display:inline-flex; align-items:center; gap:.8cqi; font:700 1.8cqi/1 var(--font); letter-spacing:-.01em; color:#fff}
+.lcv-mk{width:2.3cqi; height:2.3cqi; fill:currentColor}
+.lcv-chip{display:inline-flex; align-items:center; gap:.7cqi; padding:.6cqi 1.3cqi; border-radius:99px; background:rgba(255,255,255,.13); font:800 1.05cqi/1 var(--font); letter-spacing:.13em; text-transform:uppercase; color:#fff}
+.lcv-chip i{width:.8cqi; height:.8cqi; border-radius:50%; background:var(--hot)}
+.lcv-t{font:800 4.3cqi/1.08 Archivo, var(--font); letter-spacing:-.025em; text-wrap:balance; color:#fff;
+  display:-webkit-box; -webkit-line-clamp:4; -webkit-box-orient:vertical; overflow:hidden}
+.lcv-t.xl{font-size:4.8cqi} .lcv-t.l{font-size:4.2cqi} .lcv-t.m{font-size:3.5cqi} .lcv-t.s{font-size:3cqi}
+.lcv-m{font:600 1.3cqi/1.3 var(--font); color:rgba(255,255,255,.72)}
+.lcv-art{position:absolute; z-index:1; right:2cqi; top:50%; width:47cqi; height:auto; transform:translateY(-50%); overflow:visible}
+/* the same layout drawn again is seen from another angle */
+.lcv-art.m1{transform:translateY(-50%) perspective(90cqi) rotateY(-24deg) rotateX(10deg) scale(.94)}
+.lcv-art.m2{transform:translateY(-50%) perspective(90cqi) rotateY(22deg) rotateX(-9deg) scale(.92)}
+
+/* the two looks */
+.lcv--radar{--ln:rgba(143,198,236,.5); --lnf:rgba(143,198,236,.2); --ndf:rgba(57,135,255,.12); --nds:rgba(143,198,236,.55); --stf:rgba(57,135,255,.24); --sts:#8FC6EC;
+  --hot:#FF5A4E; --hotf:rgba(255,90,78,.2); --hotic:#FFB4AD; --hottx:#FF8A80; --glow:rgba(255,90,78,.75); --ic:#BFE0FF; --tx:rgba(143,198,236,.85);
+  --ring:rgba(143,198,236,.3); --axis:rgba(143,198,236,.16); --blip:#8FC6EC; --wedge:#3987FF; background:#050C2E}
+.lcv--radar .lcv-bg{position:absolute; inset:0; z-index:-1; background:radial-gradient(44cqi 38cqi at 76% 50%, #102A7A, transparent 70%), #050C2E}
+.lcv--radar .lcv-bg::after{content:""; position:absolute; inset:0; background-image:radial-gradient(rgba(143,198,236,.16) 1px,transparent 1.3px); background-size:2.4cqi 2.4cqi;
+  -webkit-mask-image:linear-gradient(90deg,transparent 35%,#000 85%); mask-image:linear-gradient(90deg,transparent 35%,#000 85%)}
+.lcv--bp{--ln:rgba(255,255,255,.72); --lnf:rgba(255,255,255,.28); --ndf:rgba(255,255,255,.06); --nds:rgba(255,255,255,.8); --stf:rgba(255,255,255,.13); --sts:#fff;
+  --hot:#A6F0FF; --hotf:rgba(166,240,255,.16); --hotic:#E0FBFF; --hottx:#C9F7FF; --glow:rgba(166,240,255,.55); --ic:#fff; --tx:rgba(255,255,255,.78);
+  --ring:rgba(255,255,255,.32); --axis:rgba(255,255,255,.14); --blip:#fff; --wedge:#fff; background:#1A43A0}
+.lcv--bp .lcv-bg{position:absolute; inset:0; z-index:-1; background-color:#1A43A0;
+  background-image:radial-gradient(50cqi 40cqi at 78% 50%, rgba(57,135,255,.35), transparent 70%),
+    linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px),
+    linear-gradient(rgba(255,255,255,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.13) 1px,transparent 1px);
+  background-size:100% 100%,2cqi 2cqi,2cqi 2cqi,10cqi 10cqi,10cqi 10cqi}
+.lcv--bp .lcv-chip{background:transparent; box-shadow:inset 0 0 0 1px rgba(255,255,255,.45); font-family:var(--mono); letter-spacing:.08em}
+
+/* drawing classes */
+.lcv-art .k-ln{fill:none; stroke:var(--ln); stroke-width:1.3; stroke-linecap:round; stroke-linejoin:round}
+.lcv-art .k-ln.faint{stroke:var(--lnf)}
+.lcv-art .k-ln.hot{stroke:var(--hot)}
+.lcv-art .k-ln.thick{stroke-width:2.4}
+.lcv-art .k-flow{stroke-dasharray:5 6; animation:lcv-flow 1.4s linear infinite}
+.lcv-art .k-nd{fill:var(--ndf); stroke:var(--nds); stroke-width:1.3}
+.lcv-art .k-nd.strong{fill:var(--stf); stroke:var(--sts); stroke-width:1.6}
+.lcv-art .k-nd.dash{fill:none; stroke-dasharray:4 5}
+.lcv-art .k-hot{fill:var(--hotf); stroke:var(--hot); stroke-width:1.6; filter:drop-shadow(0 0 5px var(--glow))}
+.lcv-art .k-hl{fill:var(--hotf); stroke:var(--hot); stroke-width:1; stroke-dasharray:3 4}
+.lcv-art .k-lens{fill:var(--hotf); stroke:var(--hot); stroke-width:2.2}
+.lcv-art .k-ring{fill:none; stroke:var(--ring); stroke-width:1.2}
+.lcv-art .k-ring.dash{stroke-dasharray:3 5}
+.lcv-art .k-ring.strong{stroke:var(--nds)}
+.lcv-art .k-axis{stroke:var(--axis); stroke-width:1}
+.lcv-art .k-axis.faint{opacity:.5}
+.lcv-art .k-tick{stroke:var(--ring); stroke-width:1}
+.lcv-art .k-dim{stroke:var(--ln); stroke-width:1}
+.lcv-art .k-dash{stroke:var(--ln); stroke-width:1.2; stroke-dasharray:3 4}
+.lcv-art .k-blip{fill:var(--blip); filter:drop-shadow(0 0 4px var(--blip))}
+.lcv-art .k-blipr{fill:var(--hot); opacity:.55}
+.lcv-art .k-led{fill:#34C38F}
+.lcv-art .k-dot{fill:var(--lnf)}
+.lcv-art .k-bar{fill:var(--ln); opacity:.55}
+.lcv-art .k-bar2{fill:var(--lnf)}
+.lcv-art .k-gap{fill:#050C2E; stroke:var(--hot)}
+.lcv-art .k-pill{fill:var(--stf); stroke:var(--nds)}
+.lcv-art .k-pill.hot{fill:var(--hotf); stroke:var(--hot)}
+.lcv-art .k-wedge{fill:var(--wedge)}
+.lcv-art .k-wedge.o0{opacity:.04} .lcv-art .k-wedge.o1{opacity:.08} .lcv-art .k-wedge.o2{opacity:.13} .lcv-art .k-wedge.o3{opacity:.2} .lcv-art .k-wedge.o4{opacity:.3} .lcv-art .k-wedge.o5{opacity:.45}
+.lcv-art .k-beam{fill:var(--wedge); opacity:.12}
+.lcv-art .k-ic{fill:none; stroke:var(--ic); stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+.lcv-art .k-ic.hot{stroke:var(--hotic)}
+.lcv-art .k-ic.dim{opacity:.35}
+.lcv-art .k-tx{font:700 10px/1 ui-monospace,"SFMono-Regular",Menlo,monospace; fill:var(--tx); letter-spacing:.08em}
+.lcv-art .k-tx.hot{fill:var(--hottx)}
+.lcv-art .k-tx.sm{font-size:8.5px}
+.lcv-art .k-tx.pl{font-size:9px}
+.lcv-art .k-tx.b{font-weight:800; font-size:11px}
+.lcv-art .k-tx.big{font-size:18px; font-weight:800}
+.lcv-art .k-tx.huge{font:800 46px/1 Archivo, var(--font); letter-spacing:-.01em; fill:none; stroke:var(--sts); stroke-width:1.4}
+.lcv-art .k-num{font:800 160px/1 Archivo, var(--font); fill:none; stroke:var(--sts); stroke-width:1.6; letter-spacing:-.04em}
+
+/* motion: quiet, and off for people who ask for less */
+.lcv-art .k-spin{animation:lcv-spin 7s linear infinite}
+.lcv-art .k-pulse{transform-box:fill-box; transform-origin:center; animation:lcv-pulse 2.4s ease-in-out infinite}
+.lcv-art .k-scan{animation:lcv-scan 6s ease-in-out infinite alternate}
+.lcv-art .k-scan.v{animation-name:lcv-scanv}
+.lcv-art .k-blink{animation:lcv-blink 1.1s steps(2) infinite}
+@keyframes lcv-spin{to{transform:rotate(360deg)}}
+@keyframes lcv-flow{to{stroke-dashoffset:-22}}
+@keyframes lcv-pulse{0%,100%{transform:scale(1)} 50%{transform:scale(1.18)}}
+@keyframes lcv-scan{from{transform:translateX(0)} to{transform:translateX(300px)}}
+@keyframes lcv-scanv{from{transform:translateY(-60px)} to{transform:translateY(60px)}}
+@keyframes lcv-blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){ .lcv-art *{animation:none!important} }
+
+/* art-only covers on listing cards: the card's own title is right below */
+.lcv--art .lcv-copy{width:auto; right:auto; justify-content:flex-end; padding:0 0 5cqi}
+.lcv--art .lcv-copy .lcv-logo{top:5cqi}
+.lcv--art .lcv-logo{font-size:2.6cqi} .lcv--art .lcv-mk{width:3.2cqi; height:3.2cqi}
+.lcv--art .lcv-chip{font-size:2cqi; padding:1.1cqi 2.2cqi}
+.lcv--art .lcv-art{width:66cqi; right:1cqi}
+
+/* where covers sit */
+.dx-lead-img.dx-cover{aspect-ratio:auto; background:none}
+.dx-lead-img.dx-cover .lcv{border-radius:inherit}
+.ar-img > .lcv{position:absolute; inset:0; aspect-ratio:auto; transition:transform .8s cubic-bezier(.16,1,.3,1)}
+@media (hover:hover){ a:hover .ar-img > .lcv{transform:scale(1.03)} }
+@container (max-width:560px){
+  .lcv-copy{width:58%; gap:2cqi; padding:12cqi 0 3cqi}
+  .lcv-copy .lcv-logo{top:5cqi}
+  .lcv-logo{font-size:3.2cqi} .lcv-mk{width:3.8cqi; height:3.8cqi}
+  .lcv-chip{font-size:2.3cqi; padding:1.2cqi 2.4cqi}
+  .lcv-t, .lcv-t.xl, .lcv-t.l{font-size:4.8cqi} .lcv-t.m, .lcv-t.s{font-size:4.2cqi}
+  .lcv-m{display:none}
+  .lcv-art{width:46cqi; right:0; opacity:.55}
+}
+
+/* the stage look (tools/cover_iso.py), in the style of the rendered covers: the drawing fills the frame */
+.lcv--iso{background:#0A0D35}
+.lcv--iso .lcv-art{position:absolute; inset:0; width:100%; height:100%; transform:none; right:auto; top:0; display:block; opacity:1}
+.dx-lead-img.dx-cover > img{aspect-ratio:12/5; height:auto}

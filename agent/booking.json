@@ -1,0 +1,9 @@
+{
+  "_note": "Booking meetings inside the conversation through HubSpot Meetings (test account for now). hubspot_slug is the end of your HubSpot meeting link (meetings.hubspot.com/<slug>). secret_id is filled in by tools/hubspot_secret.py and is only a reference: the HubSpot key itself lives in ElevenLabs' secret store. Applied by tools/elevenlabs_sync.py when enabled is true. lead_capture: when true (and secret_id is set), the assistant can pass a visitor's name, work email, company and question to sales as a HubSpot contact, with their consent; the HubSpot token needs crm.objects.contacts.write.",
+  "enabled": false,
+  "hubspot_slug": "",
+  "secret_id": "",
+  "duration_minutes": 30,
+  "default_timezone": "Europe/London",
+  "lead_capture": false
+}

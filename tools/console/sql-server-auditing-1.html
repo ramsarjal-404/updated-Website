@@ -1,0 +1,86 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap');
+*{box-sizing:border-box;box-shadow:none!important} html,body{margin:0;background:transparent}   /* shadows would print as bitmaps */
+.cs{width:var(--w);font:400 13px/18px Manrope,system-ui,sans-serif;color:#121417;background:#F2F3F5;border-radius:18px;display:grid;grid-template-columns:52px 1fr;overflow:hidden;
+  box-shadow:0 0 0 1px #E3E6EB}
+.rail{background:#FBFBFC;border-right:1px solid #EFF0F3;display:flex;flex-direction:column;align-items:center;gap:14px;padding:14px 0}
+.rail .logo{width:22px;height:22px;margin-bottom:6px}
+.rail .i{color:#8A9099;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.rail .on{width:32px;height:32px;border-radius:10px;background:#fff;box-shadow:0 0 0 1px #EFF0F3,0 1px 2px rgba(18,20,23,.05);display:grid;place-items:center}
+.rail .on .i{color:#1C4599}
+.main{padding:18px 20px 20px;min-width:0}
+.crumb{display:flex;gap:6px;color:#8A9099;font-size:11.5px;font-weight:500}
+.crumb b{color:#4A4F58;font-weight:600}
+.kick{margin-top:8px;font-size:11.5px;font-weight:600;color:#1C4599}
+.head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px}
+h2{margin:2px 0 0;font-size:24px;line-height:30px;font-weight:600;letter-spacing:-.8px}
+.desc{margin:3px 0 0;color:#666B74;font-size:12.5px}
+.btns{display:flex;gap:8px;flex:none}
+.btn{display:inline-flex;align-items:center;gap:6px;height:30px;padding:0 12px;border-radius:999px;background:#fff;border:1px solid #E6E8EC;font-size:12px;font-weight:600;color:#121417;box-shadow:0 1px 2px rgba(18,20,23,.04)}
+.btn.pri{background:#1C4599;border-color:#173B85;color:#fff}
+.btn .i,.chip .i,.flt .i,.th .i{stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.chips{display:flex;gap:8px;margin:12px 0 12px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 11px;border-radius:999px;background:#F7F8F9;border:1px solid #EFF0F3;font-size:11.5px;font-weight:500;color:#4A4F58}
+.chip em{font-style:normal;color:#8A9099} .chip b{font-weight:600;color:#121417}
+.chip.add{background:none;border-color:transparent;color:#666B74}
+.card{background:#fff;border:1px solid #EFF0F3;border-radius:16px;box-shadow:0 1px 2px rgba(18,20,23,.04),0 4px 14px -6px rgba(18,20,23,.08);overflow:hidden}
+.ch{display:flex;align-items:center;gap:8px;padding:12px 16px}
+.ch span{font-size:14px;font-weight:700} .ch small{padding:3px 9px;border-radius:999px;background:#EFF1F3;color:#666B74;font-size:11.5px;font-weight:500}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+th{background:#F7F8F9;color:#666B74;font-size:11.5px;font-weight:600;text-align:left;padding:0 12px 0 16px;height:36px;border-top:1px solid #EFF0F3;border-bottom:1px solid #EFF0F3;white-space:nowrap}
+th .th{display:flex;align-items:center;gap:5px} th .i{color:#A3A8B0}
+tr.f td{background:#F7F8F9;padding:0 8px 8px 12px;height:auto;border-bottom:1px solid #EFF0F3}
+.flt{display:flex;align-items:center;gap:5px;height:26px;padding:0 9px;border-radius:999px;background:#fff;border:1px solid #EFF0F3;color:#A3A8B0;font-size:11px;font-weight:500}
+td{height:44px;padding:0 12px 0 16px;border-bottom:1px solid #EFF0F3;color:#4A4F58;font-size:12px;letter-spacing:-.1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+td:first-child{color:#121417;font-weight:600}
+tbody tr:last-child td{border-bottom:0}
+.pill{display:inline-flex;align-items:center;gap:5px;height:22px;padding:0 9px 0 7px;border-radius:999px;font-size:11px;font-weight:600}
+.pill::before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor}
+.foot{display:flex;align-items:center;justify-content:space-between;padding:10px 16px;border-top:1px solid #EFF0F3;color:#666B74;font-size:11.5px}
+.pg{display:flex;gap:6px;align-items:center} .pg i{font-style:normal;display:grid;place-items:center;min-width:24px;height:24px;border-radius:999px;border:1px solid #EFF0F3;color:#8A9099;font-size:11px}
+.pg i.on{color:#121417;font-weight:700;border-color:#DADDE2}
+
+/* cells */
+.sel{display:inline-flex;align-items:center;justify-content:space-between;gap:10px;min-width:150px;height:28px;padding:0 10px 0 12px;border-radius:9px;border:1px solid #E6E8EC;background:#fff;color:#121417;font-size:11.5px;font-weight:600}
+.sel::after{content:"";width:6px;height:6px;border-right:1.6px solid #8A9099;border-bottom:1.6px solid #8A9099;transform:translateY(-2px) rotate(45deg)}
+.ck{display:inline-grid;place-items:center;width:16px;height:16px;border-radius:5px;border:1.5px solid #C9CED6;background:#fff;vertical-align:middle}
+.ck.on{background:#1C4599;border-color:#1C4599}
+.ck.on::after{content:"";width:7px;height:4px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:translateY(-1px) rotate(-45deg)}
+.tg{display:inline-block;width:30px;height:17px;border-radius:999px;background:#D9DDE3;position:relative;vertical-align:middle}
+.tg::after{content:"";position:absolute;top:2px;left:2px;width:13px;height:13px;border-radius:50%;background:#fff}
+.tg.on{background:#1C4599} .tg.on::after{left:15px}
+.lnk{color:#1C4599;font-weight:600}
+/* dashboards */
+.grid{display:grid;grid-template-columns:repeat(var(--cols,2),minmax(0,1fr));gap:12px;margin-top:14px}
+.wd{background:#fff;border:1px solid #EFF0F3;border-radius:16px;padding:14px 16px 12px;min-width:0}
+.wd.span2{grid-column:span 2}
+.wd h4{margin:0 0 8px;font-size:13px;font-weight:700;display:flex;justify-content:space-between;align-items:center}
+.wd h4 small{font-size:11px;font-weight:500;color:#8A9099}
+.wd svg.ch{display:block;width:100%;height:auto}
+.kp{display:grid;grid-template-columns:repeat(var(--n,4),1fr);gap:10px}
+.kp div{background:#F7F8F9;border:1px solid #EFF0F3;border-radius:12px;padding:10px 12px}
+.kp small{display:block;color:#666B74;font-size:11px;font-weight:600}
+.kp b{display:block;font-size:20px;font-weight:700;letter-spacing:-.5px;margin-top:2px}
+.fd{display:flex;gap:10px;padding:8px 0;border-top:1px solid #EFF0F3;font-size:11.5px;line-height:16px}
+.fd:first-of-type{border-top:0}
+.fd i{flex:none;width:8px;height:8px;border-radius:50%;margin-top:4px;background:#E5484D}
+.fd b{display:block;font-weight:700;color:#121417} .fd span{color:#4A4F58} .fd em{font-style:normal;color:#8A9099;margin-left:auto;white-space:nowrap}
+.lg{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px;font-size:10.5px;color:#666B74}
+.lg span{display:inline-flex;align-items:center;gap:5px} .lg i{width:8px;height:8px;border-radius:2px}
+/* dialogs and wizards */
+.dlg{background:#fff;border:1px solid #EFF0F3;border-radius:16px;padding:16px 18px;margin-top:14px}
+.dlg table{border:1px solid #EFF0F3;border-radius:12px;overflow:hidden;border-collapse:separate;border-spacing:0}
+.tools{display:flex;justify-content:flex-end;gap:6px;margin-bottom:8px}
+.tools .btn{height:26px;padding:0 10px;font-size:11px}
+.cks{display:grid;gap:9px;margin-top:14px;font-size:12px;color:#121417}
+.cks label{display:flex;align-items:center;gap:9px}
+.flds{display:flex;flex-wrap:wrap;gap:14px;margin-top:14px;align-items:center;font-size:12px;color:#4A4F58}
+.flds span{display:inline-flex;align-items:center;gap:8px}
+.inp{display:inline-flex;align-items:center;min-width:90px;height:30px;padding:0 10px;border:1px solid #E6E8EC;border-radius:9px;background:#fff;color:#121417;font-weight:600}
+.acts{display:flex;justify-content:flex-end;gap:8px;margin-top:16px;padding-top:14px;border-top:1px solid #EFF0F3}
+.note{margin-top:10px;padding:9px 12px;border-radius:10px;background:#EAF1FC;color:#1C4599;font-size:11.5px;font-weight:500}
+</style></head><body>
+<div class="cs" id="shot" style="--w:880px"><nav class="rail"><svg class="logo" viewBox="0 0 30 26" aria-hidden="true"><g fill="#2E98D4"><path d="M0 0h6l6 13H6z"/><path d="M9 0h6l6 13h-6z"/><path d="M18 0h6l6 13h-6z"/><path d="M0 13h6l6 13H6z"/><path d="M9 13h6l6 13h-6z"/><path d="M18 13h6l6 13h-6z"/></g></svg><svg class="i" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z"/></svg><svg class="i" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M8.5 12h7M12 8.5v7"/></svg><svg class="i" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/></svg><svg class="i" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c2-6 5-9 7-9s5 3 7 9"/><circle cx="12" cy="6" r="2.5"/></svg><svg class="i" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg><svg class="i" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg><svg class="i" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M4 9h16"/></svg><svg class="i" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="10" r="3"/><circle cx="16" cy="10" r="3"/><path d="M5 18c1-3 3-4 4-4M15 14c1 0 3 1 4 4"/></svg><svg class="i" width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"/><rect x="13" y="4" width="7" height="7" rx="1.5"/><rect x="4" y="13" width="7" height="7" rx="1.5"/><rect x="13" y="13" width="7" height="7" rx="1.5"/></svg></nav><div class="main">
+<div class="crumb"><span>Home</span><span>›</span><span>Lepide Auditor</span><span>›</span><span>Reports</span><span>›</span><span>SQL Server</span><span>›</span><b>All Server Object Modification Reports (SQL Server)</b></div><div class="kick">Report Name</div>
+<div class="head"><div><h2>All Server Object Modification Reports (SQL Server)</h2><p class="desc">Shows all modifications made to SQL Server objects.</p></div><div class="btns"><span class="btn"><svg class="i" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg>Modify filters</span><span class="btn"><svg class="i" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Export</span><span class="btn pri"><svg class="i" width="13" height="13" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v4h-4"/></svg>Generate report</span></div></div>
+<div class="chips"><span class="chip"><svg class="i" width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="7" rx="1.5"/><rect x="4" y="13" width="16" height="7" rx="1.5"/></svg><b>SQL Server(s)</b><em>equals</em>All</span><span class="chip add"><svg class="i" width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Add filter</span></div><section class="card"><div class="ch"><span>Results</span><small>5 records</small></div><table><colgroup><col style="width:26%"><col style="width:28%"><col style="width:28%"><col style="width:18%"></colgroup><thead><tr><th><span class="th">Object Type <svg class="i" width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M5 8l3-3 3 3M16 19V5M13 16l3 3 3-3"/></svg></span></th><th><span class="th">Who <svg class="i" width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M5 8l3-3 3 3M16 19V5M13 16l3 3 3-3"/></svg></span></th><th><span class="th">When <svg class="i" width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M5 8l3-3 3 3M16 19V5M13 16l3 3 3-3"/></svg></span></th><th><span class="th">Operation <svg class="i" width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M5 8l3-3 3 3M16 19V5M13 16l3 3 3-3"/></svg></span></th></tr><tr class="f"><td><span class="flt"><svg class="i" width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4-4"/></svg>Filter</span></td><td><span class="flt"><svg class="i" width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4-4"/></svg>Filter</span></td><td><span class="flt"><svg class="i" width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4-4"/></svg>Filter</span></td><td><span class="flt"><svg class="i" width="11" height="11" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4-4"/></svg>Filter</span></td></tr></thead><tbody><tr><td>Server Permissions</td><td>COD\Administrator</td><td>04-09-2024 08:19:51</td><td>Altered</td></tr><tr><td>Server Permissions</td><td>COD\Administrator</td><td>29-04-2024 02:03:31</td><td>Altered</td></tr><tr><td>Login</td><td>lpde4\neel.gamby</td><td>27-05-2024 12:17:01</td><td>Created</td></tr><tr><td>Login</td><td>lpde4\ethan.hunt</td><td>17-09-2024 08:19:51</td><td>Created</td></tr><tr><td>Server Permissions</td><td>lpde4\Kristin</td><td>20-11-2024 08:30:51</td><td>Altered</td></tr></tbody></table><div class="foot"><span>Total Records - 5</span><span class="pg"><i>«</i><i>‹</i><i class="on">1</i><i>›</i><i>»</i></span><span class="btn">50 / page</span></div></section></div></div></body></html>

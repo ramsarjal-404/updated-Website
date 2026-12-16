@@ -1,0 +1,103 @@
+/* Pricing. Builds on demo.css (the white hero and the two-step form) and suite.css (logo strip). */
+.pr .dm-copy{gap:18px}
+.pr-p{color:var(--fg); line-height:1.7}
+.pl-link{display:inline-flex; align-items:center; gap:8px; font-weight:700; color:#1C4599; text-decoration:none; background:linear-gradient(currentColor,currentColor) 0 100%/0 1.5px no-repeat; padding-bottom:2px; transition:background-size 300ms var(--ease-out)}
+.pl-link span{transition:transform 300ms var(--ease-out)}
+.pl-link:hover{background-size:100% 1.5px}
+.pl-link:hover span{transform:translateX(4px)}
+
+/* the three FAQs, compact */
+.pr-faq{margin-top:6px}
+.pq{margin-top:10px; border-radius:18px; background:#fff; border:1px solid var(--line); box-shadow:0 10px 24px -20px rgba(16,36,71,.4); overflow:hidden}
+.pq-i + .pq-i{border-top:1px solid var(--line)}
+.pq h3{margin:0}
+.pq button{all:unset; box-sizing:border-box; width:100%; display:flex; align-items:center; gap:14px; padding:15px 18px; font-size:15px; font-weight:700; color:var(--ink); cursor:pointer; transition:color 200ms, background 200ms}
+.pq button:hover{color:#1C4599; background:#F8FAFF}
+.pq button:focus-visible{outline:2px solid #2E98D4; outline-offset:-2px}
+.pq-pm{position:relative; flex:none; margin-left:auto; width:26px; height:26px; border-radius:50%; background:#EEF5FC; transition:background 250ms, transform 400ms var(--ease-out)}
+.pq-pm::before, .pq-pm::after{content:""; position:absolute; left:50%; top:50%; width:10px; height:2px; margin:-1px 0 0 -5px; border-radius:2px; background:#1C4599; transition:transform 350ms var(--ease-out), background 250ms}
+.pq-pm::after{transform:rotate(90deg)}
+.pq-i.open .pq-pm{background:#1C4599; transform:rotate(180deg)}
+.pq-i.open .pq-pm::before, .pq-i.open .pq-pm::after{background:#fff}
+.pq-i.open .pq-pm::after{transform:rotate(0)}
+.pq-a{display:grid; grid-template-rows:0fr; transition:grid-template-rows 380ms var(--ease-out)}
+.pq-a > div{overflow:hidden}
+.pq-a p{padding:0 18px 16px; font-size:14px; line-height:1.65; color:var(--fg); opacity:0; transition:opacity 300ms}
+.pq-a a{color:#1C4599; font-weight:700}
+.pq-i.open .pq-a{grid-template-rows:1fr}
+.pq-i.open .pq-a p{opacity:1}
+
+/* the package chosen below, shown in the form */
+.pr-pick{display:flex; align-items:center; gap:8px; margin-top:12px; padding:8px 8px 8px 12px; border-radius:12px; background:#EEF5FC; color:#1C4599; font-size:13px; font-weight:700}
+.pr-pick b{color:#121417}
+.pr-pick button{all:unset; margin-left:auto; width:24px; height:24px; display:grid; place-items:center; border-radius:50%; cursor:pointer; color:#666B74}
+.pr-pick button:hover{background:#fff; color:#121417}
+.pr-pick button:focus-visible{outline:2px solid #2E98D4}
+.motion-on .pr-pick:not([hidden]){animation:dmIn 400ms var(--ease-out)}
+.dm-card.flash{animation:prFlash 1.2s var(--ease-out)}
+@keyframes prFlash{0%{box-shadow:0 0 0 0 rgba(46,152,212,.55), 0 40px 90px -40px rgba(16,36,71,.45)} 100%{box-shadow:0 0 0 18px rgba(46,152,212,0), 0 40px 90px -40px rgba(16,36,71,.45)}}
+
+/* ---------- licensing ---------- */
+.pr-lic{background:linear-gradient(180deg,#F8FAFC,#fff)}
+.pr-plats{display:flex; flex-wrap:wrap; justify-content:center; gap:8px; max-width:960px; margin:34px auto 0}
+.pr-plats button{display:inline-flex; align-items:center; gap:8px; height:42px; padding:0 16px 0 12px; border-radius:50px; border:1.5px solid var(--line); background:#fff; font:700 14px var(--font); color:var(--ink); cursor:pointer; transition:border-color 200ms, background 200ms, color 200ms, transform 200ms}
+.pr-plats button i{width:18px; height:18px; display:grid; place-items:center; border-radius:6px; border:1.5px solid #B9C3D6; font-style:normal; transition:background 200ms, border-color 200ms}
+.pr-plats button i::after{content:""; width:9px; height:5px; border-left:2px solid #fff; border-bottom:2px solid #fff; transform:rotate(-45deg) translate(1px,-1px) scale(0); transition:transform 220ms var(--ease-out)}
+.pr-plats button:hover{border-color:#B9C3D6; transform:translateY(-1px)}
+.pr-plats button[aria-pressed="true"]{border-color:#1C4599; background:#EEF5FC; color:#1C4599}
+.pr-plats button[aria-pressed="true"] i{background:#1C4599; border-color:#1C4599}
+.pr-plats button[aria-pressed="true"] i::after{transform:rotate(-45deg) translate(1px,-1px) scale(1)}
+.pr-plats button:focus-visible{outline:2px solid #2E98D4; outline-offset:2px}
+.pr-sel{margin-top:14px; text-align:center; font-size:14px; color:var(--muted)}
+.pr-sel b{color:var(--ink)}
+
+/* the package cards: typographic and restrained. Thin borders, the live coverage as the big figure, plain check lists.
+   Plus stands apart with a soft glow inside, a gradient border and a "Most popular" pill, not a colour fill. */
+.pr-pkgs{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-top:48px; align-items:stretch}
+.pk{position:relative; display:flex; flex-direction:column; padding:30px 28px 26px; border-radius:22px; background:#fff; border:1px solid rgba(18,20,23,.1); overflow:hidden; transition:border-color 300ms, box-shadow 400ms, transform 400ms var(--ease-out)}
+.pk:hover{border-color:rgba(18,20,23,.2); box-shadow:0 30px 60px -44px rgba(16,36,71,.45); transform:translateY(-3px)}
+.pk-top{position:relative; display:flex; align-items:center; justify-content:space-between; gap:10px; min-height:32px}
+.pk h3{font-size:22px; font-weight:800; letter-spacing:-.02em; color:var(--ink)}
+.pk-desc{position:relative; margin-top:8px; font-size:14.5px; line-height:1.5; color:var(--muted); max-width:20em}
+.pk-big{position:relative; display:flex; align-items:baseline; gap:8px; margin-top:26px; min-height:46px}
+.pk-big b{font-size:clamp(2rem,1.6rem + 1vw,2.6rem); font-weight:800; line-height:1; letter-spacing:-.04em; color:var(--ink); font-variant-numeric:tabular-nums}
+.pk-big span{font-size:14px; font-weight:600; color:var(--muted)}
+.pk-big.warn b{font-size:clamp(1.3rem,1.15rem + .5vw,1.6rem); color:#985107}
+.motion-on .pk-big.pop b{animation:pkPop 420ms var(--ease-out)}
+@keyframes pkPop{0%{opacity:.2; transform:translateY(6px)} 100%{opacity:1; transform:none}}
+.pk-note{position:relative; margin-top:4px; font-size:13px; font-weight:600; color:var(--muted)}
+.pk-list{position:relative; list-style:none; margin:26px 0 0; padding:24px 0 0; border-top:1px solid rgba(18,20,23,.08); display:grid; gap:12px}
+.pk-list li{display:grid; grid-template-columns:18px minmax(0,1fr); gap:10px; align-items:start; font-size:14.5px; line-height:1.5; color:var(--ink)}
+.pk-list .ck{width:16px; height:16px; margin-top:3px; fill:none; stroke:var(--ink); stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
+.pk-list b{font-weight:800}
+.pk-list li.inh{color:var(--muted)}
+.pk-list li.inh .ck{stroke:#A3ABBA}
+.pk-go{position:relative; display:flex; align-items:center; justify-content:center; gap:8px; width:100%; height:48px; margin-top:auto; border-radius:12px; border:1px solid rgba(18,20,23,.14); background:#fff; color:var(--ink); font:700 15px var(--font); cursor:pointer; transition:border-color 200ms, background 200ms, color 200ms}
+.pk .pk-list{margin-bottom:30px}
+.pk-desc{min-height:3em}
+.pk-go span{transition:transform 300ms var(--ease-out)}
+.pk-go:hover{border-color:rgba(18,20,23,.3); background:#F7F8FA}
+.pk-go:hover span{transform:translateX(4px)}
+.pk-go:focus-visible{outline:2px solid #2E98D4; outline-offset:3px}
+/* Plus */
+.pk.pop{border-color:transparent; background:linear-gradient(#fff,#fff) padding-box, linear-gradient(150deg,#2E98D4,#7C5CFF 55%,rgba(124,92,255,.15)) border-box; border:1.5px solid transparent; box-shadow:0 34px 70px -46px rgba(46,152,212,.7)}
+.pk.pop:hover{box-shadow:0 40px 80px -44px rgba(124,92,255,.7)}
+.pk-glow{position:absolute; inset:0; pointer-events:none; background:radial-gradient(60% 45% at 70% 55%,rgba(124,92,255,.16),transparent 70%), radial-gradient(50% 40% at 25% 85%,rgba(46,152,212,.14),transparent 70%)}
+.motion-on .pk-glow{animation:pkDrift 9s ease-in-out infinite alternate}
+@keyframes pkDrift{to{transform:translate(-6%,-4%) scale(1.08)}}
+.pk-badge{position:relative; padding:5px 11px; border-radius:50px; background:#fff; border:1px solid rgba(18,20,23,.12); color:var(--ink); font-size:12px; font-weight:800; box-shadow:0 4px 12px -6px rgba(16,36,71,.4)}
+.pk.pop .pk-go{background:var(--ink); color:#fff; border-color:var(--ink)}
+.pk.pop .pk-go:hover{background:#1C2F7A; border-color:#1C2F7A}
+
+/* ---------- proof ---------- */
+.pr-proof{background:#fff}
+.pr-proof .marquee{margin-top:30px}
+.pr-proof .marquee-track img{filter:invert(1) brightness(.35); opacity:.55}
+.pr-review{position:relative; max-width:860px; margin:40px auto 0; padding:30px 34px; border-radius:24px; background:#F8FAFC; border:1px solid var(--line)}
+.pr-g{position:absolute; top:-18px; left:34px; width:36px; height:36px; display:grid; place-items:center; border-radius:50%; background:#002856; color:#fff; font-weight:800}
+.pr-review blockquote{margin:0; font-size:16px; line-height:1.7; color:var(--fg)}
+.pr-review blockquote b{display:block; margin-bottom:8px; font-size:clamp(1.15rem,1rem + .5vw,1.4rem); line-height:1.35; color:var(--ink)}
+.pr-review figcaption{display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px; margin-top:16px; font-size:14px; font-weight:700; color:var(--muted)}
+
+@media (max-width: 1000px){ .pr-pkgs{grid-template-columns:minmax(0,1fr); max-width:560px; margin-inline:auto} }
+@media (max-width: 560px){ .pr-review{padding:26px 20px} .pr-plats button{height:38px; font-size:13px} .pk{padding:26px 22px 22px} }

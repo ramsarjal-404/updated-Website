@@ -1,0 +1,1494 @@
+[
+ {
+  "file": "ransomware-protection-solution-story-1.svg",
+  "source": "inactive-users.jpg",
+  "module": "protect",
+  "crumb": [
+   "Home",
+   "Lepide Protect",
+   "Reports",
+   "Active Directory",
+   "Inactive Users (Active Directory)"
+  ],
+  "title": "Inactive Users (Active Directory)",
+  "desc": "Shows Active Directory user accounts that have not logged on for an extended period.",
+  "chips": [
+   [
+    "Active Directory",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Object Path",
+   "SAM name",
+   "Last logon",
+   "Inactive"
+  ],
+  "widths": [
+   "32%",
+   "22%",
+   "22%",
+   "24%"
+  ],
+  "rows": [
+   [
+    "\\local\\lpde4\\Users\\Exchange Online-Ap…",
+    "$A51000-C70NF2LB8OEB",
+    "Never",
+    "N/A"
+   ],
+   [
+    "\\local\\lpde4\\AUS Office\\Users\\Ash.Wil…",
+    "Ash.Williams",
+    "19-04-2023 02:03:31",
+    "442 Day(s) 19 Hour(s)"
+   ],
+   [
+    "\\local\\lpde4\\US Office\\Users\\Lou.Bl…",
+    "Lou.Bloom",
+    "15-05-2023 12:17:01",
+    "416 Day(s) 21 Hour(s)"
+   ],
+   [
+    "\\local\\lpde4\\Asia Office\\Users\\Paul.Al…",
+    "Paul.Allen",
+    "27-09-2023 08:19:51",
+    "282 Day(s) 1 Hour(s)"
+   ],
+   [
+    "\\local\\lpde4\\UK Office\\Users\\Rick.De…",
+    "Rick.Deckard",
+    "20-11-2023 08:30:51",
+    "227 Day(s) 13 Hour(s)"
+   ]
+  ]
+ },
+ {
+  "file": "ransomware-protection-solution-story-2.svg",
+  "source": "excessive-permission-by-user.jpg",
+  "module": "protect",
+  "crumb": [
+   "Home",
+   "Lepide Protect",
+   "Reports",
+   "File Server",
+   "Excessive Permissions by User"
+  ],
+  "title": "Excessive Permissions by User",
+  "desc": "Shows the objects on which users hold read, change or full permissions.",
+  "chips": [],
+  "cols": [
+   "Object Name",
+   "Path",
+   "Owner",
+   "Read",
+   "Change",
+   "Full"
+  ],
+  "widths": [
+   "20%",
+   "20%",
+   "28%",
+   "10%",
+   "11%",
+   "11%"
+  ],
+  "rows": [
+   [
+    "Education",
+    "C:\\Company…",
+    "lpde4\\Marty.Byrde",
+    {
+     "pill": "✓",
+     "tone": "ok"
+    },
+    {
+     "pill": "✓",
+     "tone": "ok"
+    },
+    {
+     "pill": "✓",
+     "tone": "ok"
+    }
+   ],
+   [
+    "Employee",
+    "C:\\Company…",
+    "lpde4\\john.smith",
+    {
+     "pill": "✓",
+     "tone": "hi"
+    },
+    {
+     "pill": "✓",
+     "tone": "hi"
+    },
+    {
+     "pill": "✓",
+     "tone": "hi"
+    }
+   ],
+   [
+    "Financial",
+    "C:\\Company…",
+    "lpde4\\roy.patty",
+    {
+     "pill": "✓",
+     "tone": "hi"
+    },
+    {
+     "pill": "✓",
+     "tone": "hi"
+    },
+    ""
+   ],
+   [
+    "Legal",
+    "C:\\Company…",
+    "lpde4\\kelly.maxwell",
+    {
+     "pill": "✓",
+     "tone": "ok"
+    },
+    "",
+    ""
+   ],
+   [
+    "Healthcare",
+    "C:\\Company…",
+    "lpde4\\lilly.diana",
+    {
+     "pill": "✓",
+     "tone": "ok"
+    },
+    {
+     "pill": "✓",
+     "tone": "ok"
+    },
+    {
+     "pill": "✓",
+     "tone": "ok"
+    }
+   ]
+  ]
+ },
+ {
+  "file": "ransomware-protection-solution-story-3.svg",
+  "source": "open-shares.jpg",
+  "module": "identify",
+  "crumb": [
+   "Home",
+   "Lepide Identify",
+   "Reports",
+   "File Server",
+   "Open Shares (File Server)"
+  ],
+  "title": "Open Shares (File Server)",
+  "desc": "Shows shared folders that are open to broad groups of users.",
+  "chips": [
+   [
+    "File Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Share Folder",
+   "Owner",
+   "Open to",
+   "Open though"
+  ],
+  "widths": [
+   "24%",
+   "24%",
+   "26%",
+   "26%"
+  ],
+  "rows": [
+   [
+    "Budget forecast",
+    "lpde4\\Lee.Russell",
+    "NTAUTHORITY\\Every…",
+    "Directly Applied:N…"
+   ],
+   [
+    "Shareholders",
+    "lpde4\\Lee.Russell",
+    "NTAUTHORITY\\Every…",
+    "Directly Applied:N…"
+   ],
+   [
+    "Projections",
+    "lpde4\\Neal.Gamby",
+    "NTAUTHORITY\\Every…",
+    "Directly Applied:N…"
+   ],
+   [
+    "Marketing plan",
+    "lpde4\\Adminis…",
+    "NTAUTHORITY\\Every…",
+    "Directly Applied:N…"
+   ]
+  ]
+ },
+ {
+  "file": "ransomware-protection-solution-story-4.svg",
+  "source": "failed-reads.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "File Server",
+   "Failed Reads"
+  ],
+  "title": "Failed Reads",
+  "desc": "Shows file read attempts that were denied.",
+  "chips": [
+   [
+    "File Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "When",
+   "Who",
+   "Object name",
+   "Operation"
+  ],
+  "widths": [
+   "26%",
+   "22%",
+   "20%",
+   "32%"
+  ],
+  "rows": [
+   [
+    "19-03-2025 12:07:00",
+    "lpde4\\Marty.Byrde",
+    "Registrants.txt",
+    {
+     "pill": "File Open/Modified (Denied)",
+     "tone": "hi"
+    }
+   ],
+   [
+    "19-03-2025 12:07:12",
+    "lpde4\\Marty.Byrde",
+    "Header.bmp",
+    {
+     "pill": "File Open/Modified (Denied)",
+     "tone": "hi"
+    }
+   ],
+   [
+    "19-03-2025 12:07:17",
+    "lpde4\\Neal.Gamby",
+    "Footer.bmp",
+    {
+     "pill": "File Open/Modified (Denied)",
+     "tone": "hi"
+    }
+   ],
+   [
+    "19-03-2025 12:07:32",
+    "lpde4\\Neal.Gamby",
+    "Postcodes.txt",
+    {
+     "pill": "File Open/Modified (Denied)",
+     "tone": "hi"
+    }
+   ],
+   [
+    "19-03-2025 12:07:33",
+    "lpde4\\Lee.Russell",
+    "Customers.pptx",
+    {
+     "pill": "File Open/Modified (Denied)",
+     "tone": "hi"
+    }
+   ]
+  ]
+ },
+ {
+  "file": "ransomware-protection-solution-story-5.svg",
+  "source": "file-and-folder-renamed.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "File Server",
+   "Files and Folders Renamed"
+  ],
+  "title": "Files and Folders Renamed",
+  "desc": "Shows files and folders that have been renamed.",
+  "chips": [
+   [
+    "File Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "When",
+   "Who",
+   "Object Path",
+   "Operation"
+  ],
+  "widths": [
+   "24%",
+   "24%",
+   "30%",
+   "22%"
+  ],
+  "rows": [
+   [
+    "06/03/2025 12:27",
+    "LPDE4\\neal.gamby",
+    "C:\\Company Share\\Legal\\…",
+    "File Renamed"
+   ],
+   [
+    "11/07/2024 11:46",
+    "LPDE4\\ethan.hunt",
+    "C:\\Company Share\\Legal\\…",
+    "Folder Renamed"
+   ],
+   [
+    "16/04/2024 00:01",
+    "LPDE4\\kelly.maxwell",
+    "C:\\Company Share\\Legal\\…",
+    "Folder Renamed"
+   ],
+   [
+    "16/04/2024 00:01",
+    "LPDE4\\rick.deckard",
+    "C:\\Company Share\\Legal\\…",
+    "Folder Renamed"
+   ],
+   [
+    "15/04/2024 23:49",
+    "LPDE4\\lee.russell",
+    "C:\\Company Share\\Legal\\…",
+    "File Renamed"
+   ]
+  ]
+ },
+ {
+  "file": "ransomware-protection-solution-story-6.svg",
+  "source": "anomaly-details.jpg",
+  "module": "detect",
+  "type": "board",
+  "crumb": [
+   "Home",
+   "Dashboards",
+   "Anomaly Spotting"
+  ],
+  "title": "Anomaly Spotting",
+  "desc": "Shows total anomalies and the reasons behind them.",
+  "cols": 2,
+  "widgets": [
+   {
+    "kind": "donut",
+    "title": "Total Anomaly",
+    "items": [
+     [
+      "Total",
+      5304
+     ]
+    ],
+    "center": "5304 (total)"
+   },
+   {
+    "kind": "table",
+    "title": "Anomaly Details",
+    "cols": [
+     "When",
+     "Where",
+     "Reason"
+    ],
+    "rows": [
+     [
+      "07-05-2024 12:00:37 AM",
+      "1",
+      "User name does not exist"
+     ],
+     [
+      "07-05-2024 12:05:07 AM",
+      "1",
+      "User name does not exist"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "file": "ransomware-protection-solution-story-7.svg",
+  "source": "alert-configurations.jpg",
+  "module": "detect",
+  "crumb": [
+   "Home",
+   "Lepide Detect",
+   "Alert Configuration"
+  ],
+  "title": "Alert Configuration",
+  "desc": "Shows the configured threat models and whether each one is enabled.",
+  "chips": [],
+  "cols": [
+   "Alert Name",
+   "Description",
+   "Agent Status",
+   "Status",
+   "Action"
+  ],
+  "widths": [
+   "36%",
+   "14%",
+   "16%",
+   "16%",
+   "18%"
+  ],
+  "rows": [
+   [
+    "Potential brute force attack",
+    "",
+    "N/A",
+    {
+     "pill": "Disabled",
+     "tone": "hi"
+    },
+    {
+     "link": "Save / Edit"
+    }
+   ],
+   [
+    "Mass delete behaviors (OU)",
+    "",
+    "N/A",
+    {
+     "pill": "Disabled",
+     "tone": "hi"
+    },
+    {
+     "link": "Edit"
+    }
+   ],
+   [
+    "Mass delete behaviors (User)",
+    "",
+    "N/A",
+    {
+     "pill": "Disabled",
+     "tone": "hi"
+    },
+    {
+     "link": "Edit"
+    }
+   ],
+   [
+    "Potential business disruption",
+    "",
+    "N/A",
+    {
+     "pill": "Disabled",
+     "tone": "hi"
+    },
+    {
+     "link": "Edit"
+    }
+   ]
+  ]
+ },
+ {
+  "file": "ransomware-protection-solution-story-8.svg",
+  "source": "classified-files.jpg",
+  "module": "identify",
+  "crumb": [
+   "Home",
+   "Lepide Identify",
+   "Reports",
+   "File Server",
+   "Classified Files (File Server)"
+  ],
+  "title": "Classified Files (File Server)",
+  "desc": "Shows all files classified with sensitive data patterns.",
+  "chips": [
+   [
+    "File Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "File Path",
+   "Content Type(s)",
+   "Compliance",
+   "Classification Date Time"
+  ],
+  "widths": [
+   "20%",
+   "27%",
+   "31%",
+   "22%"
+  ],
+  "rows": [
+   [
+    "912.608.010.59",
+    "German passport number",
+    "General Data Protection Regulation",
+    "17-10-2023 16:10:28"
+   ],
+   [
+    "DCD01",
+    "Credit Card - American Express",
+    "CCPA",
+    "21-01-2025 11:38:12"
+   ],
+   [
+    "DCD01",
+    "Sexual Orientation",
+    "CCPA",
+    "04-10-2023 10:15:48"
+   ],
+   [
+    "DCD01",
+    "Credit Card - American Express",
+    "CCPA",
+    "16-01-2024 12:51:07"
+   ],
+   [
+    "912.608.010.59",
+    "German passport number",
+    "General Data Protection Regulation",
+    "12-01-2024 06:25:21"
+   ]
+  ]
+ },
+ {
+  "file": "ransomware-protection-solution-story-9.svg",
+  "source": "compliance-report-fsa.jpg",
+  "module": "identify",
+  "crumb": [
+   "Home",
+   "Lepide Identify",
+   "Reports",
+   "File Server",
+   "All File Server Interactions (File Server)"
+  ],
+  "title": "All File Server Interactions (File Server)",
+  "desc": "Shows all file server interactions with the sensitivity and compliance mapping of the content.",
+  "chips": [
+   [
+    "File Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Who",
+   "Operation",
+   "Content Type",
+   "Compliance"
+  ],
+  "widths": [
+   "22%",
+   "18%",
+   "32%",
+   "28%"
+  ],
+  "rows": [
+   [
+    "lpde4\\Marty.Byrde",
+    "File Copied",
+    "Credit Card - Diner's",
+    "CCPA, GDPR, PCI DSS"
+   ],
+   [
+    "lpde4\\Marty.Byrde",
+    "Folder Moved",
+    "Credit Card - Amex",
+    "CCPA, GDPR, PCI DSS"
+   ],
+   [
+    "lpde4\\Neal.Gamby",
+    "Folder Renamed",
+    "No Sensitive Content",
+    "N/A"
+   ],
+   [
+    "lpde4\\Neal.Gamby",
+    "Folder Created",
+    "No Sensitive Content",
+    "N/A"
+   ],
+   [
+    "lpde4\\Lee.Russell",
+    "File Moved",
+    "Protected Health Information",
+    "HIPAA, GDPR, CCPA"
+   ]
+  ]
+ },
+ {
+  "file": "lepide-protect-1.svg",
+  "source": "lepide-protect.jpg",
+  "module": "protect",
+  "type": "board",
+  "crumb": [
+   "Home",
+   "Dashboards",
+   "Lepide Protect Dashboard"
+  ],
+  "title": "Lepide Protect Dashboard",
+  "desc": "Shows excessive permissions, inactive users, policy status and risk assessment.",
+  "cols": 2,
+  "widgets": [
+   {
+    "kind": "line",
+    "title": "Users with Excessive Permissions (by File Server)",
+    "labels": [
+     "Mar 2",
+     "Mar 4",
+     "Mar 6",
+     "Mar 8",
+     "Mar 9",
+     "Mar 10"
+    ],
+    "series": [
+     {
+      "name": "",
+      "values": [
+       38,
+       44,
+       50,
+       38,
+       3,
+       0
+      ]
+     },
+     {
+      "name": "",
+      "values": [
+       44,
+       44,
+       46,
+       36,
+       6,
+       0
+      ]
+     },
+     {
+      "name": "",
+      "values": [
+       15,
+       24,
+       36,
+       42,
+       2,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "table",
+    "title": "Comprehensive Policy Overview",
+    "cols": [
+     "Policy status",
+     "Count"
+    ],
+    "rows": [
+     [
+      "Total policy in progress",
+      {
+       "pill": "1",
+       "tone": "info"
+      }
+     ],
+     [
+      "Total policy in queue",
+      {
+       "pill": "1",
+       "tone": "med"
+      }
+     ],
+     [
+      "Total policy failed",
+      {
+       "pill": "1",
+       "tone": "hi"
+      }
+     ],
+     [
+      "Total policy completed",
+      {
+       "pill": "1",
+       "tone": "ok"
+      }
+     ],
+     [
+      "Total policy restored",
+      {
+       "pill": "0",
+       "tone": ""
+      }
+     ]
+    ]
+   },
+   {
+    "kind": "line",
+    "title": "Inactive Users by File Server",
+    "labels": [
+     "Mar 2",
+     "Mar 4",
+     "Mar 6",
+     "Mar 8",
+     "Mar 9",
+     "Mar 10"
+    ],
+    "series": [
+     {
+      "name": "",
+      "values": [
+       20,
+       56,
+       12,
+       6,
+       15,
+       2
+      ]
+     },
+     {
+      "name": "",
+      "values": [
+       14,
+       8,
+       10,
+       4,
+       46,
+       16
+      ]
+     },
+     {
+      "name": "",
+      "values": [
+       8,
+       4,
+       6,
+       2,
+       12,
+       30
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "area",
+    "title": "Risk Assessment",
+    "labels": [
+     "Mar 2",
+     "Mar 4",
+     "Mar 6",
+     "Mar 8",
+     "Mar 9",
+     "Mar 10"
+    ],
+    "series": [
+     {
+      "name": "High risk",
+      "values": [
+       50,
+       35,
+       60,
+       100,
+       70,
+       55
+      ]
+     },
+     {
+      "name": "Medium risk",
+      "values": [
+       38,
+       28,
+       45,
+       60,
+       40,
+       20
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "lepide-protect-2.svg",
+  "source": "inactive-user-ad.jpg",
+  "module": "protect",
+  "crumb": [
+   "Home",
+   "Lepide Protect",
+   "Reports",
+   "Active Directory",
+   "Inactive Users (Active Directory)"
+  ],
+  "title": "Inactive Users (Active Directory)",
+  "desc": "Shows Active Directory user accounts that have not logged on for an extended period.",
+  "chips": [
+   [
+    "Active Directory",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Object Path",
+   "SAM name",
+   "Last logon",
+   "Inactive"
+  ],
+  "widths": [
+   "34%",
+   "20%",
+   "22%",
+   "24%"
+  ],
+  "rows": [
+   [
+    "\\local\\lpde4\\AUS Office\\Users\\Ash.Wil…",
+    "Ash.Williams",
+    "Never",
+    "N/A"
+   ],
+   [
+    "\\local\\lpde4\\US Office\\Users\\Lou.Bl…",
+    "Lou.Bloom",
+    "19-04-2023 02:03:31",
+    "442 Day(s) 19 Hour(s)"
+   ],
+   [
+    "\\local\\lpde4\\Asia Office\\Users\\Paul.Al…",
+    "Paul.Allen",
+    "15-05-2023 12:17:01",
+    "416 Day(s) 21 Hour(s)"
+   ],
+   [
+    "\\local\\lpde4\\UK Office\\Users\\Rick.De…",
+    "Rick.Deckard",
+    "27-09-2023 08:19:51",
+    "282 Day(s) 1 Hour(s)"
+   ]
+  ]
+ },
+ {
+  "file": "lepide-protect-3.svg",
+  "source": "team-management.jpg",
+  "module": "protect",
+  "crumb": [
+   "Home",
+   "Lepide Protect",
+   "Team Management"
+  ],
+  "title": "Team Management (Lepide Protect)",
+  "desc": "Shows team members and the permission action assigned to each.",
+  "chips": [],
+  "cols": [
+   "Name",
+   "Department",
+   "Title",
+   "Action"
+  ],
+  "widths": [
+   "24%",
+   "20%",
+   "26%",
+   "30%"
+  ],
+  "rows": [
+   [
+    "Philip Robinson",
+    "Marketing",
+    "Chief Marketing…",
+    {
+     "select": "Apply Least Privilege"
+    }
+   ],
+   [
+    "Justin Hammer",
+    "Marketing",
+    "Head of Market…",
+    {
+     "select": "Apply Least Privilege"
+    }
+   ],
+   [
+    "Kelly Maxwell",
+    "Marketing",
+    "Marketing Exec…",
+    {
+     "select": "Select Action"
+    }
+   ],
+   [
+    "Albert Flores",
+    "Marketing",
+    "Marketing Exec…",
+    {
+     "select": "Select Action"
+    }
+   ]
+  ]
+ },
+ {
+  "file": "lepide-protect-4.svg",
+  "source": "policy-management.jpg",
+  "module": "protect",
+  "crumb": [
+   "Home",
+   "Lepide Protect",
+   "Policy Management"
+  ],
+  "title": "Policy Management (Lepide Protect)",
+  "desc": "Shows permission policies, whether each is active and the progress of its restoration.",
+  "chips": [],
+  "cols": [
+   "Policy Name",
+   "Active",
+   "Updated",
+   "Action"
+  ],
+  "widths": [
+   "30%",
+   "12%",
+   "18%",
+   "40%"
+  ],
+  "rows": [
+   [
+    "Remove Inactive Users…",
+    {
+     "toggle": true
+    },
+    "13/06/2025",
+    {
+     "pill": "Restoration In Progress 75%",
+     "tone": "info"
+    }
+   ],
+   [
+    "Least privilege - finan…",
+    {
+     "toggle": true
+    },
+    "13/06/2025",
+    {
+     "pill": "Restoration Completed 100%",
+     "tone": "ok"
+    }
+   ],
+   [
+    "Least privilege - techn…",
+    {
+     "toggle": true
+    },
+    "13/06/2025",
+    {
+     "pill": "Restoration In Progress 92 %",
+     "tone": "info"
+    }
+   ],
+   [
+    "Least privilege - mark…",
+    {
+     "toggle": true
+    },
+    "13/06/2025",
+    {
+     "pill": "Restoration Completed 100%",
+     "tone": "ok"
+    }
+   ]
+  ]
+ },
+ {
+  "file": "entra-id-auditing-1.svg",
+  "source": "entra-id-configuration-changes.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "Entra ID",
+   "Configuration Changes (Entra ID)"
+  ],
+  "title": "Configuration Changes (Entra ID)",
+  "desc": "Shows configuration changes made in Entra ID.",
+  "chips": [
+   [
+    "Entra ID",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Component",
+   "Who",
+   "When",
+   "Operation"
+  ],
+  "widths": [
+   "16%",
+   "22%",
+   "27%",
+   "35%"
+  ],
+  "rows": [
+   [
+    "Entra ID",
+    "James.Robinson",
+    "27-09-2023 08:19:51 AM",
+    "Added Unverified Domain"
+   ],
+   [
+    "Entra ID",
+    "Ash.Williams",
+    "19-04-2023 02:03:31 PM",
+    "Remove Unverified Domain"
+   ],
+   [
+    "Entra ID",
+    "Lou.Bloom",
+    "15-05-2023 12:17:01 AM",
+    "Added Unverified Domain"
+   ],
+   [
+    "Entra ID",
+    "Paul.Allen",
+    "27-09-2023 08:19:51 PM",
+    "Verified Domain"
+   ],
+   [
+    "Entra ID",
+    "Randall.Rainnes",
+    "20-11-2023 08:30:51 PM",
+    "Remove Unverified Domain"
+   ]
+  ]
+ },
+ {
+  "file": "entra-id-auditing-2.svg",
+  "source": "entra-id-permission-changes.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "Entra ID",
+   "Permission Changes (Entra ID)"
+  ],
+  "title": "Permission Changes (Entra ID)",
+  "desc": "Shows permission changes made in Entra ID.",
+  "chips": [
+   [
+    "Entra ID",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Who",
+   "When",
+   "Operation",
+   "Criticality"
+  ],
+  "widths": [
+   "22%",
+   "27%",
+   "33%",
+   "18%"
+  ],
+  "rows": [
+   [
+    "James.Robinson",
+    "27-09-2023 08:19:51 AM",
+    "Custom Role Created",
+    {
+     "pill": "High",
+     "tone": "hi"
+    }
+   ],
+   [
+    "Ash.Williams",
+    "19-04-2023 02:03:31 PM",
+    "User Removed from Group",
+    {
+     "pill": "High",
+     "tone": "hi"
+    }
+   ],
+   [
+    "Lou.Bloom",
+    "15-05-2023 12:17:01 AM",
+    "User Added to Group",
+    {
+     "pill": "Normal",
+     "tone": ""
+    }
+   ],
+   [
+    "Paul.Allen",
+    "27-09-2023 08:19:51 PM",
+    "User Removed from Group",
+    {
+     "pill": "Normal",
+     "tone": ""
+    }
+   ],
+   [
+    "Randall.Raines",
+    "20-11-2023 08:30:51 PM",
+    "Application Permission Mo…",
+    {
+     "pill": "High",
+     "tone": "hi"
+    }
+   ]
+  ]
+ },
+ {
+  "file": "entra-id-auditing-3.svg",
+  "source": "entra-id-failed-logons.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "Entra ID",
+   "Failed Logons (Entra ID)"
+  ],
+  "title": "Failed Logons (Entra ID)",
+  "desc": "Shows failed logon attempts in Entra ID and the reason for each.",
+  "chips": [
+   [
+    "Entra ID",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Who",
+   "When",
+   "Where",
+   "Reason"
+  ],
+  "widths": [
+   "30%",
+   "28%",
+   "12%",
+   "30%"
+  ],
+  "rows": [
+   [
+    "kelly.maxwell@lpde4.local",
+    "27-09-2023 08:19:51 AM",
+    "DMD01",
+    "User name does not exist"
+   ],
+   [
+    "neal.gamby@lpde4.local",
+    "19-04-2023 02:03:31 PM",
+    "DMD01",
+    "Bad password"
+   ],
+   [
+    "neal.gamby@lpde4.local",
+    "15-05-2023 12:17:01 AM",
+    "DMD01",
+    "Bad password"
+   ],
+   [
+    "neal.gamby@lpde4.local",
+    "27-09-2023 08:19:51 PM",
+    "DMD01",
+    "Expired password"
+   ],
+   [
+    "neal.gamby@lpde4.local",
+    "20-11-2023 08:30:51 PM",
+    "DMD01",
+    "Expired password"
+   ]
+  ]
+ },
+ {
+  "file": "entra-id-auditing-4.svg",
+  "source": "entra-id-security-group-changes.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "Entra ID",
+   "Security Group Changes (Entra ID)"
+  ],
+  "title": "Security Group Changes (Entra ID)",
+  "desc": "Shows changes to security group membership in Entra ID.",
+  "chips": [
+   [
+    "Entra ID",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Who",
+   "When",
+   "Operation",
+   "Criticality"
+  ],
+  "widths": [
+   "30%",
+   "27%",
+   "25%",
+   "18%"
+  ],
+  "rows": [
+   [
+    "kelly.maxwell@lpde4.local",
+    "27-09-2023 08:19:51 AM",
+    "Members Added",
+    {
+     "pill": "Normal",
+     "tone": ""
+    }
+   ],
+   [
+    "neal.gamby@lpde4.local",
+    "19-04-2023 02:03:31 PM",
+    "Members Removed",
+    {
+     "pill": "Normal",
+     "tone": ""
+    }
+   ],
+   [
+    "neal.gamby@lpde4.local",
+    "15-05-2023 12:17:01 AM",
+    "Members Added",
+    {
+     "pill": "High",
+     "tone": "hi"
+    }
+   ],
+   [
+    "neal.gamby@lpde4.local",
+    "27-09-2023 08:19:51 PM",
+    "Members Added",
+    {
+     "pill": "Low",
+     "tone": "ok"
+    }
+   ],
+   [
+    "neal.gamby@lpde4.local",
+    "20-11-2023 08:30:51 PM",
+    "Members Removed",
+    {
+     "pill": "High",
+     "tone": "hi"
+    }
+   ]
+  ]
+ },
+ {
+  "file": "lepide-detect-1.svg",
+  "source": "anomaly-analysis.jpg",
+  "module": "detect",
+  "crumb": [
+   "Home",
+   "Lepide Detect",
+   "Reports",
+   "Anomaly Analysis"
+  ],
+  "title": "Anomaly Analysis",
+  "desc": "Shows the number of anomalies detected per user and component.",
+  "chips": [],
+  "cols": [
+   "User",
+   "Component(s)",
+   "Total Anomalies"
+  ],
+  "widths": [
+   "36%",
+   "32%",
+   "32%"
+  ],
+  "rows": [
+   [
+    "LPDE4\\Neal.Gamby",
+    "File Server",
+    "528"
+   ],
+   [
+    "LPDE4\\Marty.Byrde",
+    "File Server",
+    "159"
+   ],
+   [
+    "LPDE4\\Kelly.Maxwell",
+    "File Server",
+    "132"
+   ],
+   [
+    "LPDE4\\Justin.Hammer",
+    "File Server",
+    "99"
+   ]
+  ]
+ },
+ {
+  "file": "lepide-detect-2.svg",
+  "source": "alert-configuration.jpg",
+  "module": "detect",
+  "crumb": [
+   "Home",
+   "Lepide Detect",
+   "Alert Configuration"
+  ],
+  "title": "Alert Configuration",
+  "desc": "Shows the configured threat models and whether each one is enabled.",
+  "chips": [],
+  "cols": [
+   "Alert Name",
+   "Description",
+   "Status",
+   "Action"
+  ],
+  "widths": [
+   "42%",
+   "18%",
+   "20%",
+   "20%"
+  ],
+  "rows": [
+   [
+    "Potential brute force attack",
+    "",
+    {
+     "pill": "Disabled",
+     "tone": "hi"
+    },
+    {
+     "link": "Save / Edit"
+    }
+   ],
+   [
+    "Mass delete behaviors (OU)",
+    "",
+    {
+     "pill": "Disabled",
+     "tone": "hi"
+    },
+    {
+     "link": "Edit"
+    }
+   ],
+   [
+    "Mass delete behaviors (User)",
+    "",
+    {
+     "pill": "Disabled",
+     "tone": "hi"
+    },
+    {
+     "link": "Edit"
+    }
+   ],
+   [
+    "Potential business disruption",
+    "",
+    {
+     "pill": "Disabled",
+     "tone": "hi"
+    },
+    {
+     "link": "Edit"
+    }
+   ]
+  ]
+ },
+ {
+  "file": "lepide-detect-3.svg",
+  "source": "threat-detection-workflow.jpg",
+  "module": "detect",
+  "type": "dialog",
+  "crumb": [
+   "Home",
+   "Lepide Detect",
+   "Threat Detection Workflow Builder"
+  ],
+  "title": "Threat Detection Workflow Builder - Select Actions",
+  "desc": "Shows the actions selected for a threat detection workflow.",
+  "kick": "Threat Detection Workflow Builder",
+  "blocks": [
+   {
+    "kind": "table",
+    "cols": [
+     "Action",
+     "Component Name",
+     "Filter(s)"
+    ],
+    "rows": [
+     [
+      "Members Added to Group",
+      "Azure Active Directory",
+      "Applied…"
+     ],
+     [
+      "Password Change Successful",
+      "Active Directory",
+      "Applied…"
+     ]
+    ],
+    "tools": [
+     "Add",
+     "Edit",
+     "Remove",
+     "Move Up",
+     "Move Down"
+    ]
+   },
+   {
+    "kind": "checks",
+    "items": [
+     [
+      "Send alert only when actions are performed in above sequence",
+      false
+     ],
+     [
+      "Send alert when all changes made by same user",
+      true
+     ]
+    ]
+   },
+   {
+    "kind": "fields",
+    "items": [
+     [
+      "Delay between First Action and Last Action",
+      "5",
+      "minute(s)"
+     ]
+    ]
+   },
+   {
+    "kind": "actions",
+    "items": [
+     [
+      "Back",
+      false
+     ],
+     [
+      "Next",
+      true
+     ],
+     [
+      "Cancel",
+      false
+     ]
+    ]
+   }
+  ]
+ }
+]

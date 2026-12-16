@@ -1,0 +1,948 @@
+page	live sentence with no counterpart here
+active-directory-self-service-faq.html	The trial version can be upgraded to the licensed version without any loss in your registration data.
+active-directory-self-service-faq.html	Upgrade instructions will be provided when you purchase the license.
+active-directory-self-service-faq.html	Yes the trial version of Lepide Active Directory Self Service is fully functional and works similar to the full version.
+active-directory-self-service.html	Ready to Start Using Lepide Active Directory Self Service?
+active-directory-self-service.html	We offer a fully functional free trial that runs for 15-days with no obligation at the end.
+active-directory-self-service.html	If you don’t want to trial the solution, you can schedule an in-depth, personalized demo by clicking on the link below.
+ai-readiness-assessment.html	AI Readiness Risk Assessment Results
+ai-readiness-assessment.html	We will email your personalized report to you.
+ai-readiness-assessment.html	Please provide all the information required in the below form.
+author-aidan-simister.html	Aidan Simister (Chief Executive Officer)
+author-aidan-simister.html	Aidan Simister is CEO of Lepide, where he leads the company’s strategy around helping organisations understand and reduce risks to their most sensitive data.
+author-aidan-simister.html	With more than 20 years of experience in the IT and cybersecurity industry, Aidan has worked extensively with organisations tackling challenges around data security, identity and access, regulatory compliance and insider risk.
+author-aidan-simister.html	His current focus is on how AI is changing the enterprise security landscape, particularly the risks created when tools such as Microsoft Copilot and AI agents interact with excessive permissions, overexposed data and poorly governed identities.
+author-aidan-simister.html	Aidan writes about data security strategy, AI security, identity and access risk, compliance, and the evolving priorities facing CISOs and security leaders.
+author-aidan-simister.html	Primary areas of expertise: Data security strategy, AI security, identity and access risk, compliance, insider risk, cybersecurity leadership.
+author-danny-murphy.html	Danny Murphy (Head of Technical Delivery)
+author-danny-murphy.html	Danny Murphy is Chief Product Officer at Lepide and has more than 10 years of experience working across IT security, pre-sales, customer support and product strategy.
+author-danny-murphy.html	Through his work with security and IT teams around the world, Danny has developed extensive practical experience in the challenges organisations face when trying to understand who has access to sensitive data, identify excessive permissions, monitor user activity and investigate security incidents.
+author-danny-murphy.html	At Lepide, Danny helps shape the development of the Lepide Data Security Platform around real-world customer requirements, spanning data access governance, Active Directory security, Microsoft 365, auditing, threat detection and sensitive data protection.
+author-danny-murphy.html	Danny writes about practical approaches to data security, permissions management, identity risk, auditing, insider threats and securing Microsoft environments.
+author-danny-murphy.html	Primary areas of expertise: Data access governance, permissions, Active Directory security, Microsoft 365 security, auditing, insider risk, threat detection, data security operations.
+author-danny-murphy.html	How to Monitor Access to Sensitive Data Across Hybrid Environments
+author-iain-roberts.html	Iain Roberts (Customer Success Manager)
+author-iain-roberts.html	A highly experienced cyber security consultant with 12 years experience in the security arena.
+author-natasha-murphy.html	Natasha Murphy (Renewals Executive)
+author-natasha-murphy.html	Natasha is a dedicated customer success advocate, helping Lepide customers to get the most out of their solutions.
+blog-10-warning-signs-your-active-directory-is-at-risk.html	Schedule a demo with one of our engineers or download a free trial .
+blog-how-cisos-should-report-breaches-to-the-board.html	How CISOs Should Frame Post-Breach Communication to the Board
+blog-how-cisos-should-report-breaches-to-the-board.html	Effective communication starts with framing the breach in terms the board understands and cares about.
+blog-how-cisos-should-report-breaches-to-the-board.html	This requires focusing on business impact, using clear language, and setting realistic expectations.
+blog-how-cisos-should-report-breaches-to-the-board.html	Lead With Business Impact Before Technical Explanation
+blog-how-cisos-should-report-breaches-to-the-board.html	The beginning of board briefing requires CISOs to present the negative business effects that result from a breach incident.
+blog-how-cisos-should-report-breaches-to-the-board.html	The report must provide all possible ramifications on customers alongside operational disruptions along with financial predictions along with any necessary information about regulatory requirements.
+blog-how-cisos-should-report-breaches-to-the-board.html	All technical information regarding breach response must follow the initial presentation of business effects.
+blog-how-cisos-should-report-breaches-to-the-board.html	For instance, a CISO might say, “We detected unauthorized access to our client database affecting 500,000 records, which exposes us to potential regulatory fines and customer attrition.
+blog-how-cisos-should-report-breaches-to-the-board.html	We have contained the breach and are investigating the root cause.”
+blog-how-cisos-should-report-breaches-to-the-board.html	Use Analogies and Visual Aids to Simplify Complex Concepts
+blog-how-cisos-should-report-breaches-to-the-board.html	The technical nature of cybersecurity makes concepts hard to understand for audiences who lack technical knowledge.
+blog-how-cisos-should-report-breaches-to-the-board.html	The use of similarity comparisons like industrial facility shutdown to ransomware attacks enables understanding of true risks.
+blog-how-cisos-should-report-breaches-to-the-board.html	The board remains attentive to breach developments through visual representations that present resistant scope data along with response progress updates.
+blog-how-cisos-should-report-breaches-to-the-board.html	Be Transparent About What Is Known and Unknown
+blog-how-cisos-should-report-breaches-to-the-board.html	The very beginning of the incident phase brings limited facts to the board.
+blog-how-cisos-should-report-breaches-to-the-board.html	During the early stages of security investigations CISOs must disclose the truth regarding unknown areas yet explain the current status of active response operations.
+blog-how-cisos-should-report-breaches-to-the-board.html	When organizations transfer information in an unbiased way they establish trust through their audience while also countering misinformation spread.
+blog-how-cisos-should-report-breaches-to-the-board.html	Structuring Post-Breach Board Updates for Clarity and Confidence
+blog-how-cisos-should-report-breaches-to-the-board.html	A structured information presentation system allows the board to understand vital data efficiently to make better decisions.
+blog-how-cisos-should-report-breaches-to-the-board.html	Executive Summary Provides a High-Level Snapshot
+blog-how-cisos-should-report-breaches-to-the-board.html	The executive summary requires providing condensed information regarding breach impact and both affected resources and anticipated business losses.
+blog-how-cisos-should-report-breaches-to-the-board.html	The executive summary creates the necessary framework for deep consideration by revealing essential issues to the board members.
+blog-how-cisos-should-report-breaches-to-the-board.html	For example: “On April 10th, unauthorized access to our customer payment system was detected, potentially exposing 1 million records.
+blog-how-cisos-should-report-breaches-to-the-board.html	Containment is in place, and the estimated financial impact is $15 million.”
+blog-how-cisos-should-report-breaches-to-the-board.html	Incident Timeline Builds Context
+blog-how-cisos-should-report-breaches-to-the-board.html	Analysis must be followed by chronological details of events beginning with discovery through containment measures until present-day investigation outcomes.
+blog-how-cisos-should-report-breaches-to-the-board.html	Simple terminology should precede concrete event description that avoids complicated terminology.
+blog-how-cisos-should-report-breaches-to-the-board.html	Business Impact Quantifies Consequences
+blog-how-cisos-should-report-breaches-to-the-board.html	Report all operational interruptions alongside financial damage and any affected customer data records and related compliance risks.
+blog-how-cisos-should-report-breaches-to-the-board.html	The financial sums and business performance indicators should demonstrate the effects in concrete terms.
+blog-how-cisos-should-report-breaches-to-the-board.html	Response Actions Demonstrate Control
+blog-how-cisos-should-report-breaches-to-the-board.html	Organize an explanation of how the organization implemented containment tools together with forensic examinations and the coordination work with both legal authorities and communication departments.
+blog-how-cisos-should-report-breaches-to-the-board.html	Response actions provide the board with comfort about the competent management of the breach.
+blog-how-cisos-should-report-breaches-to-the-board.html	Regulatory and Legal Considerations Address Compliance
+blog-how-cisos-should-report-breaches-to-the-board.html	Present the actionable requirements for notification together with the reporting timeframe and describe how legal exposure could affect the situation.
+blog-how-cisos-should-report-breaches-to-the-board.html	Any transparency in this process helps the board address governance risks.
+blog-how-cisos-should-report-breaches-to-the-board.html	Next Steps: Set Expectations and Show Proactivity
+blog-how-cisos-should-report-breaches-to-the-board.html	The organization should detail its remediation strategy alongside scheduled update schedules and points for improvement.
+blog-how-cisos-should-report-breaches-to-the-board.html	The organization builds stronger confidence regarding its resilience through this future-oriented method.
+blog-how-cisos-should-report-breaches-to-the-board.html	The board needs to establish an update frequency that requires daily messages at crisis times but transforms to weekly updates as the crisis-easing process begins.
+blog-how-cisos-should-report-breaches-to-the-board.html	The board remains active through regular updates, which also decrease their level of anxiety.
+blog-how-cisos-should-report-breaches-to-the-board.html	Ensure Messaging Alignment Across Leadership
+blog-how-cisos-should-report-breaches-to-the-board.html	The board develops mistrust due to inconsistent information presented by different executives.
+blog-how-cisos-should-report-breaches-to-the-board.html	The Chief Information Security Officer needs to work jointly with the top executive team and their legal advisors, and communication specialists toward maintaining audience consistency.
+blog-how-cisos-should-report-breaches-to-the-board.html	Document Communications for Accountability
+blog-how-cisos-should-report-breaches-to-the-board.html	Record all documents and conversation details, and decision-making processes with great detail.
+blog-how-cisos-should-report-breaches-to-the-board.html	The documented communications fulfil regulatory needs and enable audit trail analysis after incidents happen.
+blog-how-cisos-should-report-breaches-to-the-board.html	Navigating Regulatory and Legal Requirements With the Board
+blog-how-cisos-should-report-breaches-to-the-board.html	The world sees enhanced governmental oversight towards cybersecurity incidents at both local and international levels.
+blog-how-cisos-should-report-breaches-to-the-board.html	Organizations need to demonstrate proper cyber risk governance oversight through their board because such oversight deficiencies could result in personal liability consequences for board members.
+blog-how-cisos-should-report-breaches-to-the-board.html	Understand Notification Obligations and Deadlines
+blog-how-cisos-should-report-breaches-to-the-board.html	Organizations must adhere to strict notification deadlines enforced by jurisdictions that range between 24 to 72 hours for reporting to both regulatory agencies and harmed entities.
+blog-how-cisos-should-report-breaches-to-the-board.html	Organizations need to provide notification to the board about all set deadlines for compliance purposes.
+blog-how-cisos-should-report-breaches-to-the-board.html	Prepare for Legal and Financial Exposure
+blog-how-cisos-should-report-breaches-to-the-board.html	Make a plan to address possible legal penalties and threat of lawsuits and shareholder actions.
+blog-how-cisos-should-report-breaches-to-the-board.html	The board can design risk mitigation approaches through their access to transparent information.
+blog-how-cisos-should-report-breaches-to-the-board.html	Using the Breach as a Catalyst to Strengthen Security and Board Engagement
+blog-how-cisos-should-report-breaches-to-the-board.html	Security breaches provide disruptive situations that lead organizations to better establish cybersecurity as a strategic organizational commitment.
+blog-how-cisos-should-report-breaches-to-the-board.html	Present Lessons Learned as Business Opportunities
+blog-how-cisos-should-report-breaches-to-the-board.html	Report breach analysis results to the board before they recommend technology acquisitions and employee training programs alongside process improvements.
+blog-how-cisos-should-report-breaches-to-the-board.html	The presentation of these programs as resilience developments attracts board-level approval.
+blog-how-cisos-should-report-breaches-to-the-board.html	Enhance Board Cybersecurity Literacy
+blog-how-cisos-should-report-breaches-to-the-board.html	Educational measures and simulation exercises enable the board to maintain proactive cybersecurity support after developing effective incident responses.
+blog-how-cisos-should-report-breaches-to-the-board.html	Preparing Before a Breach to Communicate Effectively
+blog-how-cisos-should-report-breaches-to-the-board.html	A successful post-breach communication requires effective preparation.
+blog-how-cisos-should-report-breaches-to-the-board.html	Board members should receive ongoing cybersecurity discussions to establish a trust-based understanding.
+blog-how-cisos-should-report-breaches-to-the-board.html	Develop and Test Crisis Communication Plans
+blog-how-cisos-should-report-breaches-to-the-board.html	Create protocols for communication while directing tabletop exercises that force executive and board participation to enhance crisis preparedness.
+blog-how-cisos-should-report-breaches-to-the-board.html	Common Pitfalls to Avoid in Post-Breach Board Communication
+blog-how-cisos-should-report-breaches-to-the-board.html	Confuses and alienates board members
+blog-how-cisos-should-report-breaches-to-the-board.html	Use plain language and analogies
+blog-how-cisos-should-report-breaches-to-the-board.html	Creates confusion and mistrust
+blog-how-cisos-should-report-breaches-to-the-board.html	Align all leadership communications
+blog-how-cisos-should-report-breaches-to-the-board.html	Set and stick to a regular update schedule
+blog-how-cisos-should-report-breaches-to-the-board.html	Distracts from remediation and future prevention
+blog-how-cisos-should-report-breaches-to-the-board.html	Focus on solutions and learning
+blog-how-cisos-should-report-breaches-to-the-board.html	Post-breach communication serves as the main leadership test for CISOs.
+blog-how-cisos-should-report-breaches-to-the-board.html	A CISO who understands board dynamics, combined with business-focused language delivery while striking a transparency versus confidence balance, enables trust-building and helps in making informed decisions.
+blog-how-cisos-should-report-breaches-to-the-board.html	The organization’s resilience receives additional support through forward planning, along with empathy building and strategic growth after the breach occurs.
+blog-how-cisos-should-report-breaches-to-the-board.html	Modern business organizations understand cybersecurity as more than IT infrastructure protection because it requires strategic leadership from CISOs.
+blog-how-cisos-should-report-breaches-to-the-board.html	You should research specialized CISO-oriented training along with expert guidelines and template solutions for mastering both board engagement and crisis management skills across modern complex cyber threats.
+blog-how-to-identify-what-sensitive-data-copilot-can-access.html	Have you identified sensitive data stored in SharePoint and OneDrive?
+blog-how-to-identify-what-sensitive-data-copilot-can-access.html	Can you determine who has effective access to sensitive files, including through groups and inherited permissions?
+blog-how-to-identify-what-sensitive-data-copilot-can-access.html	Do you regularly identify overshared sensitive files and folders?
+blog-how-to-identify-what-sensitive-data-copilot-can-access.html	Have you reviewed excessive permissions before enabling Copilot, or as part of ongoing Copilot security reviews?
+blog-how-to-identify-what-sensitive-data-copilot-can-access.html	Do you monitor Copilot activity involving sensitive information?
+blog-is-lepide-auditor-an-alternative-to-manageengine-adaudit-plus.html	Sign up for a free trial or request a short demo with the Lepide team to understand how it works in a real environment.
+blog-review-and-clean-up-over-permissioned-users-and-groups.html	Do you regularly review privileged users and group memberships?
+blog-review-and-clean-up-over-permissioned-users-and-groups.html	Can you identify effective access through nested groups and inherited permissions?
+blog-review-and-clean-up-over-permissioned-users-and-groups.html	Do you review access to sensitive files and folders?
+blog-review-and-clean-up-over-permissioned-users-and-groups.html	Do you validate business requirements before removing permissions?
+blog-review-and-clean-up-over-permissioned-users-and-groups.html	Do you verify effective access after permission changes?
+blog-the-role-of-data-classification-in-data-loss-prevention-dlp.html	If you would like to see how the Lepide Data Security Platform helps with Data Classification and Data Loss Prevention, you can schedule a demo with one of our engineers today or download free trial.
+blog.html	How to Monitor Access to Sensitive Data Across Hybrid Environments
+ciso-talks.html	Is It Actually Safe To Switch To The Cloud? | Has GDPR Impacted Our Safety?
+customer-portal.html	Welcome to the Lepide Customer Portal
+cyber-learning-endpoint-privilege-management.html	Administrators meticulously define which individuals are granted access and under what specific conditions.
+cyber-learning-endpoint-privilege-management.html	This granular approach eliminates the default privileged access often associated with traditional setups.
+cyber-learning-endpoint-privilege-management.html	Users must explicitly request elevated privileges on an as-needed basis, triggering an approval workflow that ensures appropriate authorization.
+cyber-learning-endpoint-privilege-management.html	EPM solutions provide comprehensive capabilities, including session management and Identity and Access Management (IAM).
+cyber-learning-endpoint-privilege-management.html	They monitor and record user sessions on endpoints, alongside managing and rotating credentials for privileged accounts.
+cyber-learning-pam-vs-pim.html	PIM (Privileged Identity Management) prioritizes the authentication process, controlling user privileges to minimize data breach risks by preventing unauthorized access.
+cyber-learning-pam-vs-pim.html	PAM (Privileged Access Management) focuses on the authorization process, monitoring and auditing privileged account usage to prevent potential abuse.
+cyber-learning-pam-vs-pim.html	IAM (Identity and Access Management) offers a holistic approach to identity management, governing access for all users.
+cyber-learning-pam-vs-pim.html	It encompasses PIM and PAM, along with additional features such as ILM (Identity Lifecycle Management) and identity federation, providing a comprehensive solution for managing identities and access rights effectively.
+cyber-learning-red-team-vs-blue-team-the-key-difference.html	The Red Team assumes the role of attackers, meticulously seeking vulnerabilities and exploiting them to breach cybersecurity defenses.
+cyber-learning-red-team-vs-blue-team-the-key-difference.html	The Blue Team, on the other hand, acts as the defensive bulwark, diligently responding to and mitigating security incidents.
+cyber-learning-red-team-vs-blue-team-the-key-difference.html	During Red Team/Blue Team exercises, the Red Team simulates real-world cyber attacks, leveraging their expertise in offensive security.
+cyber-learning-red-team-vs-blue-team-the-key-difference.html	Their objective is to uncover system flaws, exposing vulnerabilities in personnel, technology, and overall infrastructure.
+cyber-learning-red-team-vs-blue-team-the-key-difference.html	In response, the Blue Team swiftly activates their incident response protocol, implementing defensive measures and restoring system functionality.
+cyber-learning-red-team-vs-blue-team-the-key-difference.html	By fostering collaboration between the Red and Blue Teams, organizations gain practical experience in developing effective response and remediation strategies.
+cyber-learning-what-is-a-brute-force-attack.html	A brute force attack is a method used by attackers to gain unauthorized access to a system or encrypted data by systematically trying all possible combinations of passwords or encryption keys until the correct one is found.
+cyber-learning-what-is-a-brute-force-attack.html	It's a straightforward and exhaustive approach, hence the term "brute force." This method doesn't rely on any specific vulnerabilities in the system but rather exploits the sheer computational power available to the attacker.
+cyber-learning-what-is-a-brute-force-attack.html	In the context of password cracking, a brute force attack involves trying every possible combination of characters until the correct password is discovered.
+cyber-learning-what-is-a-brute-force-attack.html	For example, if a password consists of six alphanumeric characters, including uppercase and lowercase letters plus numbers, there would be 62^6 (about 56.8 billion) possible combinations to try.
+cyber-learning-what-is-a-brute-force-attack.html	While this might seem impractical, modern computing power has made brute force attacks feasible for shorter passwords or weak encryption schemes.
+cyber-learning-what-is-a-computer-worm.html	They leverage internet connections or local area networks to disseminate themselves to other computers.
+cyber-learning-what-is-a-computer-worm.html	Worms differ from viruses and Trojan horses in their self-replicating nature, allowing them to spread rapidly.
+cyber-learning-what-is-a-computer-worm.html	Unlike viruses, which require human activation to initiate the attack, worms can operate independently and transmit numerous copies of themselves, posing a significant threat.
+cyber-learning-what-is-a-computer-worm.html	Trojan horses, on the other hand, disguise themselves as legitimate code and focus on compromising devices without attempting to propagate themselves through replication.
+cyber-learning-what-is-a-dcsync-attack.html	DCSync is a technique used to abuse domain controller (DC) synchronization, where an attacker simulates the replication process to trick Active Directory (AD) into sharing sensitive information.
+cyber-learning-what-is-a-dcsync-attack.html	A key functionality of DCs is to replicate information about Active Directory, and DCSync takes advantage of this process to extract current and historical password hashes, which can be used in numerous ways.
+cyber-learning-what-is-a-dcsync-attack.html	Specifically, DCSync allows an attacker to simulate the behavior of a domain controller, ask other domain controllers to replicate information, and leverage valid and necessary functions of Active Directory that cannot be turned off or disabled.
+cyber-learning-what-is-a-dcsync-attack.html	This technique is commonly used as a precursor to a Golden Ticket attack, as it can be used to retrieve the KRBTGT hash, and is a core command in the open-source Mimikatz tool.
+cyber-learning-what-is-a-keylogger.html	A Keylogger is typically a piece of malicious software that records every keystroke made on a computer, including passwords, credit card numbers, and sensitive personal information.
+cyber-learning-what-is-a-keylogger.html	Keyloggers can be installed on a computer without the owner's knowledge or consent and can remain undetected for long periods.
+cyber-learning-what-is-a-log-file.html	It contains detailed information about each event, including its timestamp, user information, and the action taken.
+cyber-learning-what-is-a-log-file.html	Log files can be structured, semi-structured, or unstructured and are generated by various sources such as applications, storage containers, databases, firewalls, routers, and servers.
+cyber-learning-what-is-a-log-file.html	The data in log files can include transaction details, errors, and intrusion attempts.
+cyber-learning-what-is-a-log-file.html	Log files provide a valuable historical repository of system activity and can be analyzed to monitor system health, identify performance bottlenecks, troubleshoot issues, and detect security breaches.
+cyber-learning-what-is-a-proxy-server.html	Instead of you having to connect directly to a website or another user, you instead connect to a proxy server and the proxy will communicate with the website on your behalf.
+cyber-learning-what-is-a-proxy-server.html	When using a proxy server, your browser will first connect to say proxy, and the proxy will forward your traffic to the website you are trying to access.
+cyber-learning-what-is-a-proxy-server.html	This explains why a proxy server is also sometimes known as a “forward proxy.” In addition to this, proxy servers will also receive traffic from the website and forward it back to the user.
+cyber-learning-what-is-a-proxy-server.html	In this way, the user and the website can be separate from each, with the proxy acting as the go-between.
+cyber-learning-what-is-a-trojan-horse.html	They can disrupt systems by deleting, blocking, or altering data.
+cyber-learning-what-is-a-trojan-horse.html	Targeting Windows, Mac, and mobile devices, they spread through infected attachments, messages, or remotely.
+cyber-learning-what-is-a-trojan-horse.html	Sophisticated variants like Secret Service Trojan require no user interaction.
+cyber-learning-what-is-a-trojan-horse.html	Examples include Pegasus for surveillance and Emotet causing significant damages.
+cyber-learning-what-is-a-trojan-horse.html	Trojans facilitate cybercrimes like backdoor installation, keylogging, banking attacks, and ransomware deployment.
+cyber-learning-what-is-a-trojan-horse.html	Vigilance and updated anti-malware software are vital defenses.
+cyber-learning-what-is-a-zero-day-attack.html	These are software weaknesses unknown to vendors, giving them "zero days" to patch.
+cyber-learning-what-is-a-zero-day-attack.html	Imagine a bug in your system's core code.
+cyber-learning-what-is-a-zero-day-attack.html	Hackers craft malicious code ("exploit") to utilize this bug, gaining unauthorized access.
+cyber-learning-what-is-a-zero-day-attack.html	Unlike known vulnerabilities with available patches, zero-days bypass traditional defenses.
+cyber-learning-what-is-a-zero-day-attack.html	This grants attackers a significant window to steal data, deploy malware, or disrupt operations before a fix emerges.
+cyber-learning-what-is-a-zero-day-attack.html	Therefore, constant security vigilance and rapid software updates are crucial to mitigate these high-risk attacks.
+cyber-learning-what-is-an-insider-threat.html	An insider threat refers to malicious activity against an organization that originates from users with legitimate access to an organization’s network, applications or databases.
+cyber-learning-what-is-an-insider-threat.html	It usually occurs when a current or former employee, or third parties with legitimate access to the organization’s sensitive information or privileged accounts, misuses their access to the detriment of the organization’s networks, systems and data.
+cyber-learning-what-is-an-insider-threat.html	Insider threats are the cause of most data breaches, but they are more difficult to identify and prevent than external attacks.
+cyber-learning-what-is-an-insider-threat.html	Typically, cybersecurity solutions such as firewalls, intrusion detection systems and anti-malware software have focused on external threats, leaving the organization vulnerable to attacks from inside.
+cyber-learning-what-is-an-insider-threat.html	If an attacker logs in using an authorized user ID, password, IP address and device, they are unlikely to trigger any security alarms, so it becomes hard to distinguish between normal and destructive behavior.
+cyber-learning-what-is-an-insider-threat.html	Therefore, to effectively protect your digital assets, you need an insider threat detection strategy that combines multiple tools to monitor insider behavior while minimizing the number of false positives.
+cyber-learning-what-is-an-smb-port.html	It enables users to interact with remote server files, including opening, reading, moving, creating, and updating.
+cyber-learning-what-is-an-smb-port.html	SMB initially operated on NetBIOS over TCP/IP (NBT) and later merged with Microsoft's LAN Manager product.
+cyber-learning-what-is-an-smb-port.html	SMB has undergone significant evolution since its inception.
+cyber-learning-what-is-an-smb-port.html	It now supports advanced features such as symbolic links, hard links, and larger file sizes.
+cyber-learning-what-is-an-smb-port.html	SMB 2.0 introduced reduced chattiness and improved performance, while SMB 3.0 enhanced security with end-to-end encryption and AES-based signing.
+cyber-learning-what-is-an-smb-port.html	These advancements have made SMB a robust and scalable protocol for file and resource sharing in modern network environments.
+cyber-learning-what-is-azure-kubernetes-service-aks.html	It streamlines the deployment and management of Kubernetes clusters by offloading the complexities of cluster management to Azure.
+cyber-learning-what-is-azure-kubernetes-service-aks.html	AKS takes care of the Kubernetes control plane, ensuring its reliability and availability.
+cyber-learning-what-is-azure-kubernetes-service-aks.html	It also simplifies the setup of worker nodes, allowing users to focus on their applications.
+cyber-learning-what-is-azure-kubernetes-service-aks.html	AKS is free to use, with users only having to pay for the uptime of their worker nodes, making it a cost-effective solution for running Kubernetes applications in Azure.
+cyber-learning-what-is-credential-harvesting.html	Credential harvesting is a type of cyberattack where hackers gather sensitive information, including user IDs, email addresses, passwords, and other login credentials, to gain unauthorized access to systems and data.
+cyber-learning-what-is-credential-harvesting.html	This technique has become increasingly prevalent, with credentials now the most common type of data exfiltrated during a breach, surpassing payment card data.
+cyber-learning-what-is-crud.html	In API models, CRUD standardizes resource management: "Create" adds, "Read" retrieves, "Update" modifies, and "Delete" removes resources.
+cyber-learning-what-is-crud.html	In web apps, CRUD provides a framework for developing user-friendly models; for instance, a library system may use CRUD for books.
+cyber-learning-what-is-crud.html	Adopting CRUD ensures consistency and user-friendliness.
+cyber-learning-what-is-customer-identity-and-access-management.html	Customer Identity and Access Management (CIAM) solutions empower businesses to safeguard their customer data by controlling access, managing and monitoring security settings, and more.
+cyber-learning-what-is-customer-identity-and-access-management.html	CIAM solutions offer a range of features, including secure registration processes, self-service account management, consent and preference management.
+cyber-learning-what-is-customer-identity-and-access-management.html	They also provide single sign-on and multi-factor authentication features.
+cyber-learning-what-is-data-loss-prevention-dlp.html	Data Loss Prevention, or DLP, is a set of policies, practices, and solutions that combine to prevent sensitive data from escaping the organization’s internal data stores.
+cyber-learning-what-is-data-loss-prevention-dlp.html	DLP strategies and solutions focus on both protecting data from outside interference and internal threats.
+cyber-learning-what-is-data-loss-prevention-dlp.html	DLP technologies often use rules to discover and classify sensitive data, so that administrators can identify areas of risk.
+cyber-learning-what-is-data-loss-prevention-dlp.html	Extra layers of protection can then be applied to those areas.
+cyber-learning-what-is-data-loss-prevention-dlp.html	DLP technologies often have methods of automatically detecting anomalous or unwanted behavior and triggering automated responses to shut down threats.
+cyber-learning-what-is-data-loss-prevention-dlp.html	Organizations often adopt data loss prevention solutions because they struggle to manage the sheer volume of internal data natively.
+cyber-learning-what-is-data-loss-prevention-dlp.html	Most governments and industries will also have regulations that make adopting a data loss prevention solution a necessity.
+cyber-learning-what-is-database-activity-monitoring-dam.html	It involves a suite of tools that actively monitors and analyzes database activity to detect and report on fraudulent or undesirable behavior.
+cyber-learning-what-is-database-activity-monitoring-dam.html	These tools combine network-based monitoring and native audit information to provide a comprehensive picture of database activity, enabling real-time analysis and reporting.
+cyber-learning-what-is-database-activity-monitoring-dam.html	By leveraging data classification, vulnerability management, application-level analysis, intrusion prevention, and identity and access management integration, Database Activity Monitoring software provide a source of truth for historical breach events, supporting breach investigations.
+cyber-learning-what-is-database-activity-monitoring-dam.html	Additionally, DAM technology enables continuous and real-time monitoring and alerting on anomalies to ensure the protection of sensitive data from external hackers and malicious insiders.
+cyber-learning-what-is-dcshadow-attack.html	The DCShadow attack allows attackers with privileged credentials to create a rogue Domain Controller (DC) and mimic it by replicating malicious objects in the Active Directory (AD) environment.
+cyber-learning-what-is-dcshadow-attack.html	Unlike a privilege escalation attack, DCShadow is a post-exploitation attack that is typically used in the late stage of an attack's kill chain.
+cyber-learning-what-is-dcshadow-attack.html	The purpose of this attack is to create persistence within the target organization's infrastructure by replicating malicious changes to the domain via the replication process, allowing the attacker to maintain a foothold within the system.
+cyber-learning-what-is-logging-as-a-service-laas.html	It aggregates logs from multiple sources such as web servers and IoT devices, providing a comprehensive view of system activity.
+cyber-learning-what-is-logging-as-a-service-laas.html	By implementing filtering and alerting capabilities, LaaS allows for proactive monitoring of log data, ensuring timely responses to potential issues.
+cyber-learning-what-is-logging-as-a-service-laas.html	LaaS also plays a crucial role in system state monitoring, facilitating informed decisions regarding application scaling and resource allocation.
+cyber-learning-what-is-logging-as-a-service-laas.html	Similar to other cloud-based services like PaaS (Platform as a Service) and SaaS (Software as a Service), LaaS eliminates the need for local infrastructure maintenance, simplifying log management and enhancing operational efficiency.
+cyber-learning-what-is-mdr-managed-detection-and-response.html	Imagine a 24/7 security team – that's MDR.
+cyber-learning-what-is-mdr-managed-detection-and-response.html	Experts use advanced tools and their knowledge to find suspicious activity, investigate incidents, and stop threats like malware and data breaches.
+cyber-learning-what-is-mdr-managed-detection-and-response.html	MDR is ideal for organizations lacking resources or expertise to manage their own security operations.
+cyber-learning-what-is-mdr-managed-detection-and-response.html	By outsourcing to an MDR provider, they gain access to latest tech and experienced professionals, staying ahead of cyber threats (599 characters).
+cyber-learning-what-is-personally-identifiable-information-pii.html	This includes direct identifiers, such as passport information, and quasi-identifiers like race, which can be combined to pinpoint an individual.
+cyber-learning-what-is-personally-identifiable-information-pii.html	PII can be categorized as either sensitive or non-sensitive.
+cyber-learning-what-is-personally-identifiable-information-pii.html	Sensitive PII (e.g., full name, SSN, medical records) requires secure transmission and storage to minimize harm, while non-sensitive PII (e.g., zip code, gender) is less critical but still requires robust security measures to prevent potential risks.
+cyber-learning-what-is-personally-identifiable-information-pii.html	Organizations leverage the concept of PII to define their data-handling responsibilities and fulfill security and compliance obligations.
+cyber-learning-what-is-pgp-encryption.html	It provides the ability to encrypt and decrypt emails, safeguarding their contents from unauthorized access.
+cyber-learning-what-is-pgp-encryption.html	PGP also employs digital signatures to authenticate email messages, ensuring their authenticity and preventing tampering.
+cyber-learning-what-is-pgp-encryption.html	Additionally, PGP enables the encryption of files, providing an extra layer of protection for sensitive data.
+cyber-learning-what-is-pgp-encryption.html	Developed in 1991 by Paul Zimmerman, PGP was initially used to facilitate secure communication on bulletin board system computer servers.
+cyber-learning-what-is-pgp-encryption.html	Over time, it has become widely recognized and standardized, gaining support from various applications, including email.
+cyber-learning-what-is-privileged-access-management-as-a-service-pamaas.html	These accounts have elevated permissions, granting access to critical systems and data.
+cyber-learning-what-is-privileged-access-management-as-a-service-pamaas.html	PAM as a Service offers centralized access control, enabling organizations to manage access to privileged accounts from a single platform, thus reducing the risk of unauthorized access.
+cyber-learning-what-is-privileged-access-management-as-a-service-pamaas.html	One of its key features is password management, providing secure storage and rotation of passwords for privileged accounts to prevent unauthorized use.
+cyber-learning-what-is-privileged-access-management-as-a-service-pamaas.html	Additionally, it facilitates session monitoring and recording, allowing organizations to track privileged user activities and detect any suspicious behavior.
+cyber-learning-what-is-privileged-access-management-as-a-service-pamaas.html	Some solutions also incorporate privileged user behavior analytics to identify anomalies and potential security threats.
+cyber-learning-what-is-privileged-access-management-as-a-service-pamaas.html	Access request and approval workflows streamline the process of granting access to privileged accounts, ensuring proper authorization and compliance with security policies.
+cyber-learning-what-is-privileged-access-management-as-a-service-pamaas.html	Integration with identity management systems ensures consistent access control across the organization.
+cyber-learning-what-is-privileged-access-management-as-a-service-pamaas.html	PAM as a Service also offers compliance reporting capabilities, allowing organizations to demonstrate adherence to regulatory requirements and internal security standards.
+cyber-learning-what-is-privileged-access-management-as-a-service-pamaas.html	Overall, PAM as a Service helps organizations strengthen their security posture by mitigating insider threats, preventing unauthorized access, and maintaining compliance.
+cyber-learning-what-is-ransomware.html	This type of malicious software locks critical data and demands a ransom for its release, often causing severe operational and financial disruptions.
+cyber-learning-what-is-ransomware.html	As ransomware attacks become more sophisticated and widespread, understanding this threat and how to effectively counter it is crucial for any organization.
+cyber-learning-what-is-ransomware.html	This blog will provide an in-depth look at ransomware, its evolution, and strategies for safeguarding your business against this persistent and evolving threat.
+cyber-learning-what-is-saml.html	Security Assertion Markup Language (SAML) is an open standard that allows identity providers (IdPs) to securely pass authorization credentials to service providers (SPs).
+cyber-learning-what-is-saml.html	This simplifies login management by eliminating the need for users to maintain multiple sets of credentials for different websites or applications.
+cyber-learning-what-is-saml.html	The key benefits of SAML include support for federated identity management, allowing users to access multiple services with a single set of credentials.
+cyber-learning-what-is-saml.html	It also enables Single-Sign On (SSO), providing a seamless login experience for users by eliminating the need to enter credentials for each service.
+cyber-learning-what-is-saml.html	SAML is particularly valuable in cloud computing environments, where it supports the secure integration of SaaS solutions and federated identity management.
+cyber-learning-what-is-spear-phishing.html	Attackers gather intel from sources like social media and craft emails appearing to be from trusted sources.
+cyber-learning-what-is-spear-phishing.html	These emails reference relevant topics or personal details, often containing malicious links or attachments.
+cyber-learning-what-is-spear-phishing.html	Clicking these triggers malware downloads or data breaches, exploiting trust and urgency.
+cyber-learning-what-is-spear-phishing.html	Vigilance includes verifying addresses, scrutinizing attachments, and avoiding suspicious links.
+cyber-learning-what-is-spear-phishing.html	Organizations should use email filtering and educate employees to mitigate risks.
+cyber-learning-what-is-the-cyber-kill-chain.html	It consists of seven stages: Reconnaissance, Weaponization, Delivery, Exploitation, Installation, Command and Control (C2), and Actions on Objectives.
+cyber-learning-what-is-the-cyber-kill-chain.html	Reconnaissance involves gathering information about the target, while Weaponization involves creating or obtaining malicious tools.
+cyber-learning-what-is-the-cyber-kill-chain.html	Delivery entails transmitting these tools to the target system, followed by Exploitation, where vulnerabilities are leveraged to gain access.
+cyber-learning-what-is-the-cyber-kill-chain.html	Installation involves establishing persistence within the system.
+cyber-learning-what-is-the-cyber-kill-chain.html	Command and Control is the establishment of remote communication channels, enabling control over the compromised system.
+cyber-learning-what-is-the-cyber-kill-chain.html	Finally, Actions on Objectives involve carrying out the attacker's goals, such as data theft or system disruption.
+cyber-learning-what-is-the-cyber-kill-chain.html	Understanding this chain helps organizations anticipate and thwart cyber threats, allowing for more effective cybersecurity strategies.
+cyber-learning-what-is-the-mitre-attack-framework.html	MITRE ATT&CK (Adversarial Tactics, Techniques, and Common Knowledge) is a comprehensive framework that categorizes adversary behaviors, providing a detailed taxonomy of adversary actions for both attackers and defenders.
+cyber-learning-what-is-the-mitre-attack-framework.html	Originating from MITRE's Fort Meade Experiment in 2013, ATT&CK has evolved into a knowledge base reflecting the attack lifecycle and targeted platforms.
+cyber-learning-what-is-the-mitre-attack-framework.html	Its core components include tactics (short-term attack goals) and techniques (means of achieving goals), supplemented with usage data and metadata.
+cyber-learning-what-is-the-mitre-attack-framework.html	ATT&CK serves as a valuable resource for understanding adversary behaviors, facilitating defense strategies, and improving post-compromise detection through its three iterations: ATT&CK for Enterprise (Windows, Mac, Linux, Cloud), ATT&CK for Mobile (iOS, Android), and ATT&ACK for ICS (ICS networks).
+cyber-learning-what-is-the-nist-cybersecurity-framework.html	The NIST Cybersecurity Framework (NIST CSF) is a set of guidelines, best practices, standards, and recommendations developed by the National Institute of Standards and Technology (NIST), which is a non-regulatory agency of the United States Department of Commerce.
+cyber-learning-what-is-the-nist-cybersecurity-framework.html	It was created to help organizations, especially those critical to national infrastructure, manage and improve their cybersecurity risk management processes.
+cyber-learning-what-is-the-nist-cybersecurity-framework.html	The framework is designed to be flexible, voluntary, and adaptable to various organizations regardless of their size, sector, or cybersecurity maturity level.
+cyber-learning-what-is-the-nist-cybersecurity-framework.html	It provides a common language for organizations to understand, manage, and communicate their cybersecurity risk posture effectively.
+cyber-learning-what-is-user-activity-monitoring-uam.html	UAM may be deployed for several reasons including assisting in the detection and termination of insider threats, whether unintentional or with malicious intent.
+cyber-learning-what-is-user-activity-monitoring-uam.html	The range of monitoring and the methods used depends on the objectives of the company.
+cyber-learning-what-is-user-activity-monitoring-uam.html	The implementation of user activity monitoring ensures that businesses can more easily identify suspicious behavior and mitigate risks before they result in data breaches.
+cyber-learning-what-is-user-activity-monitoring-uam.html	User Activity Monitoring, which is sometimes called User Activity Tracking, is a form of surveillance, but provides a proactive view of end user activity to identify any misuse of access privileges or data protection policies either through ignorance or malicious intent.
+cyber-learning-what-is-user-and-entity-behavior-analytics-ueba.html	User Entity Behavior Analytics (UEBA) is a cybersecurity technology that monitors the behavior of users and entities within an organization's network to detect and mitigate potential security threats.
+cyber-learning-what-is-user-and-entity-behavior-analytics-ueba.html	UEBA solutions use machine learning algorithms and statistical models to analyze patterns of user behavior and identify anomalies that could indicate a security breach.
+cyber-learning-what-is-user-and-entity-behavior-analytics-ueba.html	UEBA solutions can track various user activities such as login attempts, file access, and email usage to build a profile of each user's behavior.
+cyber-learning-what-is-user-and-entity-behavior-analytics-ueba.html	By analyzing these profiles, UEBA solutions can detect suspicious behavior that deviates from normal usage patterns.
+cyber-learning-what-is-user-and-entity-behavior-analytics-ueba.html	For example, UEBA may detect a user attempting to access files outside of their normal work hours or attempting to access sensitive files that are not relevant to their job role.
+cyber-learning-what-is-user-and-entity-behavior-analytics-ueba.html	UEBA can also analyze entity behavior, which refers to the behavior of non-human entities such as servers, applications, and IoT devices.
+cyber-learning-what-is-user-and-entity-behavior-analytics-ueba.html	By monitoring entity behavior, UEBA can detect potential security breaches caused by compromised entities or suspicious activity from external entities.
+cyber-learning-what-is-vendor-privileged-access-management.html	Vendor Privileged Access Management (VPAM) is a specialized implementation of Privileged Access Management (PAM) tailored to manage and monitor the access of vendor employees.
+cyber-learning-what-is-vendor-privileged-access-management.html	By restricting access based on the principle of least privilege, VPAM limits vendor employees to only the essential permissions required for their specific tasks.
+cyber-learning-what-is-vendor-privileged-access-management.html	Additionally, VPAM monitors the activities of vendor employees with elevated access, allowing organizations to detect and mitigate any suspicious or unauthorized behavior.
+cyber-learning-what-is-vendor-privileged-access-management.html	This comprehensive approach minimizes the risk of malicious actors or accidental data leaks, protecting sensitive information from potential breaches.
+cyber-learning-what-is-zero-trust-security.html	A Zero Trust Architecture complies with the principle “never trust, always verify.” This guiding concept has existed since John Kindervag created the term at Forrester Research.
+cyber-learning-what-is-zero-trust-security.html	A Zero Trust Architecture imposes access control to prevent unauthorized access and lateral movement inside an environment and guidelines based on context—including the user’s position and location, device, and data sought.
+cyber-learning-what-is-zero-trust-security.html	Establishing a zero trust architecture necessitates control and visibility over the environment’s users and traffic, including encrypted traffic; monitoring and verification of traffic between parts of the environment; and strong multi-factor authentication (MFA) methods other than passwords, such as biometrics or one-time codes.
+freeware-inactive-users-reporter.html	Thousands of companies are currently using this tool:
+how-to-active-directory-accounts-created-in-past-24-hours.html	Audit Failed Login Attempts in AD
+how-to-active-directory-accounts-created-in-past-24-hours.html	Audit Permissions Changes in AD
+how-to-active-directory-accounts-created-in-past-24-hours.html	Password Expiry Notification
+how-to-add-a-domain-controller-in-active-directory.html	Audit Failed Login Attempts in AD
+how-to-add-a-domain-controller-in-active-directory.html	Audit Permissions Changes in AD
+how-to-add-a-domain-controller-in-active-directory.html	How to Check the Health of Active Directory
+how-to-add-a-domain-controller-in-active-directory.html	Password Expiry Notification
+how-to-add-remove-ad-groups-and-objects-in-groups-with-powershell.html	Export AD Users to CSV using PowerShell
+how-to-add-remove-ad-groups-and-objects-in-groups-with-powershell.html	List All Active Directory Users using PowerShell
+how-to-add-remove-ad-groups-and-objects-in-groups-with-powershell.html	10 PowerShell Commands for AD Management
+how-to-add-remove-ad-groups-and-objects-in-groups-with-powershell.html	Password Expiry Notification
+how-to-assign-permissions-to-files-folders-through-group-policy.html	How to Audit File Access Events
+how-to-assign-permissions-to-files-folders-through-group-policy.html	Audit File and Folder Deletion
+how-to-assign-permissions-to-files-folders-through-group-policy.html	How to Get an NTFS Permissions Report
+how-to-audit-account-logon-events-in-active-directory.html	How to Check Active Directory User Login History
+how-to-audit-account-logon-events-in-active-directory.html	How to Find Account Lockout Source and Cause in Active Directory
+how-to-audit-account-logon-events-in-active-directory.html	Audit Failed Logon Attempts in AD
+how-to-audit-account-logon-events-in-active-directory.html	Password Expiry Notification
+how-to-audit-changes-made-to-group-policy-objects.html	Audit Failed Login Attempts in AD
+how-to-audit-changes-made-to-group-policy-objects.html	How to Restore Deleted AD Objects
+how-to-audit-changes-made-to-group-policy-objects.html	Password Expiry Notification
+how-to-audit-data-access-in-ms-teams-and-sharepoint-online.html	Find Sensitive Data in SharePoint Online and MS Teams
+how-to-audit-data-access-in-ms-teams-and-sharepoint-online.html	Track Privilege Escalation in MS Teams and SharePoint Online
+how-to-audit-data-access-in-ms-teams-and-sharepoint-online.html	How to Enable Auditing and Check MS Teams Audit Logs
+how-to-audit-file-and-folder-deletion-on-file-servers.html	How to Audit File Access Events
+how-to-audit-file-and-folder-deletion-on-file-servers.html	How To Audit File and Folder Activities on File Servers
+how-to-audit-file-and-folder-deletion-on-file-servers.html	How to Get an NTFS Permissions Report
+how-to-audit-organizational-units-changes-in-active-directory.html	Audit Failed Login Attempts in AD
+how-to-audit-organizational-units-changes-in-active-directory.html	Audit Permissions Changes in AD
+how-to-audit-organizational-units-changes-in-active-directory.html	Password Expiry Notification
+how-to-audit-permission-changes-in-onedrive-for-business-objects.html	Check Login History in Office 365
+how-to-audit-permission-changes-in-onedrive-for-business-objects.html	Get SharePoint Online Permissions Report
+how-to-audit-permission-changes-in-sharepoint.html	How to Check SharePoint Permissions
+how-to-audit-permission-changes-in-sharepoint.html	How to Find Who Deleted a File on SharePoint
+how-to-audit-privilege-escalation-in-ms-teams-and-sharepoint-online.html	Find Sensitive Data in SharePoint Online and MS Teams
+how-to-audit-privilege-escalation-in-ms-teams-and-sharepoint-online.html	Track Data Access in MS Teams and SharePoint Online
+how-to-audit-privilege-escalation-in-ms-teams-and-sharepoint-online.html	Check Login History in Microsoft Office 365
+how-to-audit-sharing-changes-in-sharepoint-online.html	Find Sensitive Data in SharePoint Online and MS Teams
+how-to-audit-sharing-changes-in-sharepoint-online.html	Track Privilege Escalation in MS Teams and SharePoint Online
+how-to-audit-sharing-changes-in-sharepoint-online.html	Check Login History in Microsoft Office 365
+how-to-audit-user-account-changes-in-active-directory.html	Audit Failed Login Attempts in AD
+how-to-audit-user-account-changes-in-active-directory.html	How to Restore Deleted AD Objects
+how-to-audit-user-account-changes-in-active-directory.html	Find AD Account Lockouts Source
+how-to-audit-user-account-changes-in-active-directory.html	Password Expiry Notification
+how-to-audit-user-activities-across-microsoft-365.html	How to Find Admin Users in Microsoft 365
+how-to-audit-user-activities-across-microsoft-365.html	How To Check if MFA is Enabled in Microsoft 365
+how-to-audit-user-activities-across-microsoft-365.html	Check Login History in Microsoft 365
+how-to-audit-who-logged-into-a-computer-and-when.html	Track User Logon Session Time in AD
+how-to-audit-who-logged-into-a-computer-and-when.html	Detect Last Logon Date and Time for AD Users
+how-to-audit-who-logged-into-a-computer-and-when.html	Audit Failed Logon Attempts in AD
+how-to-audit-who-logged-into-a-computer-and-when.html	Password Expiry Notification
+how-to-automate-powershell-scripts-with-task-scheduler.html	PowerShell Scripting Beginner Tutorial Guide
+how-to-automate-powershell-scripts-with-task-scheduler.html	10 PowerShell Commands to Better Manage Active Directory
+how-to-automate-powershell-scripts-with-task-scheduler.html	Commonly Used Office 365 PowerShell Commands
+how-to-automate-powershell-scripts-with-task-scheduler.html	Password Expiry Notification
+how-to-backup-and-restore-group-policy-objects.html	Audit Failed Login Attempts in AD
+how-to-backup-and-restore-group-policy-objects.html	How to Restore Deleted AD Objects
+how-to-backup-and-restore-group-policy-objects.html	Track Who Deleted a GPO in Active Directory
+how-to-backup-and-restore-group-policy-objects.html	Password Expiry Notification
+how-to-change-account-lockout-policy-in-active-directory.html	How to Find Account Lockout Source and Cuase in AD
+how-to-change-account-lockout-policy-in-active-directory.html	How to Audit Failed Login Attempts in AD
+how-to-change-account-lockout-policy-in-active-directory.html	How to Check AD User Login History
+how-to-change-account-lockout-policy-in-active-directory.html	Password Expiry Notification
+how-to-check-active-directory-health.html	Audit Failed Login Attempts in AD
+how-to-check-active-directory-health.html	Audit Permissions Changes in AD
+how-to-check-active-directory-health.html	Password Expiry Notification
+how-to-check-active-directory-replication.html	Audit Failed Login Attempts in AD
+how-to-check-active-directory-replication.html	Audit Permissions Changes in AD
+how-to-check-active-directory-replication.html	How to Check the Health of Active Directory
+how-to-check-active-directory-replication.html	Password Expiry Notification
+how-to-check-ad-user-account-status-using-powershell.html	Audit Failed Login Attempts in AD
+how-to-check-ad-user-account-status-using-powershell.html	Audit Permissions Changes in AD
+how-to-check-ad-user-account-status-using-powershell.html	Password Expiry Notification
+how-to-check-entra-id-azure-ad-activity-audit-logs.html	Track Logons Outside of Trusted Locations in Entra ID
+how-to-check-entra-id-azure-ad-activity-audit-logs.html	Track Deleted Users in Entra ID
+how-to-check-entra-id-azure-ad-activity-audit-logs.html	Check Login History in Microsoft 365
+how-to-check-fsmo-role-changes.html	How to Check Active Directory User Login History
+how-to-check-fsmo-role-changes.html	How to Find Account Lockout Source and Cause in Active Directory
+how-to-check-fsmo-role-changes.html	Audit Failed Logon Attempts in AD
+how-to-check-fsmo-role-changes.html	Password Expiry Notification
+how-to-check-if-mfa-is-enabled-in-microsoft-365.html	Track Logons Outside of Trusted Locations in Azure AD
+how-to-check-if-mfa-is-enabled-in-microsoft-365.html	What is Error Code: 53003 and How to Fix it?
+how-to-check-if-mfa-is-enabled-in-microsoft-365.html	Check Login History in Microsoft 365
+how-to-check-login-activity-history-in-microsoft-office-365.html	Check Microsoft Office 365 Audit Logs
+how-to-check-login-activity-history-in-microsoft-office-365.html	Enable Mailbox Auditing in Office 365
+how-to-check-login-activity-history-in-microsoft-office-365.html	Get SharePoint Online Permissions Report
+how-to-check-logs-in-netapp-cluster-mode.html	Audit Permission Changes on File Servers
+how-to-check-logs-in-netapp-cluster-mode.html	Audit File and Folder Deletion
+how-to-check-logs-in-netapp-cluster-mode.html	How to Get an NTFS Permissions Report
+how-to-check-who-last-modified-a-file-in-windows.html	How to Audit File Access Events
+how-to-check-who-last-modified-a-file-in-windows.html	Assign Permissions to Files and Folders through Group Policy
+how-to-check-who-last-modified-a-file-in-windows.html	How to Get an NTFS Permissions Report
+how-to-compare-permissions-in-active-directory.html	Audit Failed Login Attempts in AD
+how-to-compare-permissions-in-active-directory.html	Audit Permissions Changes in AD
+how-to-compare-permissions-in-active-directory.html	Password Expiry Notification
+how-to-compare-permissions-in-exchange-server.html	How to Monitor Non-Owner Mailbox Access
+how-to-compare-permissions-in-exchange-server.html	Track Changes Made to Exchange Server
+how-to-compare-permissions-in-file-server.html	How to Audit File Access Events
+how-to-compare-permissions-in-file-server.html	Audit File and Folder Activities on Windows File Servers
+how-to-compare-permissions-in-file-server.html	How to Get an NTFS Permissions Report
+how-to-configure-alerts-for-active-directory-in-event-viewer.html	Audit Failed Login Attempts in AD
+how-to-configure-alerts-for-active-directory-in-event-viewer.html	Audit Permissions Changes in AD
+how-to-configure-alerts-for-active-directory-in-event-viewer.html	Password Expiry Notification
+how-to-create-an-event-log-clear-report.html	How to Track Active Directory Changes
+how-to-create-an-event-log-clear-report.html	How to Track Group Policy Changes
+how-to-create-an-event-log-clear-report.html	How to Track File Server Changes
+how-to-create-and-manage-access-review-in-microsoft-entra-id.html	Track Logons Outside of Trusted Locations in Entra ID
+how-to-create-and-manage-access-review-in-microsoft-entra-id.html	Track Deleted Users in Entra ID
+how-to-create-and-manage-access-review-in-microsoft-entra-id.html	Check Login History in Microsoft 365
+how-to-create-modify-and-remove-user-in-active-directory-using-powershell.html	Get-ADUser -Identity Justin- Hammer -Properties * | select name,samaccountname,company,title,department,city,state,country,description,employeenumber,postalcode Modify Users in Active Directory Use the Set-ADUser CMDlet to modify the user in AD.
+how-to-create-modify-and-remove-user-in-active-directory-using-powershell.html	New-ADUser -Name "Neal Gamby" -Path "OU=NBC,DC=LPDE4,DC=local" -GivenName "nEAL" -Surname " Gamby " -SamAccountName "Neal.Gamby " -AccountPassword (ConvertTo-SecureString -AsPlainText “webdir123R” -Force ) -ChangePasswordAtLogon $True -DisplayName "Neal Gamby" -Enabled $True -Type iNetOrgPerson Conclusion To ensure security of your Active Directory it is important to keep track of user creation, modification and deletion activities.
+how-to-create-modify-and-remove-user-in-active-directory-using-powershell.html	Export AD Users to CSV using PowerShell
+how-to-create-modify-and-remove-user-in-active-directory-using-powershell.html	List All Active Directory Users using PowerShell
+how-to-create-modify-and-remove-user-in-active-directory-using-powershell.html	10 PowerShell Commands for AD Management
+how-to-create-modify-and-remove-user-in-active-directory-using-powershell.html	Password Expiry Notification
+how-to-delegate-rights-to-unlock-account.html	How to Find Account Lockout Source in Active Directory
+how-to-delegate-rights-to-unlock-account.html	What are the Common Causes of Account Lockouts
+how-to-delegate-rights-to-unlock-account.html	Audit Failed Login Attempts in Active Directory
+how-to-delegate-rights-to-unlock-account.html	Password Expiry Notification
+how-to-detect-illicit-applications-in-microsoft-entra-id.html	What is Error Code 53003 and How to Fix it?
+how-to-detect-illicit-applications-in-microsoft-entra-id.html	Track Deleted Users in Azure Active Directory
+how-to-detect-illicit-applications-in-microsoft-entra-id.html	Check Login History in Microsoft Office 365
+how-to-detect-illicit-applications-in-microsoft-entra-id.html	Windows Active Directory Auditing
+how-to-detect-mailbox-permission-changes-in-exchange-online.html	Enable Mailbox Auditing in Office 365
+how-to-detect-mailbox-permission-changes-in-exchange-online.html	Check Login History in Microsoft Office 365
+how-to-detect-who-deleted-a-gpo-in-active-directory.html	Audit Failed Login Attempts in AD
+how-to-detect-who-deleted-a-gpo-in-active-directory.html	How to Restore Deleted AD Objects
+how-to-detect-who-deleted-a-gpo-in-active-directory.html	Password Expiry Notification
+how-to-detect-who-was-accessing-a-shared-mailbox-in-office-365-with-powershell.html	How to Enable Mailbox Auditing in Office 365
+how-to-detect-who-was-accessing-a-shared-mailbox-in-office-365-with-powershell.html	Detect Mailbox Permission Changes in Exchange Online
+how-to-detect-who-was-accessing-a-shared-mailbox-in-office-365-with-powershell.html	Check Login History in Office 365
+how-to-disable-control-panel-using-group-policy.html	Audit Failed Login Attempts in AD
+how-to-disable-control-panel-using-group-policy.html	Password Expiry Notification
+how-to-disable-inactive-user-accounts-using-powershell.html	Search-ADAccount –UsersOnly –AccountInactive –TimeSpan $timespan | Disable-ADAccount How Lepide Helps A simpler, more straightforward approach to disable inactive user accounts is to use the Lepide Data Security Platform.
+how-to-enable-active-directory-recycle-bin.html	Restore Deleted Active Directory Objects using Recycle Bin
+how-to-enable-active-directory-recycle-bin.html	Track Who Deleted a GPO in AD
+how-to-enable-active-directory-recycle-bin.html	Password Expiry Notification
+how-to-enable-active-directory-security-auditing.html	Audit Failed Login Attempts in AD
+how-to-enable-active-directory-security-auditing.html	How to Restore Deleted AD Objects
+how-to-enable-active-directory-security-auditing.html	Find AD Account Lockouts Source
+how-to-enable-active-directory-security-auditing.html	Password Expiry Notification
+how-to-enable-auditing-and-check-ms-teams-audit-logs.html	How to Track Privilege Escalation in MS Teams
+how-to-enable-auditing-and-check-ms-teams-audit-logs.html	How to Track Data Access in MS Teams
+how-to-enable-auditing-and-check-ms-teams-audit-logs.html	How to Find Sensitive Data in MS Teams
+how-to-enable-auditing-for-sharepoint-online.html	How to Get SharePoint Online Permissions Report
+how-to-enable-auditing-for-sharepoint-online.html	Track Data Access in SharePoint Online
+how-to-enable-auditing-for-sharepoint-online.html	Find Sensitive Data in SharePoint Online
+how-to-enable-auditing-for-sharepoint-online.html	SharePoint On-premise Auditing
+how-to-enable-file-folder-access-auditing-windows-server.html	How to Audit File Access Events
+how-to-enable-file-folder-access-auditing-windows-server.html	How to Locate and Classify Files Containing Sensitive Data
+how-to-enable-file-folder-access-auditing-windows-server.html	How to Get an NTFS Permissions Report
+how-to-enable-mailbox-auditing-of-exchange-online.html	Detect Mailbox Permission Changes in Exchange Online
+how-to-enable-mailbox-auditing-of-exchange-online.html	Check Login History in Microsoft Office 365
+how-to-enable-sql-server-auditing-and-view-audit-logs.html	How to List User Roles in SQL Server
+how-to-export-active-directory-users-to-csv-using-powershell.html	Get Members of Active Directory Group using PowerShell
+how-to-export-active-directory-users-to-csv-using-powershell.html	List All Active Directory Users using PowerShell
+how-to-export-active-directory-users-to-csv-using-powershell.html	10 PowerShell Commands for AD Management
+how-to-export-active-directory-users-to-csv-using-powershell.html	Password Expiry Notification
+how-to-export-members-of-a-particular-ad-group-using-poweshell.html	How to Export AD Users to CSV using PowerShell
+how-to-export-members-of-a-particular-ad-group-using-poweshell.html	How to List All Active Directory Users using PowerShell
+how-to-export-members-of-a-particular-ad-group-using-poweshell.html	10 PowerShell Commands for Active Directory Management
+how-to-export-members-of-a-particular-ad-group-using-poweshell.html	Password Expiry Notification
+how-to-find-a-file-and-check-if-it-exists-with-powershell.html	How to Audit File Access Events
+how-to-find-a-file-and-check-if-it-exists-with-powershell.html	Assign Permissions to Files and Folders through Group Policy
+how-to-find-a-file-and-check-if-it-exists-with-powershell.html	How to Get an NTFS Permissions Report
+how-to-find-admin-users-in-microsoft-365.html	Check Microsoft Office 365 Audit Logs
+how-to-find-admin-users-in-microsoft-365.html	Check Login History in Microsoft 365
+how-to-find-admin-users-in-microsoft-365.html	How to View Microsoft 365 Login Attempts
+how-to-find-and-export-disabled-ad-users.html	Get Members of Active Directory Group using PowerShell
+how-to-find-and-export-disabled-ad-users.html	List All Active Directory Users using PowerShell
+how-to-find-and-export-disabled-ad-users.html	Export Active Directory Users to CSV
+how-to-find-and-export-disabled-ad-users.html	Password Expiry Notification
+how-to-find-azure-ad-sign-in-logs-using-powershell.html	Track Logons Outside of Trusted Locations in Entra ID
+how-to-find-azure-ad-sign-in-logs-using-powershell.html	Track Deleted Users in Entra ID
+how-to-find-azure-ad-sign-in-logs-using-powershell.html	Check Login History in Microsoft 365
+how-to-find-bad-password-attempts-in-active-directory.html	Check Last Password Change Date in Active Directory
+how-to-find-bad-password-attempts-in-active-directory.html	Check Password Changes & Resets in Active Directory
+how-to-find-bad-password-attempts-in-active-directory.html	Find Source of Account Lockouts
+how-to-find-bad-password-attempts-in-active-directory.html	Password Expiry Notification
+how-to-find-empty-folders-using-powershell.html	How to Audit File Access Events
+how-to-find-empty-folders-using-powershell.html	Assign Permissions to Files and Folders through Group Policy
+how-to-find-empty-folders-using-powershell.html	How to Get an NTFS Permissions Report
+how-to-find-failed-logon-attempts-source-in-active-directory.html	How to Check Active Directory User Login History
+how-to-find-failed-logon-attempts-source-in-active-directory.html	Detect Last Logon Date and Time for AD Users
+how-to-find-failed-logon-attempts-source-in-active-directory.html	Audit Failed Logon Attempts in AD
+how-to-find-failed-logon-attempts-source-in-active-directory.html	Password Expiry Notification
+how-to-find-last-password-changed-date-for-an-active-directory-user-account.html	Notify AD Users for Password Expiration
+how-to-find-last-password-changed-date-for-an-active-directory-user-account.html	Get List of Users with Password Never Expires
+how-to-find-last-password-changed-date-for-an-active-directory-user-account.html	Check Password Changes and Resets in Active Directory
+how-to-find-last-password-changed-date-for-an-active-directory-user-account.html	Password Expiry Notification
+how-to-find-out-when-an-object-was-created-in-active-directory.html	Audit Failed Login Attempts in AD
+how-to-find-out-when-an-object-was-created-in-active-directory.html	How to Restore Deleted AD Objects
+how-to-find-out-when-an-object-was-created-in-active-directory.html	Find AD Account Lockouts Source
+how-to-find-out-when-an-object-was-created-in-active-directory.html	Password Expiry Notification
+how-to-find-out-who-unlocked-a-user-account-in-ad.html	Find Account Lockout Source and Cause in Active Directory
+how-to-find-out-who-unlocked-a-user-account-in-ad.html	How to Audit Failed Login Attempts in AD
+how-to-find-out-who-unlocked-a-user-account-in-ad.html	How to Check AD User Login History
+how-to-find-out-who-unlocked-a-user-account-in-ad.html	Password Expiry Notification
+how-to-find-sensitive-data-in-sharepoint-online-and-ms-teams.html	Track Data Access in MS Teams and SharePoint Online
+how-to-find-sensitive-data-in-sharepoint-online-and-ms-teams.html	Track Privilege Escalation in MS Teams and SharePoint Online
+how-to-find-sensitive-data-in-sharepoint-online-and-ms-teams.html	Check Login History in Microsoft Office 365
+how-to-find-users-who-have-direct-permissions-on-file-shares.html	How to Audit File Access Events
+how-to-find-users-who-have-direct-permissions-on-file-shares.html	How to Get an NTFS Permissions Report on File and Folders
+how-to-find-users-who-have-direct-permissions-on-file-shares.html	How to Audit Permission Changes on File Servers
+how-to-find-weak-passwords-in-active-directory-with-powershell.html	Install-Module DSInternals Use Test-PasswordQuality Cmdlet to Find Week Passwords Next, you need to create a password dictionary.
+how-to-find-weak-passwords-in-active-directory-with-powershell.html	Find Bad Password Attempts in Active Directory
+how-to-find-weak-passwords-in-active-directory-with-powershell.html	Check Password Change History in Active Directory
+how-to-find-weak-passwords-in-active-directory-with-powershell.html	Get List of Users with Password Never Expires
+how-to-find-weak-passwords-in-active-directory-with-powershell.html	Password Expiry Notification
+how-to-find-who-accessed-or-modified-a-file-or-folder-in-windows.html	How to Audit File Access Events
+how-to-find-who-accessed-or-modified-a-file-or-folder-in-windows.html	How to Get an NTFS Permissions Report on File and Folders
+how-to-find-who-accessed-or-modified-a-file-or-folder-in-windows.html	How to Audit Permission Changes on File Servers
+how-to-find-who-added-a-user-to-the-domain-admins-group.html	How to Check Active Directory User Login History
+how-to-find-who-added-a-user-to-the-domain-admins-group.html	How to Find Account Lockout Source and Cause in Active Directory
+how-to-find-who-added-a-user-to-the-domain-admins-group.html	Audit Failed Logon Attempts in AD
+how-to-find-who-added-a-user-to-the-domain-admins-group.html	Password Expiry Notification
+how-to-find-who-deleted-a-file-on-sharepoint.html	Enable Auditing in SharePoint Online
+how-to-find-who-deleted-a-file-on-sharepoint.html	Get Permissions Report in SharePoint Online
+how-to-find-who-deleted-a-file-on-sharepoint.html	Find Sensitive Data in SharePoint Online
+how-to-find-who-has-access-to-what-data.html	How to Audit File Access Events
+how-to-find-who-has-access-to-what-data.html	How to Get an NTFS Permissions Report on File and Folders
+how-to-find-who-has-access-to-what-data.html	How to Audit Permission Changes on File Servers
+how-to-fix-broken-registry-items-in-windows.html	Audit Failed Login Attempts in AD
+how-to-fix-broken-registry-items-in-windows.html	Audit Permissions Changes in AD
+how-to-fix-broken-registry-items-in-windows.html	How to Check the Health of Active Directory
+how-to-fix-broken-registry-items-in-windows.html	Password Expiry Notification
+how-to-fix-error-code-53003.html	Track Logons Outside of Trusted Locations in Azure AD
+how-to-fix-error-code-53003.html	Track Deleted Users in Azure AD
+how-to-fix-error-code-53003.html	Check Login History in Microsoft 365
+how-to-get-a-sharepoint-online-permissions-report.html	Enable Auditing in SharePoint Online
+how-to-get-a-sharepoint-online-permissions-report.html	Track Data Access in SharePoint Online
+how-to-get-a-sharepoint-online-permissions-report.html	Find Sensitive Data in SharePoint Online
+how-to-get-a-sharepoint-site-permissions-report.html	How to Check Who Deleted a File on SharePoint
+how-to-get-a-sharepoint-site-permissions-report.html	Get Permissions Report in SharePoint Online
+how-to-get-a-sharepoint-site-permissions-report.html	Find Sensitive Data in SharePoint Online
+how-to-get-acl-for-folders-and-subfolders.html	How to Audit File Access Events
+how-to-get-acl-for-folders-and-subfolders.html	How to Get an NTFS Permissions Report on File and Folders
+how-to-get-acl-for-folders-and-subfolders.html	How to Audit Permission Changes on File Servers
+how-to-get-active-directory-users-group-membership.html	Export AD Users to CSV using PowerShell
+how-to-get-active-directory-users-group-membership.html	List All Active Directory Users using PowerShell
+how-to-get-active-directory-users-group-membership.html	Get List of Active Directory Group Members
+how-to-get-active-directory-users-group-membership.html	How to Check AD User Account Status using PowerShell
+how-to-get-active-directory-users-group-membership.html	Password Expiry Notification
+how-to-get-an-active-directory-user-permissions-report.html	Compare Permissions in Active Directory
+how-to-get-an-active-directory-user-permissions-report.html	Audit Permission Changes in Active Directory
+how-to-get-an-active-directory-user-permissions-report.html	How To Find Source of Account Lockouts
+how-to-get-an-active-directory-user-permissions-report.html	Password Expiry Notification
+how-to-get-an-exchange-online-mailbox-permissions-report.html	Enable Mailbox Auditing in Office 365
+how-to-get-an-exchange-online-mailbox-permissions-report.html	Detect Mailbox Permission Changes in Exchange Online
+how-to-get-an-exchange-online-mailbox-permissions-report.html	Check Login History in Microsoft Office 365
+how-to-get-an-external-sharing-report-in-sharepoint-online.html	Get SharePoint Online Permissions Report
+how-to-get-an-external-sharing-report-in-sharepoint-online.html	How to Enable SharePoint Online Auditing
+how-to-get-an-external-sharing-report-in-sharepoint-online.html	Audit Sharing Settings Changes in SharePoint Online
+how-to-get-an-ntfs-permissions-report-using-powershell.html	How to Audit File Access Events
+how-to-get-an-ntfs-permissions-report-using-powershell.html	Audit Permission Changes on File Servers
+how-to-get-an-ntfs-permissions-report-using-powershell.html	Difference Between Share and NTFS Permissions?
+how-to-get-user-permissions-in-sql-server.html	How to Enable SQL Server Auditing and View Audit Logs
+how-to-identify-overshared-sharepoint-folders.html	How to Check Who Deleted a File on SharePoint
+how-to-identify-overshared-sharepoint-folders.html	Get Permissions Report in SharePoint Online
+how-to-identify-overshared-sharepoint-folders.html	Find Sensitive Data in SharePoint Online
+how-to-identify-overshared-sharepoint-sites.html	How to Check Who Deleted a File on SharePoint
+how-to-identify-overshared-sharepoint-sites.html	Get Permissions Report in SharePoint Online
+how-to-identify-overshared-sharepoint-sites.html	Find Sensitive Data in SharePoint Online
+how-to-identify-suspicious-insider-activity-using-active-directory.html	Find Bad Password Attempts in Active Directory
+how-to-identify-suspicious-insider-activity-using-active-directory.html	Find Source of Frequent Account Lockouts
+how-to-identify-suspicious-insider-activity-using-active-directory.html	Check User Login History in Active Directory
+how-to-identify-suspicious-insider-activity-using-active-directory.html	Windows Active Directory Auditing
+how-to-identify-the-source-of-account-lockouts-in-active-directory.html	How to Audit Failed Login Attempts in AD
+how-to-identify-the-source-of-account-lockouts-in-active-directory.html	How to Audit Permissions Changes in AD
+how-to-identify-the-source-of-account-lockouts-in-active-directory.html	How to Check AD User Login History
+how-to-identify-the-source-of-account-lockouts-in-active-directory.html	Password Expiry Notification
+how-to-install-active-directory-users-and-computers-aduc.html	Check Last Password Change Date in Active Directory
+how-to-install-active-directory-users-and-computers-aduc.html	Check Password Changes & Resets in Active Directory
+how-to-install-active-directory-users-and-computers-aduc.html	Find Source of Account Lockouts
+how-to-install-active-directory-users-and-computers-aduc.html	Password Expiry Notification
+how-to-investigate-risky-sign-ins-in-microsoft-entra-id.html	Track Logons Outside of Trusted Locations in Entra ID
+how-to-investigate-risky-sign-ins-in-microsoft-entra-id.html	Track Deleted Users in Entra ID
+how-to-investigate-risky-sign-ins-in-microsoft-entra-id.html	Check Login History in Microsoft 365
+how-to-list-all-active-directory-users-using-powershell.html	Export AD Users to CSV using PowerShell
+how-to-list-all-active-directory-users-using-powershell.html	Get Members of an Active Directory using PowerShell
+how-to-list-all-active-directory-users-using-powershell.html	How to Check AD User Account Status using PowerShell
+how-to-list-all-active-directory-users-using-powershell.html	Password Expiry Notification
+how-to-list-all-computers-in-an-organizational-unit-ou.html	Audit Failed Login Attempts in AD
+how-to-list-all-computers-in-an-organizational-unit-ou.html	Audit Permissions Changes in AD
+how-to-list-all-computers-in-an-organizational-unit-ou.html	How to Check the Health of Active Directory
+how-to-list-all-computers-in-an-organizational-unit-ou.html	Password Expiry Notification
+how-to-list-all-user-accounts-on-a-windows-system-using-powershell.html	Export AD Users to CSV using PowerShell
+how-to-list-all-user-accounts-on-a-windows-system-using-powershell.html	List All Active Directory Users using PowerShell
+how-to-list-all-user-accounts-on-a-windows-system-using-powershell.html	PowerShell to List Domain Controllers in Active Directory
+how-to-list-all-user-accounts-on-a-windows-system-using-powershell.html	Password Expiry Notification
+how-to-list-and-filter-users-in-entra-id-using-powershell.html	Track Logons Outside of Trusted Locations in Entra ID
+how-to-list-and-filter-users-in-entra-id-using-powershell.html	Track Deleted Users in Entra ID
+how-to-list-and-filter-users-in-entra-id-using-powershell.html	Check Login History in Microsoft 365
+how-to-list-domain-controllers-in-active-directory.html	How to Check Active Directory User Login History
+how-to-list-domain-controllers-in-active-directory.html	How to Find Account Lockout Source and Cause in Active Directory
+how-to-list-domain-controllers-in-active-directory.html	Audit Failed Logon Attempts in AD
+how-to-list-domain-controllers-in-active-directory.html	Password Expiry Notification
+how-to-list-scheduled-tasks-on-windows-machines-with-powershell.html	Export AD Users to CSV using PowerShell
+how-to-list-scheduled-tasks-on-windows-machines-with-powershell.html	Get Members of an Active Directory using PowerShell
+how-to-list-scheduled-tasks-on-windows-machines-with-powershell.html	10 PowerShell Commands for AD Management
+how-to-list-scheduled-tasks-on-windows-machines-with-powershell.html	Password Expiry Notification
+how-to-list-shared-mailboxes-members-permissions-with-powershell.html	Enable Mailbox Auditing in Office 365
+how-to-list-shared-mailboxes-members-permissions-with-powershell.html	Detect Mailbox Permission Changes in Exchange Online
+how-to-list-shared-mailboxes-members-permissions-with-powershell.html	How to Get an Exchange Online Mailbox Permissions Report
+how-to-list-user-roles-in-sql-server.html	How to Enable SQL Server Auditing
+how-to-list-user-roles-in-sql-server.html	SQL Server Security Best Practices
+how-to-locate-and-classify-files-containing-sensitive-data.html	What is a Data Classification Matrix?
+how-to-locate-and-classify-files-containing-sensitive-data.html	What is a Data Classification Policy?
+how-to-manage-inactive-accounts-in-active-directory.html	Audit Failed Login Attempts in AD
+how-to-manage-inactive-accounts-in-active-directory.html	Audit Permissions Changes in AD
+how-to-manage-inactive-accounts-in-active-directory.html	Password Expiry Notification
+how-to-map-network-drives-or-shared-folders-using-group-policy.html	Back Up and Restore Group Policy Objects
+how-to-map-network-drives-or-shared-folders-using-group-policy.html	Password Expiry Notification
+how-to-monitor-folders-for-new-files-using-powershell.html	How to Audit File Access Events
+how-to-monitor-folders-for-new-files-using-powershell.html	Check File and Folder Deletion on Windows File Server
+how-to-monitor-folders-for-new-files-using-powershell.html	How to Check File and Folder Activities
+how-to-monitor-mailbox-teams-and-onedrive-activity.html	How to Find Admin Users in Microsoft 365
+how-to-monitor-mailbox-teams-and-onedrive-activity.html	How To Check if MFA is Enabled in Microsoft 365
+how-to-monitor-mailbox-teams-and-onedrive-activity.html	Check Login History in Microsoft 365
+how-to-monitor-privileged-active-directory-group-changes.html	How to Find Account Lockout Source and Cuase in AD
+how-to-monitor-privileged-active-directory-group-changes.html	How to Audit Failed Login Attempts in AD
+how-to-monitor-privileged-active-directory-group-changes.html	How to Check AD User Login History
+how-to-monitor-the-health-of-exchange-server.html	Enable Mailbox Auditing in Office 365
+how-to-monitor-the-health-of-exchange-server.html	Detect Mailbox Permission Changes in Exchange Online
+how-to-monitor-the-health-of-exchange-server.html	Check Login History in Microsoft Office 365
+how-to-monitor-user-activity-in-windows-computers.html	Track User Logon Session Time in AD
+how-to-monitor-user-activity-in-windows-computers.html	Detect Last Logon Date and Time for AD Users
+how-to-monitor-user-activity-in-windows-computers.html	Audit Failed Logon Attempts in AD
+how-to-monitor-user-activity-in-windows-computers.html	Password Expiry Notification
+how-to-notify-active-directory-users-when-their-password-is-about-to-expire.html	Find Last Password Changed Date forAD Users
+how-to-notify-active-directory-users-when-their-password-is-about-to-expire.html	Get List of AD Users with Password Never Expires
+how-to-notify-active-directory-users-when-their-password-is-about-to-expire.html	Audit Password Changes and Resets in Active Directory
+how-to-powershell-get-adgroup-to-list-active-directory-groups.html	Export AD Users to CSV using PowerShell
+how-to-powershell-get-adgroup-to-list-active-directory-groups.html	Get Members of an Active Directory using PowerShell
+how-to-powershell-get-adgroup-to-list-active-directory-groups.html	Get-ADUser to List All Active Directory Users
+how-to-powershell-get-adgroup-to-list-active-directory-groups.html	Password Expiry Notification
+how-to-powershell-to-get-a-list-of-all-users-from-a-specific-ou.html	How to Check Active Directory User Login History
+how-to-powershell-to-get-a-list-of-all-users-from-a-specific-ou.html	How to Find Account Lockout Source and Cause in Active Directory
+how-to-powershell-to-get-a-list-of-all-users-from-a-specific-ou.html	Audit Failed Logon Attempts in AD
+how-to-powershell-to-get-a-list-of-all-users-from-a-specific-ou.html	Password Expiry Notification
+how-to-powershell-to-get-and-export-azure-ad-users-to-csv.html	What is Error Code 53003 and How to Fix it?
+how-to-powershell-to-get-and-export-azure-ad-users-to-csv.html	Track Deleted Users in Azure Active Directory
+how-to-powershell-to-get-and-export-azure-ad-users-to-csv.html	Check Login History in Microsoft Office 365
+how-to-powershell-to-get-and-export-azure-ad-users-to-csv.html	Windows Active Directory Auditing
+how-to-powershell-to-get-folder-permissions.html	How to Audit File Access Events
+how-to-powershell-to-get-folder-permissions.html	Audit Permission Changes on File Servers
+how-to-powershell-to-get-folder-permissions.html	Get NTFS Permissions Report using PowerShell
+how-to-reset-passwords-in-active-directory.html	Find Bad Password Attempts in Active Directory
+how-to-reset-passwords-in-active-directory.html	Check Password Change History in Active Directory
+how-to-reset-passwords-in-active-directory.html	Get List of Users with Password Never Expires
+how-to-reset-passwords-in-active-directory.html	Password Expiry Notification
+how-to-restore-deleted-objects-in-active-directory.html	What is Active Directory Recycle Bin and How to Enable It?
+how-to-restore-deleted-objects-in-active-directory.html	Track Who Deleted a GPO in AD
+how-to-restore-deleted-objects-in-active-directory.html	Password Expiry Notification
+how-to-see-who-accessed-or-downloaded-sharepoint-files.html	How to Check Who Deleted a File on SharePoint
+how-to-see-who-accessed-or-downloaded-sharepoint-files.html	Get Permissions Report in SharePoint Online
+how-to-see-who-accessed-or-downloaded-sharepoint-files.html	Find Sensitive Data in SharePoint Online
+how-to-set-up-alerts-in-exchange-online.html	Enable Mailbox Auditing in Office 365
+how-to-set-up-alerts-in-exchange-online.html	Detect Mailbox Permission Changes in Exchange Online
+how-to-set-up-alerts-in-exchange-online.html	Check Login History in Microsoft Office 365
+how-to-set-up-alerts-in-sharepoint-online.html	Get SharePoint Online Permissions Report
+how-to-set-up-alerts-in-sharepoint-online.html	How to Enable SharePoint Online Auditing
+how-to-set-up-alerts-in-sharepoint-online.html	Audit Sharing Settings Changes in SharePoint Online
+how-to-track-active-directory-users-with-passwords-set-to-never-expire.html	Audit Failed Login Attempts in AD
+how-to-track-active-directory-users-with-passwords-set-to-never-expire.html	Audit Permissions Changes in AD
+how-to-track-active-directory-users-with-passwords-set-to-never-expire.html	Password Expiry Notification
+how-to-track-and-audit-active-directory-group-membership-changes.html	Audit Failed Login Attempts in AD
+how-to-track-and-audit-active-directory-group-membership-changes.html	How to Restore Deleted AD Objects
+how-to-track-and-audit-active-directory-group-membership-changes.html	Find AD Account Lockouts Source
+how-to-track-and-audit-active-directory-group-membership-changes.html	Password Expiry Notification
+how-to-track-changes-in-active-directory.html	Audit Failed Login Attempts in AD
+how-to-track-changes-in-active-directory.html	How to Restore Deleted AD Objects
+how-to-track-changes-in-active-directory.html	Find AD Account Lockouts Source
+how-to-track-changes-in-active-directory.html	Password Expiry Notification
+how-to-track-changes-in-exchange-2016-made-by-admins.html	Enable Mailbox Auditing in Office 365
+how-to-track-changes-in-exchange-2016-made-by-admins.html	Detect Mailbox Permission Changes in Exchange Online
+how-to-track-changes-in-exchange-2016-made-by-admins.html	Check Login History in Microsoft Office 365
+how-to-track-changes-made-to-files-of-shared-folder.html	How to Audit File Access Events
+how-to-track-changes-made-to-files-of-shared-folder.html	Audit File and Folder Activities on Windows File Servers
+how-to-track-changes-made-to-files-of-shared-folder.html	How to Get an NTFS Permissions Report
+how-to-track-changes-made-to-your-files-and-folders.html	How to Audit File Access Events
+how-to-track-changes-made-to-your-files-and-folders.html	How to Locate and Classify Files Containing Sensitive Data
+how-to-track-changes-made-to-your-files-and-folders.html	How to Get an NTFS Permissions Report
+how-to-track-deleted-users-in-azure-active-directory.html	Try it out for yourself today with our free trial.
+how-to-track-deleted-users-in-azure-active-directory.html	Track Logons Outside of Trusted Locations in Azure AD
+how-to-track-deleted-users-in-azure-active-directory.html	Track Deleted Users in Azure AD
+how-to-track-deleted-users-in-azure-active-directory.html	Check Login History in Microsoft 365
+how-to-track-exchange-server-mailbox-permission-changes.html	Track Exchange Server Shared Mailboxes Access
+how-to-track-file-and-folder-activities-on-windows-file-servers.html	How to Audit File Access Events
+how-to-track-file-and-folder-activities-on-windows-file-servers.html	How to Locate and Classify Files Containing Sensitive Data
+how-to-track-file-and-folder-activities-on-windows-file-servers.html	How to Get an NTFS Permissions Report
+how-to-track-files-by-owner-with-or-without-powershell.html	How to Audit File Access Events
+how-to-track-files-by-owner-with-or-without-powershell.html	Audit File and Folder Activities on Windows File Servers
+how-to-track-files-by-owner-with-or-without-powershell.html	How to Get an NTFS Permissions Report
+how-to-track-last-logon-date-and-time-for-active-directory-users.html	Audit Failed Logon Attempts in AD
+how-to-track-last-logon-date-and-time-for-active-directory-users.html	Track Active Directory User Logon/Logoff Time
+how-to-track-last-logon-date-and-time-for-active-directory-users.html	Password Expiry Notification
+how-to-track-login-password-changes-in-sql-server.html	How to Enable SQL Server Auditing and View Audit Logs
+how-to-track-logons-outside-of-trusted-locations-in-azure-ad.html	Check Login Activities in Microsoft Office 365
+how-to-track-logons-outside-of-trusted-locations-in-azure-ad.html	Track Deleted Users in Azure Active Directory
+how-to-track-logons-outside-of-trusted-locations-in-azure-ad.html	Microsoft Office 365 Auditing
+how-to-track-most-visited-sites-in-sharepoint.html	How to Audit SharePoint Changes
+how-to-track-most-visited-sites-in-sharepoint.html	How to Audit SharePoint Permissions Changes
+how-to-track-password-changes-and-resets-in-active-directory.html	Audit Failed Login Attempts in AD
+how-to-track-password-changes-and-resets-in-active-directory.html	How to Reset Passwords in Active Directory
+how-to-track-password-changes-and-resets-in-active-directory.html	Find AD Account Lockouts Source
+how-to-track-password-changes-and-resets-in-active-directory.html	Password Expiry Notification
+how-to-track-permission-and-configuration-changes-in-microsoft-365.html	How to Find Admin Users in Microsoft 365
+how-to-track-permission-and-configuration-changes-in-microsoft-365.html	How To Check if MFA is Enabled in Microsoft 365
+how-to-track-permission-and-configuration-changes-in-microsoft-365.html	Check Login History in Microsoft 365
+how-to-track-permission-changes-in-active-directory.html	Audit Failed Login Attempts in AD
+how-to-track-permission-changes-in-active-directory.html	How to Restore Deleted AD Objects
+how-to-track-permission-changes-in-active-directory.html	Find AD Account Lockouts Source
+how-to-track-permission-changes-in-active-directory.html	Password Expiry Notification
+how-to-track-permission-changes-on-file-servers.html	How to Audit File Access Events
+how-to-track-permission-changes-on-file-servers.html	Audit File and Folder Activities on Windows File Servers
+how-to-track-permission-changes-on-file-servers.html	How to Get an NTFS Permissions Report
+how-to-track-permissions-applied-on-files-and-folders-in-windows-file-server.html	How to Audit File Access Events
+how-to-track-permissions-applied-on-files-and-folders-in-windows-file-server.html	Audit Permission Changes on File Servers
+how-to-track-permissions-applied-on-files-and-folders-in-windows-file-server.html	How to Get an NTFS Permissions Report
+how-to-track-privileged-user-activities-in-active-directory.html	Audit Failed Login Attempts in AD
+how-to-track-privileged-user-activities-in-active-directory.html	How to Identify Privileged Users in AD
+how-to-track-privileged-user-activities-in-active-directory.html	Find AD Account Lockouts Source
+how-to-track-privileged-user-activities-in-active-directory.html	Password Expiry Notification
+how-to-track-shared-exchange-mailboxes-access.html	How to Track Permission Changes on Exchange Server Mailboxes
+how-to-track-user-and-computer-account-deletion-in-active-directory.html	Find Account Lockouts Source in AD
+how-to-track-user-and-computer-account-deletion-in-active-directory.html	Audit AD User Account Changes
+how-to-track-user-and-computer-account-deletion-in-active-directory.html	Password Expiry Notification
+how-to-track-user-creation-in-active-directory.html	Audit Failed Login Attempts in AD
+how-to-track-user-creation-in-active-directory.html	Audit Permissions Changes in AD
+how-to-track-user-creation-in-active-directory.html	Password Expiry Notification
+how-to-track-user-logon-session-time-in-active-directory.html	Audit Failed Logon Attempts in AD
+how-to-track-user-logon-session-time-in-active-directory.html	Find Active Directory User’s Last Logon Time and Date
+how-to-track-user-logon-session-time-in-active-directory.html	Password Expiry Notification
+how-to-track-who-disabled-a-user-in-active-directory.html	Track User Creation in Active Directory
+how-to-track-who-disabled-a-user-in-active-directory.html	Track Who Enabled a User in Active Directory
+how-to-track-who-disabled-a-user-in-active-directory.html	Audit User Account Changes in Active Directory
+how-to-track-who-disabled-a-user-in-active-directory.html	Password Expiry Notification
+how-to-track-who-read-files-on-your-windows-file-servers.html	Audit Permission Changes on File Servers
+how-to-track-who-read-files-on-your-windows-file-servers.html	Audit File and Folder Deletion
+how-to-track-who-read-files-on-your-windows-file-servers.html	How to Get an NTFS Permissions Report
+how-to-transfer-fsmo-roles.html	How to Check Active Directory User Login History
+how-to-transfer-fsmo-roles.html	How to Find Account Lockout Source and Cause in Active Directory
+how-to-transfer-fsmo-roles.html	Audit Failed Logon Attempts in AD
+how-to-transfer-fsmo-roles.html	Password Expiry Notification
+how-to-troubleshoot-addc-could-not-be-contacted.html	Audit Failed Login Attempts in AD
+how-to-troubleshoot-addc-could-not-be-contacted.html	Audit Permissions Changes in AD
+how-to-troubleshoot-addc-could-not-be-contacted.html	How to Check the Health of Active Directory
+how-to-troubleshoot-addc-could-not-be-contacted.html	Password Expiry Notification
+how-to-unlock-enable-disable-ad-accounts-with-powershell.html	Export AD Users to CSV using PowerShell
+how-to-unlock-enable-disable-ad-accounts-with-powershell.html	List All Active Directory Users using PowerShell
+how-to-unlock-enable-disable-ad-accounts-with-powershell.html	10 PowerShell Commands for AD Management
+how-to-unlock-enable-disable-ad-accounts-with-powershell.html	Password Expiry Notification
+how-to-use-get-adcomputer-cmdlet-in-powershell.html	Export AD Users to CSV using PowerShell
+how-to-use-get-adcomputer-cmdlet-in-powershell.html	List All Active Directory Users using PowerShell
+how-to-use-get-adcomputer-cmdlet-in-powershell.html	Get List of Active Directory Group Members
+how-to-use-get-adcomputer-cmdlet-in-powershell.html	Password Expiry Notification
+how-to-using-powershell-to-delete-files.html	How to Audit File Access Events
+how-to-using-powershell-to-delete-files.html	How to Get an NTFS Permissions Report on File and Folders
+how-to-using-powershell-to-delete-files.html	How to Audit Permission Changes on File Servers
+how-to-view-active-directory-audit-logs.html	How to Check Active Directory User Login History
+how-to-view-active-directory-audit-logs.html	How to Find Account Lockout Source and Cause in Active Directory
+how-to-view-active-directory-audit-logs.html	Audit Failed Logon Attempts in AD
+how-to-view-active-directory-audit-logs.html	Password Expiry Notification
+how-to-view-microsoft-365-login-attempts.html	Check Microsoft Office 365 Audit Logs
+how-to-view-microsoft-365-login-attempts.html	Check Login History in Microsoft 365
+how-to-view-microsoft-365-login-attempts.html	Get SharePoint Online Permissions Report
+how-to-view-sql-server-database-file-locations.html	How to Enable SQL Server Auditing
+how-to-view-sql-server-database-file-locations.html	SQL Server Security Best Practices
+how-to-what-is-entra-id-sign-in-error-code-50126.html	Track Logons Outside of Trusted Locations in Entra ID
+how-to-what-is-entra-id-sign-in-error-code-50126.html	Track Deleted Users in Entra ID
+how-to-what-is-entra-id-sign-in-error-code-50126.html	Check Login History in Microsoft 365
+how-to-who-changed-file-and-folder-permissions.html	How to Audit File Access Events
+how-to-who-changed-file-and-folder-permissions.html	Assign Permissions to Files and Folders through Group Policy
+how-to-who-changed-file-and-folder-permissions.html	How to Get an NTFS Permissions Report
+how-to-who-enabled-a-user-in-active-directory.html	Track User Creation in Active Directory
+how-to-who-enabled-a-user-in-active-directory.html	Audit User Account Changes in Active Directory
+how-to-who-enabled-a-user-in-active-directory.html	Password Expiry Notification
+index.html	Your Active Directory is exposed.
+index.html	Lepide helps you see and fix Active Directory and data risks before attackers can exploit them.
+index.html	You’ve lost control of your directories .
+index.html	Your data is paying the price.
+index.html	Explore how Lepide fixes the problem →
+index.html	How Lepide helps you take back control .
+index.html	The Lepide Data Security Platform gives you complete visibility and control across Active Directory, files, and Microsoft 365 – in minutes.
+index.html	Delivering real business outcomes for your team.
+index.html	Built by sysadmins, for sysadmins.
+index.html	Turn the lights on across your Active Directory / Entra ID and your files / folders with fast, detailed, easy to understand audit reports.
+index.html	Easily see who has access to sensitive data, identify users with excessive permissions, and automate zero trust.
+index.html	Real-time alerts, pre-defined threat models, and automated workflows enable hands-off, automated threat detection and response.
+index.html	Learn more about the platform.
+index.html	See why admins and security leaders both love Lepide .
+index.html	Take the first step in protecting your data.
+index.html	Most threats start with Active Directory.
+index.html	That’s how attackers get the access they need to extract your sensitive data.
+index.html	Use our powerful free tools to get started.
+kb-active-directory-advanced-configuration-guide.html	For information on installation, please see https://www.lepide.com/knowledgebase/?page_id=3806855170&slug=prerequisites-lepide-data-security-platform .
+kb-active-directory-advanced-configuration-guide.html	NOTE: Before continuing, ensure that the https://www.lepide.com/knowledgebase/?page_id=3806855170&slug=prerequisites-lepide-data-security-platform to audit the domain are met
+kb-adding-a-component-exchange-online.html	NOTE: The instructions on how to generate the Client ID and Secret Key and how to generate the ThumbPrint are given in the https://www.lepide.com/knowledgebase/?page_id=3863969795&slug=configuration-steps-exchange-online section.
+kb-adding-a-component-for-active-directory-lepide-trust.html	https://www.lepide.com/knowledgebase/?page_id=3829563398&slug=configuration-steps-active-directory
+kb-adding-a-component-for-entra-id-azure-ad-lepide-trust.html	https://www.lepide.com/knowledgebase/?page_id=3887333453&slug=adding-a-component-entra-id-azure-ad
+kb-adding-a-component-for-exchange-online-lepide-trust.html	https://www.lepide.com/knowledgebase/?page_id=3857842185&slug=adding-a-component-exchange-online
+kb-adding-a-component-for-onedrive-lepide-trust.html	https://www.lepide.com/knowledgebase/?page_id=3887366145&slug=adding-a-component-onedrive
+kb-adding-a-component-for-sharepoint-online-lepide-trust.html	https://www.lepide.com/knowledgebase/?page_id=3858956291&slug=adding-a-component-sharepoint-online
+kb-adding-a-component-for-windows-file-server-lepide-trust.html	https://www.lepide.com/knowledgebase/?page_id=3835920387&slug=configuration-steps-windows-file-server
+kb-configuration-steps-for-active-directory-lepide-trust.html	Before configuring Active Directory for Lepide Trust, check the following: To see what the Prerequisites and Requirements are for Active Directory, click here: https://www.lepide.com/knowledgebase/?page_id=3829399557&slug=prerequisites-and-requirements-active-directory
+kb-configuration-steps-for-active-directory-lepide-trust.html	If not click here: https://www.lepide.com/knowledgebase/?page_id=3829563398&slug=configuration-steps-active-directory
+kb-configuration-steps-for-active-directory-lepide-trust.html	For information on configuring Active Directory with least privileges, click here: https://www.lepide.com/knowledgebase/?page_id=3837722625&slug=least-privilege-configuration-for-auditing
+kb-configuration-steps-for-entra-id-azure-ad-lepide-trust.html	Before configuring Entra ID for Lepide Trust, check the following: To see what the Prerequisites and Requirements are for Entra ID, click here: https://www.lepide.com/knowledgebase/?page_id=3887366295&slug=prerequisites-and-requirements-entra-id-azure-ad
+kb-configuration-steps-for-entra-id-azure-ad-lepide-trust.html	If not click here: https://www.lepide.com/knowledgebase/?page_id=3887333453&slug=adding-a-component-entra-id-azure-ad
+kb-configuration-steps-for-entra-id-azure-ad-lepide-trust.html	For information on configuring Entra ID with least privileges, click here: https://www.lepide.com/knowledgebase/?page_id=3837722625&slug=least-privilege-configuration-for-auditing
+kb-configuration-steps-for-exchange-online-lepide-trust.html	Before configuring Exchange Online for Lepide Trust, check the following: To see what the Prerequisites and Requirements are for Exchange Online, click here: https://www.lepide.com/knowledgebase/?page_id=3854499853&slug=prerequisites-and-requirements-exchange-online
+kb-configuration-steps-for-exchange-online-lepide-trust.html	If not click here: https://www.lepide.com/knowledgebase/?page_id=3857842185&slug=adding-a-component-exchange-online
+kb-configuration-steps-for-exchange-online-lepide-trust.html	For information on configuring Exchange Online with least privileges, click here: https://www.lepide.com/knowledgebase/?page_id=3837722625&slug=least-privilege-configuration-for-auditing
+kb-configuration-steps-for-onedrive-lepide-trust.html	Before configuring Exchange Online for Lepide Trust, check the following: To see what the Prerequisites and Requirements are for OneDrive, click here: https://www.lepide.com/knowledgebase/?page_id=3887267843&slug=prerequisites-and-requirements-onedrive
+kb-configuration-steps-for-onedrive-lepide-trust.html	If not click here: https://www.lepide.com/knowledgebase/?page_id=3887366145&slug=adding-a-component-onedrive
+kb-configuration-steps-for-onedrive-lepide-trust.html	For information on configuring OneDrive with least privileges, click here: https://www.lepide.com/knowledgebase/?page_id=3837722625&slug=least-privilege-configuration-for-auditing
+kb-configuration-steps-for-sharepoint-online-lepide-trust.html	Before configuring SharePoint Online for Lepide Trust, check the following: To see what the Prerequisites and Requirements are for SharePoint Online, click here: https://www.lepide.com/knowledgebase/?page_id=3859120129&slug=prerequisites-and-requirements-sharepoint-online
+kb-configuration-steps-for-sharepoint-online-lepide-trust.html	If not click here: https://www.lepide.com/knowledgebase/?page_id=3858956291&slug=adding-a-component-sharepoint-online
+kb-configuration-steps-for-sharepoint-online-lepide-trust.html	For information on configuring SharePoint Online with least privileges, click here: https://www.lepide.com/knowledgebase/?page_id=3837722625&slug=least-privilege-configuration-for-auditing
+kb-configuration-steps-for-windows-file-server-lepide-trust.html	Before configuring Windows File Server for Lepide Trust, check the following: To see what the Prerequisites and Requirements are for Windows File Server, click here: https://www.lepide.com/knowledgebase/?page_id=3836248084&slug=pre-requisites-and-requirements-windows-file-server
+kb-configuration-steps-for-windows-file-server-lepide-trust.html	If not click here: https://www.lepide.com/knowledgebase/?page_id=3835920387&slug=configuration-steps-windows-file-server
+kb-configuration-steps-for-windows-file-server-lepide-trust.html	For information on configuring Windows File Server with least privileges, click here: https://www.lepide.com/knowledgebase/?page_id=3837722625&slug=least-privilege-configuration-for-auditing
+kb-configuration-steps-google-workspace.html	Go to the Google Cloud Console ( https://console.developer.google.com/start/api?id=appactivity )
+kb-configuring-with-least-privilege-exchange-online.html	https://www.lepide.com/knowledgebase/?page_id=3837722625&slug=least-privilege-configuration-for-auditing
+kb-configuring-with-least-privilege-for-active-directory-lepide-trust.html	https://www.lepide.com/knowledgebase/?page_id=3837722625&slug=least-privilege-configuration-for-auditing
+kb-configuring-with-least-privilege-for-entra-id-azure-ad-lepide-trust.html	https://www.lepide.com/knowledgebase/?page_id=3837722625&slug=least-privilege-configuration-for-auditing
+kb-configuring-with-least-privilege-for-entra-id.html	https://www.lepide.com/knowledgebase/?page_id=3837722625&slug=least-privilege-configuration-for-auditing
+kb-configuring-with-least-privilege-for-microsoft-copilot.html	https://www.lepide.com/knowledgebase/?page_id=3837722625&slug=least-privilege-configuration-for-auditing
+kb-configuring-with-least-privilege-for-microsoft-teams.html	https://www.lepide.com/knowledgebase/?page_id=3837722625&slug=least-privilege-configuration-for-auditing
+kb-configuring-with-least-privilege-for-onedrive-lepide-trust.html	https://www.lepide.com/knowledgebase/?page_id=3837722625&slug=least-privilege-configuration-for-auditing
+kb-configuring-with-least-privilege-for-onedrive.html	https://www.lepide.com/knowledgebase/?page_id=3837722625&slug=least-privilege-configuration-for-auditing
+kb-configuring-with-least-privilege-for-sharepoint-online-lepide-trust.html	https://www.lepide.com/knowledgebase/?page_id=3837722625&slug=least-privilege-configuration-for-auditing
+kb-configuring-with-least-privilege-for-windows-file-servers-lepide-trust.html	https://www.lepide.com/knowledgebase/?page_id=3837722625&slug=least-privilege-configuration-for-auditing
+kb-configuring-with-least-privilege-netapp.html	https://www.lepide.com/knowledgebase/?page_id=3837722625&slug=least-privilege-configuration-for-auditing
+kb-configuring-with-least-privilege-sharepoint-online.html	https://www.lepide.com/knowledgebase/?page_id=3837722625&slug=least-privilege-configuration-for-auditing
+kb-configuring-with-least-privilege-windows-file-server.html	https://www.lepide.com/knowledgebase/?page_id=3837722625&slug=least-privilege-configuration-for-auditing
+kb-configuring-with-least-privileges-active-directory.html	https://www.lepide.com/knowledgebase/?page_id=3837722625&slug=least-privilege-configuration-for-auditing
+kb-enable-logon-and-logoff-events-monitoring.html	The installer file for this module will come with setup file, which you can download from https://www.lepide.com/start-free-trial.html .
+kb-excessive-file-copy-read-events-and-disk-space-growth-on-file-server.html	5. lnk Extension Not Excluded in Policy
+kb-excessive-file-copy-read-events-and-disk-space-growth-on-file-server.html	6. msg and .ix Extensions Also Generating Noise
+kb-file-server-advanced-guide.html	8.1.3.3.1. destination"/<Name_Volume>"">vserver audit create -vserver <Name_SVM> -destination "/<Name_Volume>"
+kb-file-server-advanced-guide.html	8.1.3.3.2. <XB>">-format XML -rotate-size <XX><XB>
+kb-file-server-advanced-guide.html	8.1.3.3.3. vserver audit show
+kb-file-server-advanced-guide.html	8.1.3.3.4. vserver audit show
+kb-file-server-advanced-guide.html	Please refer to this section: https://www.lepide.com/knowledgebase/?page_id=3839950926&slug=prerequisites-and-requirements-netapp for information about Prerequisites.
+kb-file-server-advanced-guide.html	You can also click the icon in the Right Panel, go to NetApp Filer sub-menu and click the NetApp C luster-Mode .
+kb-prerequisites-and-requirements-active-directory-lepide-trust.html	https://www.lepide.com/knowledgebase/?page_id=3829399557&slug=prerequisites-and-requirements-active-directory
+kb-prerequisites-and-requirements-entra-id-azure-ad-lepide-trust.html	https://www.lepide.com/knowledgebase/?page_id=3887366295&slug=prerequisites-and-requirements-entra-id-azure-ad
+kb-prerequisites-and-requirements-exchange-online-lepide-trust.html	https://www.lepide.com/knowledgebase/?page_id=3854499853&slug=prerequisites-and-requirements-exchange-online
+kb-prerequisites-and-requirements-onedrive-lepide-trust.html	https://www.lepide.com/knowledgebase/?page_id=3887267843&slug=prerequisites-and-requirements-onedrive
+kb-prerequisites-and-requirements-sharepoint-online-lepide-trust.html	https://www.lepide.com/knowledgebase/?page_id=3859120129&slug=prerequisites-and-requirements-sharepoint-online
+kb-prerequisites-and-requirements-sharepoint-server-lepide-trust.html	https://www.lepide.com/knowledgebase/?page_id=3852894209&slug=prerequisites-and-requirements-sharepoint-server
+kb-prerequisites-and-requirements-windows-file-servers-lepide-trust.html	https://www.lepide.com/knowledgebase/?page_id=3836248084&slug=pre-requisites-and-requirements-windows-file-server
+kb-upgrading-and-reinstalling-the-lepide-data-security-platform.html	Please refer to the following guide for further information on how to do this: https://www.lepide.com/knowledgebase/?page_id=3806003218&slug=how-to-install-the-web-console-lepide-data-security-platform
+kb-web-console-user-guide.html	For information about this, please see the following: https://www.lepide.com/knowledgebase/?page_id=4056743940&slug=e-discovery-user-guide
+kb-web-console-user-guide.html	Please refer to https://www.lepide.com/knowledgebase/?page_id=4059103234&slug=using-lepide-reports for details about Subscriptions.
+knowledgebase-library.html	Welcome to Lepide Technical Library
+knowledgebase-library.html	Explore Lepide documentation, deployment guides, configuration articles, troubleshooting resources, and technical knowledge base content.
+knowledgebase-library.html	Browse documentation under Lepide Data Security Platform.
+knowledgebase-library.html	Browse documentation under Lepide Active Directory Self Service.
+knowledgebase.html	https://lepide.atlassian.net/wiki/spaces/LEPKB/pages/3723591682/Welcome+to+AD+Auditing?atlOrigin=eyJpIjoiYTg4YTM1M2JhMjQ5NDg2MDlkNzg0MWIyNDkxYTZlNTciLCJwIjoiYyJ9
+knowledgebase.html	https://lepide.atlassian.net/wiki/spaces/LEPKB/pages/3723788291/What+is+Active+Directory?atlOrigin=eyJpIjoiOGY3ZTVhNjA2ZTA2NDAyNDkxNDMwZGViNzRkMDU3MmYiLCJwIjoiYyJ9
+knowledgebase.html	https://lepide.atlassian.net/wiki/spaces/LEPKB/pages/3723624454/What+we+do+in+AD+Auditing?atlOrigin=eyJpIjoiMWM2OTlhOWJlNzAwNDc1NDhmYWY4NTM1MDc3ZTViMjEiLCJwIjoiYyJ9
+knowledgebase.html	https://lepide.atlassian.net/wiki/spaces/LEPKB/pages/3724083201/What+s+New+and+Version+History?atlOrigin=eyJpIjoiMGY5YjdlOTcyZTA3NGNhZWFlNjk2NTFkOWRkYTJiMTQiLCJwIjoiYyJ9
+knowledgebase.html	https://lepide.atlassian.net/wiki/spaces/LEPKB/pages/3724115969/Get+Started?atlOrigin=eyJpIjoiYTE0MjMwZTIzYmFlNDJhMDkzZDk0ZDkwY2ZhYjU2ZWQiLCJwIjoiYyJ9
+knowledgebase.html	https://lepide.atlassian.net/wiki/spaces/LEPKB/pages/3723821069/Start+with+Freeware?atlOrigin=eyJpIjoiOWEyYjk5MmJhOTZhNGQyNjk3OTk1NzU0N2NlMWU4MDIiLCJwIjoiYyJ9
+knowledgebase.html	https://lepide.atlassian.net/wiki/spaces/LEPKB/pages/3723690001/Start+with+Full+Version+Free+Trial?atlOrigin=eyJpIjoiY2ZjMTNlMjc4ZGI1NGY5ZDhjM2VlZjVlZGY5YzE5ZTAiLCJwIjoiYyJ9
+knowledgebase.html	https://lepide.atlassian.net/wiki/spaces/LEPKB/pages/3724115978/Buy+a+License?atlOrigin=eyJpIjoiZTdmMDIwMjE1MjAyNGMwMTg1MmQwZWRmZWIxYmEyZTEiLCJwIjoiYyJ9
+knowledgebase.html	https://lepide.atlassian.net/wiki/spaces/LEPKB/pages/3723788309/Installation+Configuration+of+AD?atlOrigin=eyJpIjoiYzBhOGVjYWVjMmUzNGU5MGI3N2UyYTkwM2VmNjM2ZDQiLCJwIjoiYyJ9
+knowledgebase.html	https://lepide.atlassian.net/wiki/spaces/LEPKB/pages/3723690010/Requirements?atlOrigin=eyJpIjoiY2QxN2ZhYTFjZjUwNGI1YjlkMDBiMzc2ZmM1M2UyODciLCJwIjoiYyJ9
+knowledgebase.html	https://lepide.atlassian.net/wiki/spaces/LEPKB/pages/3723722777/System+Requirements?atlOrigin=eyJpIjoiNmE0Yzc4MDc3MzcxNGE0OTllZmQ4YzEzYjBiZTM2MzIiLCJwIjoiYyJ9
+knowledgebase.html	https://lepide.atlassian.net/wiki/spaces/LEPKB/pages/3723886594/Prerequisites?atlOrigin=eyJpIjoiNzdiODZiNDM4MjQ3NDI5YjkyOTUzMjlhMzI4N2FlZjEiLCJwIjoiYyJ9
+knowledgebase.html	https://lepide.atlassian.net/wiki/spaces/LEPKB/pages/3724181512/Adding+component+How+to+Guide?atlOrigin=eyJpIjoiMzIwOWRkMDIwODhjNDgwZDhhZWY0MTIxY2NhMjE2MjciLCJwIjoiYyJ9
+knowledgebase.html	https://lepide.atlassian.net/wiki/spaces/LEPKB/pages/3724279809/Principle+of+Least+Privileges+for+AD?atlOrigin=eyJpIjoiZjcyOWYzM2M0OWViNGNhOGJkYjA0Mzg3YjQ4ZmFiYWIiLCJwIjoiYyJ9
+knowledgebase.html	https://lepide.atlassian.net/wiki/spaces/LEPKB/pages/3724148744/Work+with+a+guide?atlOrigin=eyJpIjoiZDJlYzFiMzNiMzA3NDljMmJlZmRiZjhlNjIxYzEyMTgiLCJwIjoiYyJ9
+knowledgebase.html	https://lepide.atlassian.net/wiki/spaces/LEPKB/pages/3723853827/Get+started+with+a+step+card?atlOrigin=eyJpIjoiMjUwZWI5NDE4ZTExNGNiYmI5YzZhMzg5MDg0MmNmMjkiLCJwIjoiYyJ9
+knowledgebase.html	https://lepide.atlassian.net/wiki/spaces/LEPKB/pages/3723591691/Use+Cases?atlOrigin=eyJpIjoiMjZjZTA5NGMxMmJmNDEzODljN2Y0NDFkNWI2NjNlODUiLCJwIjoiYyJ9
+knowledgebase.html	https://lepide.atlassian.net/wiki/spaces/LEPKB/pages/3724083217/How+to+report+on+Admin+Group+Changes?atlOrigin=eyJpIjoiODg0ZWZhNDg3MWZiNDU1YWE2YzcyMzQ3ODVhNmYzMzUiLCJwIjoiYyJ9
+knowledgebase.html	https://lepide.atlassian.net/wiki/spaces/LEPKB/pages/3724214280/How+to+remind+Users+to+Reset+Passwords?atlOrigin=eyJpIjoiYTdjNDI5NjYwOTAzNDViOWFkNzYyODI2NmIxYTE4YWMiLCJwIjoiYyJ9
+knowledgebase.html	https://lepide.atlassian.net/wiki/spaces/LEPKB/pages/3723722787/How+to+Restore+Active+Directory+objects?atlOrigin=eyJpIjoiYWU1MWVjMjZlYTdkNDM1NGFkNzI1OTExNWQyYzc4ZGYiLCJwIjoiYyJ9
+knowledgebase.html	https://lepide.atlassian.net/wiki/spaces/LEPKB/pages/3723755522/Troubleshooting?atlOrigin=eyJpIjoiN2I5YjMzYWRiNjM3NDQwYzllYTU1ODM0N2U3NTZiZTMiLCJwIjoiYyJ9
+knowledgebase.html	https://lepide.atlassian.net/wiki/spaces/LEPKB/pages/3723591714/How+to+Troubleshoot+Account+Lockouts?atlOrigin=eyJpIjoiNTRiMTU5MzhlMTczNGIyMzkxYjFlYWZkZmFjMDA2ZGMiLCJwIjoiYyJ9
+knowledgebase.html	http://lepide.atlassian.net/wiki/spaces/LEPKB/pages/3886383105/test
+lepide-ai.html	In this webinar, we are introducing Lepide AI and show how it transforms directory and data security from raw visibility into clear, actionable decisions.
+lepide-demo.html	Privacy Policy : No mobile information will be shared with third parties/affiliates for marketing/promotional purposes.
+lepide-demo.html	All the above categories exclude text messaging originator opt-in data and consent; this information will not be shared with any third parties
+lepide-detect.html	A guided tour of the Lepide Data Security Platform, your ultimate solution for robust and proactive data and identity protection.
+lepide-identify.html	A guided tour of the Lepide Data Security Platform, your ultimate solution for robust and proactive data and identity protection.
+lepide-platform.html	I have used Lepide for a long time and have always been happy with the product.
+lepide-platform.html	The last time we did a penetration test, the vendor was very annoyed because the way I have Lepide configured caught a lot of things most people miss.
+lepide-platform.html	Senior IT Admin/Cyber Security specialist/Azure Architect Manufacturing, 250M-500M USD
+lepide-platform.html	“Lepide gave as almost instant insight into changes into our AD environment.
+lepide-platform.html	For auditing Group Policy, its reports are hands down the most intuitive.”
+lepide-platform.html	We chose Lepide as they were able to offer us threat detection and response, and a way of separating out reporting duties to a web console – all from one platform.”
+lepide-platform.html	Their sales rep answered my questions quickly, and our examiners really like the solution.
+lepide-platform.html	The solution itself is really easy to use, manage, and configure for our requirements. ”
+lepide-platform.html	Lepide allowed us to capture forensic-level data without requiring high-volume storage or additional systems.
+lepide-platform.html	Is there a trial version available?
+lepide-platform.html	Yes, Lepide offers a 20-day free trial of the Data Security Platform.
+lepide-platform.html	The best way to evaluate the platform, is to request a personalized demo.
+lepide-platform.html	Some critical use cases can be explored in an in-browser demo.
+lepide-protect.html	Take a guided tour of the Lepide Data Security Platform, your ultimate solution for robust and proactive data and identity protection.
+lepide-trust.html	Get a complete list of your admin users in Active Directory in a clean and easy report..
+live-session-a-roadmap-for-zero-trust-implementation-strategies-and-case-studies.html	Don't miss this opportunity to deepen your understanding of Zero Trust and how to implement it successfully in your organization.
+live-session-a-roadmap-for-zero-trust-implementation-strategies-and-case-studies.html	Register now to secure your spot!
+live-session-data-detection-and-response-a-new-approach-to-protect-your-sensitive-data.html	Don't miss this opportunity to upgrade your data security protocols.
+live-session-data-detection-and-response-a-new-approach-to-protect-your-sensitive-data.html	Register now to secure your spot!
+live-session-generative-ai-security-risks-and-how-to-overcome-them.html	Don't miss this opportunity to enhance your knowledge and prepare your organization for the challenges posed by generative AI.
+live-session-generative-ai-security-risks-and-how-to-overcome-them.html	Register now to secure your spot!
+live-session-how-to-implement-least-privilege-for-your-sensitive-data.html	Don’t miss the opportunity to learn actionable techniques for reducing risk and strengthening your security posture.
+live-session-introducing-lepide-data-security-platform-25-1.html	Don’t miss your chance to see how Lepide is making permissions management smarter, compliance easier, and data risk more visible than ever before.
+live-session-introducing-lepide-data-security-platform-25-1.html	Register Now and take the first step toward a more secure data environment.
+live-session-is-your-microsoft365-environment-copilot-ready.html	Spaces are limited to register now to avoid disappointment!
+live-session-lepide-guide-to-active-directory-security.html	Don't miss out on this invaluable opportunity to elevate your cybersecurity strategy and streamline compliance processes with Lepide.
+live-session-lepide-guide-to-active-directory-security.html	Register now to secure your spot in this transformative webinar.
+live-session-lepide-guide-to-effective-data-access-governance.html	Don't miss this invaluable opportunity to elevate your data access governance strategy and ensure the confidentiality and integrity of your sensitive information.
+live-session-lepide-guide-to-effective-data-access-governance.html	Register now to secure your spot in this enlightening webinar with Lepide.
+live-session-lepide-guide-to-ransomware-detection-and-response.html	Don't miss out on this critical knowledge-sharing opportunity to fortify your organization against the rising tide of ransomware threats.
+live-session-lepide-guide-to-ransomware-detection-and-response.html	Register now to secure your spot in this enlightening webinar with Lepide.
+live-session-microsoft365-copilot-security-what-are-the-risks-and-how-do-you-overcome-them.html	Don't miss this opportunity to enhance your knowledge and prepare your organization for the challenges posed by generative AI.
+live-session-microsoft365-copilot-security-what-are-the-risks-and-how-do-you-overcome-them.html	Register now to secure your spot!
+live-session-the-cost-of-doing-nothing-why-delaying-security-fixes-costs-more-than-you-think.html	Register now and learn how to break the escalating risk curve.
+live-session-using-lepide-to-detect-threats-protect-data-and-meet-compliance.html	Don't miss out on this invaluable opportunity to elevate your cybersecurity strategy and streamline compliance processes with Lepide.
+live-session-using-lepide-to-detect-threats-protect-data-and-meet-compliance.html	Register now to secure your spot in this transformative webinar.
+live-session-what-does-zero-trust-look-like-in-practice.html	Don’t miss the opportunity to learn actionable techniques for reducing risk and strengthening your security posture.
+live-sessions.html	Thursday 03 rd December 2026 - 2PM EST
+live-sessions.html	Thursday 28 th January 2027 - 2PM ET
+microsoft-365-auditing.html	Lepide Auditor for Microsoft 365 tracks all changes made to configurations, permissions, users, logins and more.
+microsoft-365-auditing.html	Overcome the limitations of native auditing, including auditing changes made to Exchange Online, SharePoint Online, Azure AD and OneDrive for Business and the monitoring of user activities in MS teams.
+nasuni-auditing.html	A guided tour of the Lepide Data Security Platform, your ultimate solution for robust and proactive data and identity protection.
+news-lepide-launches-free-tool-to-identify-inactive-active-directory-accounts.html	Organizations looking for continuous monitoring, automated alerts, and centralized auditing across multiple platforms can upgrade to the Lepide Data Security Platform through a 20-day free trial.
+news-lepideauditor-for-active-directory-version-13-07-01-launched.html	LepideAuditor for Active Directory is now also available for free trial; trial version of the software is fully functional and can be used for the period of 15 days.
+news.html	Following recent global security advisories concerning two critical PHP vulnerabilities, CVE-2026-109618 Learn more
+nutanix-auditing.html	A guided tour of the Lepide Data Security Platform, your ultimate solution for robust and proactive data and identity protection.
+partner-portal.html	Welcome to the Lepide Partner Portal
+privacy-policy.html	Salesforce - https://www.salesforce.com/company/privacy/
+privacy-policy.html	HubSpot - https://legal.hubspot.com/cookie-policy
+privacy-policy.html	Pardot - https://www.pardot.com/legal/
+privacy-policy.html	Google Analytics - https://www.google.com/analytics/terms/us.html
+privacy-policy.html	Leadsquared - https://www.leadsquared.com/privacy-policy/
+privacy-policy.html	ConvertFlow - https://www.convertflow.com/terms-and-policies
+privacy-policy.html	Leadforensics - https://www.leadforensics.com/privacy-and-cookies/
+privacy-policy.html	Twitter - https://twitter.com/en/privacy
+privacy-policy.html	Youtube - https://www.youtube.com/yt/about/policies/
+privacy-policy.html	Linkedin - https://www.linkedin.com/legal/privacy-policy
+privacy-policy.html	Facebook - https://www.facebook.com/policy.php
+privacy-policy.html	Improvely - https://www.improvely.com/privacy
+privacy-policy.html	Bing - https://advertise.bingads.microsoft.com/en-in/resources/policies/microsoft-bing-ads-privacy-policy
+privacy-policy.html	Google Adwords - https://policies.google.com/technologies/ads
+privacy-policy.html	Spiceworks - https://www.spiceworks.com/privacy/
+privacy-policy.html	DoubleClick - https://policies.google.com/technologies/ads
+privacy-policy.html	Hotjar - https://www.hotjar.com/legal/policies/privacy/
+privacy-policy.html	Seamless - https://www.seamless.ai/policies
+privacy-policy.html	Ready to simplify your data security?
+roi-calculator.html	Calculated by multiplying your estimated hours saved by an average IT admin rate ($50/hour).
+support.html	Included with any Lepide Data Security Platform license purchase and product updates or hotfixes, offers industry competitive response time to technical issues.24x5.
+support.html	Ready to simplify your data security?
+whitepaper-four-secrets-of-us-hipaa-compliance.html	A Whitepaper By - Andy Green, Founder of
+whitepaper-the-complete-guide-to-effective-data-access-governance.html	Scroll Down to Access Your Whitepaper.
+whitepaper-the-complete-guide-to-zero-trust-for-government-bodies.html	Scroll Down to Access Your Whitepaper.
+whitepaper-the-new-us-data-privacy-environment.html	THE NEW US DATA PRIVACY ENVIRONMENT: ARE YOU READY?
+whitepaper-the-new-us-data-privacy-environment.html	A Whitepaper By - Andy Green, Founder of

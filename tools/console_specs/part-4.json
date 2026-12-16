@@ -1,0 +1,1274 @@
+[
+ {
+  "file": "sql-server-auditing-1.svg",
+  "source": "all-server-object-modifications-sql.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "SQL Server",
+   "All Server Object Modification Reports (SQL Server)"
+  ],
+  "title": "All Server Object Modification Reports (SQL Server)",
+  "desc": "Shows all modifications made to SQL Server objects.",
+  "chips": [
+   [
+    "SQL Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Object Type",
+   "Who",
+   "When",
+   "Operation"
+  ],
+  "widths": [
+   "26%",
+   "28%",
+   "28%",
+   "18%"
+  ],
+  "rows": [
+   [
+    "Server Permissions",
+    "COD\\Administrator",
+    "04-09-2024 08:19:51",
+    "Altered"
+   ],
+   [
+    "Server Permissions",
+    "COD\\Administrator",
+    "29-04-2024 02:03:31",
+    "Altered"
+   ],
+   [
+    "Login",
+    "lpde4\\neel.gamby",
+    "27-05-2024 12:17:01",
+    "Created"
+   ],
+   [
+    "Login",
+    "lpde4\\ethan.hunt",
+    "17-09-2024 08:19:51",
+    "Created"
+   ],
+   [
+    "Server Permissions",
+    "lpde4\\Kristin",
+    "20-11-2024 08:30:51",
+    "Altered"
+   ]
+  ]
+ },
+ {
+  "file": "sql-server-auditing-2.svg",
+  "source": "permissions-modifications-sql.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "Active Directory",
+   "Permissions Modifications"
+  ],
+  "title": "Permissions Modifications",
+  "desc": "Shows permission modifications made to objects, with who made them and when.",
+  "chips": [],
+  "cols": [
+   "Object Path",
+   "Who Modified",
+   "When",
+   "What"
+  ],
+  "widths": [
+   "28%",
+   "22%",
+   "25%",
+   "25%"
+  ],
+  "rows": [
+   [
+    "\\local\\lpde1\\Europe\\...",
+    "LPDE1\\James",
+    "04-09-2024 08:19:51",
+    "Permissions Modified"
+   ],
+   [
+    "\\local\\lpde1\\America...",
+    "LPDE1\\Maxwel",
+    "29-04-2024 02:03:31",
+    "Permissions Modified"
+   ],
+   [
+    "\\local\\lpde1\\Asia\\...",
+    "LPDE1\\neel.gamby",
+    "27-05-2024 12:17:01",
+    "Permissions Modified"
+   ],
+   [
+    "\\local\\lpde1\\America...",
+    "LPDE1\\ethan.hunt",
+    "17-09-2024 08:19:51",
+    "Permissions Modified"
+   ],
+   [
+    "\\local\\lpde1\\America...",
+    "LPDE1\\Kristin",
+    "20-11-2024 08:30:51",
+    "Permissions Modified"
+   ]
+  ]
+ },
+ {
+  "file": "sql-server-auditing-3.svg",
+  "source": "database-user-modified.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "SQL Server",
+   "Database User Modified (SQL Server)"
+  ],
+  "title": "Database User Modified (SQL Server)",
+  "desc": "Shows database user modifications made on SQL Server.",
+  "chips": [
+   [
+    "SQL Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Database Name",
+   "Who",
+   "When",
+   "Operation"
+  ],
+  "widths": [
+   "24%",
+   "28%",
+   "28%",
+   "20%"
+  ],
+  "rows": [
+   [
+    "Test2",
+    "COD\\Administrator",
+    "04-09-2024 08:19:51",
+    "Dropped"
+   ],
+   [
+    "Test4",
+    "COD\\Administrator",
+    "29-04-2024 02:03:31",
+    "Dropped"
+   ],
+   [
+    "Test5",
+    "COD\\Administrator",
+    "27-05-2024 12:17:01",
+    "Created"
+   ],
+   [
+    "Test7",
+    "COD\\Administrator",
+    "17-09-2024 08:19:51",
+    "Created"
+   ],
+   [
+    "Test",
+    "COD\\Administrator",
+    "20-11-2024 08:30:51",
+    "Dropped"
+   ]
+  ]
+ },
+ {
+  "file": "sql-server-auditing-4.svg",
+  "source": "login-modified-sql.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "SQL Server",
+   "Login Modified (SQL Server)"
+  ],
+  "title": "Login Modified (SQL Server)",
+  "desc": "Shows changes made to SQL Server logins.",
+  "chips": [
+   [
+    "SQL Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Who",
+   "When",
+   "Operation",
+   "Application Name"
+  ],
+  "widths": [
+   "20%",
+   "28%",
+   "18%",
+   "34%"
+  ],
+  "rows": [
+   [
+    "James",
+    "04-09-2024 08:19:51",
+    "Altered",
+    "Microsoft SQL Server Ma..."
+   ],
+   [
+    "Maxwel",
+    "29-04-2024 02:03:31",
+    "Created",
+    "Microsoft SQL Server Ma..."
+   ],
+   [
+    "Neel.gamby",
+    "27-05-2024 12:17:01",
+    "Created",
+    "Microsoft SQL Server Ma..."
+   ],
+   [
+    "Ethan.hunt",
+    "17-09-2024 08:19:51",
+    "Created",
+    "Microsoft SQL Server Ma..."
+   ],
+   [
+    "Kristin",
+    "20-11-2024 08:30:51",
+    "Altered",
+    "Microsoft SQL Server Ma..."
+   ]
+  ]
+ },
+ {
+  "file": "sql-server-auditing-5.svg",
+  "source": "sql-server-health-monitoring.jpg",
+  "module": "grid",
+  "crumb": [
+   "Home",
+   "Dashboards",
+   "Monitor SQL Server"
+  ],
+  "title": "Monitor SQL Server",
+  "desc": "Shows the availability, CPU and memory usage, connected users and batch requests of a SQL Server.",
+  "type": "board",
+  "cols": 2,
+  "widgets": [
+   {
+    "kind": "bar",
+    "title": "Server Availability",
+    "labels": [
+     "Unknown",
+     "Available",
+     "Unavailable"
+    ],
+    "values": [
+     4,
+     2,
+     0
+    ],
+    "note": "Hours"
+   },
+   {
+    "kind": "kpis",
+    "items": [
+     [
+      "CPU Usage",
+      "15 %"
+     ],
+     [
+      "Memory Usage",
+      "73 %"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "file": "sql-server-auditing-6.svg",
+  "source": "report-view-sql.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "SQL Server",
+   "All Server Modification Reports (SQL Server)"
+  ],
+  "title": "All Server Modification Reports (SQL Server)",
+  "desc": "Shows all modifications made to a SQL Server within a chosen date range.",
+  "chips": [
+   [
+    "Start Date",
+    "06-02-2016"
+   ],
+   [
+    "End Date",
+    "06-03-2016"
+   ]
+  ],
+  "cols": [
+   "Object Name",
+   "Object Type",
+   "Who",
+   "When"
+  ],
+  "widths": [
+   "26%",
+   "22%",
+   "24%",
+   "28%"
+  ],
+  "rows": [
+   [
+    "WSS_Content",
+    "Database",
+    "ADCB\\Administrator",
+    "06/03/2016 10:48:12 AM"
+   ],
+   [
+    "WSS_Content",
+    "Database",
+    "ADCB\\Administrator",
+    "06/03/2016 10:48:12 AM"
+   ],
+   [
+    "ADCB\\Administrator",
+    "Server Permissions",
+    "ADCB\\Administrator",
+    "06/03/2016 10:48:10 AM"
+   ],
+   [
+    "ADCB\\Administrator",
+    "Server Permissions",
+    "ADCB\\Administrator",
+    "06/03/2016 10:48:10 AM"
+   ],
+   [
+    "252sp_profile db",
+    "Database",
+    "ADCB\\Administrator",
+    "06/03/2016 10:43:13 AM"
+   ],
+   [
+    "252sp_profile db",
+    "Database",
+    "sa",
+    "06/03/2016 10:42:40 AM"
+   ],
+   [
+    "File Server Audior",
+    "Database",
+    "sa",
+    "06/02/2016 04:41:28 PM"
+   ]
+  ]
+ },
+ {
+  "file": "lepide-auditor-1a.svg",
+  "source": "all-file-server-interaction.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "File Server",
+   "All File Server Interactions (File Server)"
+  ],
+  "title": "All File Server Interactions (File Server)",
+  "desc": "Shows every file and folder interaction on the file server, by user.",
+  "chips": [
+   [
+    "File Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "When",
+   "Who",
+   "Object name",
+   "Operation"
+  ],
+  "widths": [
+   "28%",
+   "24%",
+   "27%",
+   "21%"
+  ],
+  "rows": [
+   [
+    "19-03-2025 12:07:00",
+    "lpde4\\Marty.Byrde",
+    "Statement.csv",
+    "File Copied"
+   ],
+   [
+    "19-03-2025 12:07:12",
+    "lpde4\\Marty.Byrde",
+    "Manchester Office",
+    "Folder Moved"
+   ],
+   [
+    "19-03-2025 12:07:17",
+    "lpde4\\Neal.Gamby",
+    "New Folder",
+    "Folder Created"
+   ],
+   [
+    "19-03-2025 12:07:32",
+    "lpde4\\Lee.Russell",
+    "Sketch UK.txt",
+    "File Moved"
+   ]
+  ]
+ },
+ {
+  "file": "lepide-auditor-1b.svg",
+  "source": "failed-logons.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "Active Directory",
+   "Failed Logons (Active Directory)"
+  ],
+  "title": "Failed Logons (Active Directory)",
+  "desc": "Shows failed logon attempts, where they happened and the reason.",
+  "chips": [
+   [
+    "Active Directory",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Who",
+   "When",
+   "Where",
+   "Reason"
+  ],
+  "widths": [
+   "32%",
+   "24%",
+   "14%",
+   "30%"
+  ],
+  "rows": [
+   [
+    "kelly.maxwell@lpde4.local",
+    "16-04-2024 22:20",
+    "DMD01",
+    "User name does n..."
+   ],
+   [
+    "neal.gamby@lpde4.local",
+    "19-04-2024 06:10",
+    "DMD01",
+    "Bad password"
+   ],
+   [
+    "neal.gamby@lpde4.local",
+    "19-04-2024 06:10",
+    "DMD01",
+    "Bad password"
+   ],
+   [
+    "neal.gamby@lpde4.local",
+    "16-04-2024 22:20",
+    "DMD01",
+    "Expired password"
+   ]
+  ]
+ },
+ {
+  "file": "lepide-auditor-1c.svg",
+  "source": "all-entra-id-changes.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "Entra ID",
+   "All Entra ID Changes"
+  ],
+  "title": "All Entra ID Changes",
+  "desc": "Shows all changes made to users, groups and documents in Entra ID.",
+  "chips": [
+   [
+    "Entra ID",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Component",
+   "Who",
+   "When",
+   "Operation"
+  ],
+  "widths": [
+   "20%",
+   "24%",
+   "28%",
+   "28%"
+  ],
+  "rows": [
+   [
+    "Entra ID",
+    "James.Robinson",
+    "27-09-2023 08:19:51",
+    "User Created"
+   ],
+   [
+    "Entra ID",
+    "Ash.Williams",
+    "19-04-2023 02:03:31",
+    "Group Created"
+   ],
+   [
+    "Entra ID",
+    "Lou.Bloom",
+    "15-05-2023 12:17:01",
+    "Document Copied"
+   ],
+   [
+    "Entra ID",
+    "Paul.Allen",
+    "20-11-2023 08:30:52",
+    "Document Modified"
+   ]
+  ]
+ },
+ {
+  "file": "lepide-auditor-2a.svg",
+  "source": "account-lockout.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "Active Directory",
+   "Account Lockouts (Active Directory)"
+  ],
+  "title": "Account Lockouts (Active Directory)",
+  "desc": "Shows account lockouts, where they came from and a link to investigate each one.",
+  "chips": [
+   [
+    "Active Directory",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Username",
+   "When",
+   "From",
+   "Why"
+  ],
+  "widths": [
+   "26%",
+   "28%",
+   "26%",
+   "20%"
+  ],
+  "rows": [
+   [
+    "Marty.Byrde",
+    "23-11-2023 02:36:56",
+    "ROGSTRIX-SCAR",
+    {
+     "link": "Click to investigate"
+    }
+   ],
+   [
+    "Ash.Williams",
+    "23-11-2023 02:33:16",
+    "ROGSTRIX-SCAR",
+    {
+     "link": "Click to investigate"
+    }
+   ],
+   [
+    "Lou.Bloom",
+    "23-11-2023 02:30:12",
+    "ROGSTRIX-SCAR",
+    {
+     "link": "Click to investigate"
+    }
+   ],
+   [
+    "Paul.Allen",
+    "23-11-2023 02:30:02",
+    "ROGSTRIX-SCAR",
+    {
+     "link": "Click to investigate"
+    }
+   ]
+  ]
+ },
+ {
+  "file": "lepide-auditor-2c.svg",
+  "source": "password-never-expire.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "Active Directory",
+   "Users Whose Password Never Expire"
+  ],
+  "title": "Users Whose Password Never Expire",
+  "desc": "Shows users whose passwords are set to never expire.",
+  "chips": [
+   [
+    "Active Directory",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Object Name",
+   "Object Type",
+   "Email Address",
+   "Password Last Set"
+  ],
+  "widths": [
+   "22%",
+   "15%",
+   "33%",
+   "30%"
+  ],
+  "rows": [
+   [
+    "LepideAdmin",
+    "User",
+    "lepideadmin@www...",
+    "17-10-2023 16:10:28"
+   ],
+   [
+    "Lee Russell",
+    "User",
+    "leerussell@www.cod...",
+    "21-01-2025 11:38:12"
+   ],
+   [
+    "Neal Gamby",
+    "User",
+    "nealgamby@www.co...",
+    "04-10-2023 10:15:48"
+   ],
+   [
+    "Charles",
+    "User",
+    "charles784@www.co...",
+    "16-01-2024 12:51:07"
+   ]
+  ]
+ },
+ {
+  "file": "lepide-auditor-3.svg",
+  "source": "compliance-file-server.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "File Server",
+   "All File Server Interactions (File Server)"
+  ],
+  "title": "All File Server Interactions (File Server)",
+  "desc": "Shows file server interactions with the type of sensitive content and the compliance standards involved.",
+  "chips": [
+   [
+    "File Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Who",
+   "Operation",
+   "Content Type",
+   "Compliance"
+  ],
+  "widths": [
+   "24%",
+   "20%",
+   "30%",
+   "26%"
+  ],
+  "rows": [
+   [
+    "lpde4\\Marty.Byrde",
+    "File Copied",
+    "Credit Card -Diner's",
+    "CCPA, GDPR, PCI DSS"
+   ],
+   [
+    "lpde4\\Neal.Gamby",
+    "Folder Moved",
+    "Cred Card - Amex",
+    "CCPA, GDPR, PCI DSS"
+   ],
+   [
+    "lpde4\\Neal.Gamby",
+    "Folder Created",
+    "No Sensitive Content",
+    "N/A"
+   ],
+   [
+    "lpde4\\Lee.Russell",
+    "File Moved",
+    "Protected Health In...",
+    "HIPAA, GDPR, CCPA"
+   ]
+  ]
+ },
+ {
+  "file": "active-directory-auditing-1.svg",
+  "source": "security-group-changes-ad.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "Active Directory",
+   "Security Group Changes (Active Directory)"
+  ],
+  "title": "Security Group Changes (Active Directory)",
+  "desc": "Shows changes to security group membership in Active Directory.",
+  "chips": [
+   [
+    "Active Directory",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Group Path",
+   "Who modified",
+   "When",
+   "Operation"
+  ],
+  "widths": [
+   "30%",
+   "24%",
+   "24%",
+   "22%"
+  ],
+  "rows": [
+   [
+    "\\local\\lpde4\\Builtin\\Administrators",
+    "LPDE4\\Neal.Gamby",
+    "06-03-2025 12:22",
+    "Members removed"
+   ],
+   [
+    "\\local\\lpde4\\Builtin\\Administrators",
+    "LPDE4\\Marty.Byrde",
+    "06-03-2025 12:17",
+    "Members added"
+   ],
+   [
+    "\\local\\lpde4\\Builtin\\Administrators",
+    "LPDE4\\Neal.Gamby",
+    "06-03-2025 12:17",
+    "Members added"
+   ],
+   [
+    "\\local\\lpde4\\Builtin\\Administrators",
+    "LPDE4\\Neal.Gamby",
+    "06-03-2025 12:15",
+    "Members removed"
+   ],
+   [
+    "\\local\\lpde4\\Builtin\\Administrators",
+    "LPDE4\\Neal.Gamby",
+    "05-03-2025 14:24",
+    "Members removed"
+   ]
+  ]
+ },
+ {
+  "file": "active-directory-auditing-2.svg",
+  "source": "users-with-admin-privileges.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "Active Directory",
+   "Users with Admin Privileges (Active Directory)"
+  ],
+  "title": "Users with Admin Privileges (Active Directory)",
+  "desc": "Shows users with administrator privileges and whether the permission is direct or via a group.",
+  "chips": [
+   [
+    "Active Directory",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Group name",
+   "Username",
+   "User Path",
+   "Permission"
+  ],
+  "widths": [
+   "30%",
+   "20%",
+   "24%",
+   "26%"
+  ],
+  "rows": [
+   [
+    "LPD.LOCAL\\Administrators",
+    "Marty.Byrde",
+    "L.LOCAL\\US Office...",
+    {
+     "pill": "Direct",
+     "tone": "ok"
+    }
+   ],
+   [
+    "LPD.LOCAL\\Administrators",
+    "Neal.Gamby",
+    "L.LOCAL\\US Office...",
+    {
+     "pill": "Direct",
+     "tone": "ok"
+    }
+   ],
+   [
+    "LPD.LOCAL\\Administrators",
+    "Paul.Allen",
+    "L.LOCAL\\US Office...",
+    {
+     "pill": "Direct",
+     "tone": "ok"
+    }
+   ],
+   [
+    "LPD.LOCAL\\Administrators",
+    "Pete.Mitchell",
+    "L.LOCAL\\US Office...",
+    {
+     "pill": "Indirect via Group(s)",
+     "tone": "hi"
+    }
+   ],
+   [
+    "LPD.LOCAL\\Administrators",
+    "Rick.Deckard",
+    "L.LOCAL\\US Office...",
+    {
+     "pill": "Indirect via Group(s)",
+     "tone": "hi"
+    }
+   ]
+  ]
+ },
+ {
+  "file": "active-directory-auditing-3.svg",
+  "source": "account-lockout.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "Active Directory",
+   "Account Lockouts (Active Directory)"
+  ],
+  "title": "Account Lockouts (Active Directory)",
+  "desc": "Shows account lockouts, where they came from and a link to investigate each one.",
+  "chips": [
+   [
+    "Active Directory",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Username",
+   "When",
+   "From",
+   "Why"
+  ],
+  "widths": [
+   "26%",
+   "28%",
+   "26%",
+   "20%"
+  ],
+  "rows": [
+   [
+    "Marty.Byrde",
+    "23-11-2023 02:36:56",
+    "ROGSTRIX-SCAR",
+    {
+     "link": "Click to investigate"
+    }
+   ],
+   [
+    "Ash.Williams",
+    "23-11-2023 02:33:16",
+    "ROGSTRIX-SCAR",
+    {
+     "link": "Click to investigate"
+    }
+   ],
+   [
+    "Lou.Bloom",
+    "23-11-2023 02:30:12",
+    "ROGSTRIX-SCAR",
+    {
+     "link": "Click to investigate"
+    }
+   ],
+   [
+    "Paul.Allen",
+    "23-11-2023 02:30:02",
+    "ROGSTRIX-SCAR",
+    {
+     "link": "Click to investigate"
+    }
+   ]
+  ]
+ },
+ {
+  "file": "active-directory-auditing-4.svg",
+  "source": "group-policy-comparison.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "Active Directory",
+   "Group Policy Comparison"
+  ],
+  "title": "Group Policy Comparison",
+  "desc": "Shows a comparison of source and target group policies, with similarities and differences.",
+  "chips": [
+   [
+    "Active Directory",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Source: Group Policy Name",
+   "Target: Group Policy Name",
+   "Comparison: Similar, Different, Present in Source Only",
+   "Details"
+  ],
+  "widths": [
+   "22%",
+   "20%",
+   "28%",
+   "30%"
+  ],
+  "rows": [
+   [
+    "Auto Lockout",
+    "lockout",
+    {
+     "pill": "Similar",
+     "tone": "ok"
+    },
+    "Disable stateful FTP: T..."
+   ],
+   [
+    "Auto Lockout",
+    "lockout",
+    {
+     "pill": "Similar",
+     "tone": "ok"
+    },
+    "Sa idle time : 30 min"
+   ],
+   [
+    "Shutdown",
+    "auto shutdown",
+    {
+     "pill": "Different",
+     "tone": "hi"
+    },
+    "Source : Enable, Des..."
+   ],
+   [
+    "Firewall",
+    "Block sites",
+    {
+     "pill": "Different",
+     "tone": "hi"
+    },
+    "Source : Blocked po..."
+   ],
+   [
+    "Firewall",
+    "Block sites",
+    {
+     "pill": "Present in Source Only",
+     "tone": "info"
+    },
+    "Login 9:30 - 5:30"
+   ]
+  ]
+ },
+ {
+  "file": "lepide-trust-1.svg",
+  "source": "permissions-by-object.jpg",
+  "module": "trust",
+  "crumb": [
+   "Home",
+   "Lepide Trust",
+   "Reports",
+   "File Server",
+   "Permissions by Object (File Server)"
+  ],
+  "title": "Permissions by Object (File Server)",
+  "desc": "Shows who has permissions on an object, how they were granted and where they apply.",
+  "chips": [
+   [
+    "File Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "User",
+   "Permission",
+   "Method",
+   "Applied To"
+  ],
+  "widths": [
+   "25%",
+   "29%",
+   "26%",
+   "20%"
+  ],
+  "rows": [
+   [
+    "lpde4\\Catherine",
+    "Created files / w...",
+    "Directly Applied",
+    "This folder, ..."
+   ],
+   [
+    "lpde4\\Finance Team",
+    "Created files / w...",
+    "Indirect through...",
+    "N/A"
+   ],
+   [
+    "lpde4\\Rick.Deckard",
+    "Full Control",
+    "Inherited",
+    "This Object Only"
+   ],
+   [
+    "lpde4\\James.Howard",
+    "Created files / w...",
+    "Inherited",
+    "This folder, ..."
+   ]
+  ]
+ },
+ {
+  "file": "lepide-trust-2.svg",
+  "source": "exessive-permissions.jpg",
+  "module": "trust",
+  "crumb": [
+   "Home",
+   "Lepide Trust",
+   "Reports",
+   "File Server",
+   "Excessive Permissions"
+  ],
+  "title": "Excessive Permissions",
+  "desc": "Shows accounts with excessive permissions and the access levels they hold.",
+  "chips": [],
+  "cols": [
+   "Account",
+   "Effective permission",
+   "Read",
+   "Change",
+   "Full"
+  ],
+  "widths": [
+   "26%",
+   "34%",
+   "13%",
+   "14%",
+   "13%"
+  ],
+  "rows": [
+   [
+    "lpde4\\justin.hammer",
+    "Full Control",
+    {
+     "pill": "✓",
+     "tone": "hi"
+    },
+    {
+     "pill": "✓",
+     "tone": "hi"
+    },
+    {
+     "pill": "✓",
+     "tone": "hi"
+    }
+   ],
+   [
+    "lpde4\\kelly.maxwell",
+    "Delete subfolders and file...",
+    {
+     "pill": "✓",
+     "tone": "ok"
+    },
+    {
+     "pill": "✓",
+     "tone": "hi"
+    },
+    ""
+   ],
+   [
+    "lpde4\\lilly.diana",
+    "Read permissions, Chang...",
+    {
+     "pill": "✓",
+     "tone": "hi"
+    },
+    {
+     "pill": "✓",
+     "tone": "hi"
+    },
+    ""
+   ],
+   [
+    "lpde4\\john.smith",
+    "List folder / read data, Rea...",
+    {
+     "pill": "✓",
+     "tone": "ok"
+    },
+    {
+     "pill": "✓",
+     "tone": "ok"
+    },
+    ""
+   ]
+  ]
+ },
+ {
+  "file": "lepide-trust-3.svg",
+  "source": "open-shares.jpg",
+  "module": "trust",
+  "crumb": [
+   "Home",
+   "Lepide Trust",
+   "Reports",
+   "File Server",
+   "Open Shares (File Server)"
+  ],
+  "title": "Open Shares (File Server)",
+  "desc": "Shows shares that are open to broad groups, who owns them and how access is granted.",
+  "chips": [
+   [
+    "File Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Share Folder",
+   "Owner",
+   "Open to",
+   "Open though"
+  ],
+  "widths": [
+   "22%",
+   "24%",
+   "26%",
+   "28%"
+  ],
+  "rows": [
+   [
+    "Budget forecast",
+    "lpde4\\Lee.Russell",
+    "NTAUTHORITY\\Every...",
+    "Directly Applied:N..."
+   ],
+   [
+    "Shareholders",
+    "lpde4\\Lee.Russell",
+    "NTAUTHORITY\\Every...",
+    "Directly Applied:N..."
+   ],
+   [
+    "Projections",
+    "lpde4\\Neal.Gamby",
+    "NTAUTHORITY\\Every...",
+    "Directly Applied:N..."
+   ],
+   [
+    "Marketing plan",
+    "lpde4\\Adminis...",
+    "NTAUTHORITY\\Every...",
+    "Directly Applied:N..."
+   ]
+  ]
+ },
+ {
+  "file": "lepide-identify-2.svg",
+  "source": "discovery.jpg",
+  "module": "identify",
+  "crumb": [
+   "Home",
+   "Lepide Identify",
+   "e-Discovery",
+   "DSAR John Smith"
+  ],
+  "title": "e-Discovery",
+  "desc": "Shows a DSAR profile and the files found for its search content.",
+  "type": "dialog",
+  "kick": "DSAR John Smith",
+  "blocks": [
+   {
+    "kind": "fields",
+    "items": [
+     [
+      "Operator",
+      "OR"
+     ],
+     [
+      "Content",
+      "john, smith, john.smith@lepide.com, jz123432g, tn6"
+     ]
+    ]
+   },
+   {
+    "kind": "table",
+    "cols": [
+     "File Server",
+     "File Path"
+    ],
+    "rows": [
+     [
+      "dcd01",
+      "\\\\dcd01\\Company Share\\Financial Services\\Finance\\Legal\\.txt"
+     ],
+     [
+      "dcd01",
+      "\\\\dcd01\\Company Share\\Financial Services\\Finance\\Customer contact info.xlsx"
+     ],
+     [
+      "dcd01",
+      "\\\\dcd01\\Company Share\\Financial Services\\Finance\\Customers.docx"
+     ]
+    ]
+   }
+  ]
+ }
+]

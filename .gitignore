@@ -1,0 +1,14 @@
+.DS_Store
+.claude/settings.local.json
+__pycache__/
+*.pyc
+agent/test-results.json
+agent/reports/
+preview-voices.html
+preview-footer-options.html
+preview-howto-concepts.html
+preview-careers-concepts.html
+preview-ui-options.html
+preview-platform-menu.html
+preview-coverage-options.html
+audit/cache/

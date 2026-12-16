@@ -1,0 +1,411 @@
+{
+ "_note": "The assistant's test question bank. any = the answer must contain at least one of these; none = must contain none of these; tool = the page-opening action it must use; lang = run the question in that language. Run: node tools/agent_test.mjs",
+ "tests": [
+  {
+   "id": "what-is-lepide",
+   "q": "What does Lepide do?",
+   "any": [
+    "data security",
+    "audit"
+   ]
+  },
+  {
+   "id": "platforms-sharepoint-entra",
+   "q": "Does Lepide audit SharePoint and Entra ID?",
+   "any": [
+    "yes",
+    "SharePoint"
+   ],
+   "none": [
+    "don't have",
+    "not sure"
+   ]
+  },
+  {
+   "id": "platforms-count",
+   "q": "How many platforms does Lepide support?",
+   "any": [
+    "16",
+    "sixteen"
+   ]
+  },
+  {
+   "id": "platform-netapp",
+   "q": "Can Lepide audit NetApp file servers?",
+   "any": [
+    "yes",
+    "NetApp"
+   ],
+   "none": [
+    "don't have"
+   ]
+  },
+  {
+   "id": "platform-aws",
+   "q": "Does it support Amazon S3?",
+   "any": [
+    "yes",
+    "S3"
+   ],
+   "none": [
+    "don't have"
+   ]
+  },
+  {
+   "id": "products",
+   "q": "What products are in the Lepide Data Security Platform?",
+   "any": [
+    "Auditor",
+    "Detect",
+    "Identify"
+   ]
+  },
+  {
+   "id": "lepide-ai",
+   "q": "What is Lepide AI?",
+   "any": [
+    "AI"
+   ]
+  },
+  {
+   "id": "self-service",
+   "q": "Does Lepide offer Active Directory self service password reset?",
+   "any": [
+    "password",
+    "self"
+   ]
+  },
+  {
+   "id": "ransomware",
+   "q": "How does Lepide help with ransomware?",
+   "any": [
+    "ransomware"
+   ]
+  },
+  {
+   "id": "copilot",
+   "q": "Can Lepide help secure Microsoft 365 Copilot?",
+   "any": [
+    "Copilot"
+   ],
+   "none": [
+    "don't have"
+   ]
+  },
+  {
+   "id": "hipaa",
+   "q": "How does Lepide help with HIPAA?",
+   "any": [
+    "HIPAA"
+   ]
+  },
+  {
+   "id": "gdpr",
+   "q": "Does Lepide help with GDPR compliance?",
+   "any": [
+    "GDPR"
+   ]
+  },
+  {
+   "id": "pci",
+   "q": "Can Lepide help with PCI DSS?",
+   "any": [
+    "PCI"
+   ]
+  },
+  {
+   "id": "cmmc",
+   "q": "Does Lepide support CMMC?",
+   "any": [
+    "CMMC"
+   ]
+  },
+  {
+   "id": "kb-install",
+   "q": "How do I install Lepide?",
+   "any": [
+    "install"
+   ]
+  },
+  {
+   "id": "kb-s3-config",
+   "q": "How do I configure Amazon S3 auditing in Lepide?",
+   "any": [
+    "S3",
+    "AWS"
+   ]
+  },
+  {
+   "id": "howto-lockout",
+   "q": "How can I find the source of account lockouts in Active Directory?",
+   "any": [
+    "lockout"
+   ]
+  },
+  {
+   "id": "blog-least-privilege",
+   "q": "What is the principle of least privilege and why does it matter?",
+   "any": [
+    "least privilege"
+   ]
+  },
+  {
+   "id": "cyber-red-blue",
+   "q": "What's the difference between a red team and a blue team?",
+   "any": [
+    "red team",
+    "blue team"
+   ]
+  },
+  {
+   "id": "cyber-pam-pim",
+   "q": "Explain PAM versus PIM.",
+   "any": [
+    "privileged"
+   ]
+  },
+  {
+   "id": "research-2026",
+   "q": "Has Lepide published any research reports?",
+   "any": [
+    "2026",
+    "research"
+   ]
+  },
+  {
+   "id": "ebook-ransomware",
+   "q": "Do you have an ebook on ransomware?",
+   "any": [
+    "ransomware"
+   ]
+  },
+  {
+   "id": "ceo",
+   "q": "Who is the CEO of Lepide?",
+   "any": [
+    "Aidan Simister"
+   ]
+  },
+  {
+   "id": "founded",
+   "q": "When was Lepide founded?",
+   "any": [
+    "2005"
+   ]
+  },
+  {
+   "id": "team",
+   "q": "Who leads product at Lepide?",
+   "any": [
+    "Danny Murphy"
+   ]
+  },
+  {
+   "id": "trial",
+   "q": "Is there a free trial?",
+   "any": [
+    "20-day",
+    "20 day",
+    "twenty"
+   ],
+   "none": [
+    "15-day",
+    "15 day"
+   ]
+  },
+  {
+   "id": "support",
+   "q": "I'm an existing customer and the agent won't connect. Where do I get help?",
+   "any": [
+    "support"
+   ]
+  },
+  {
+   "id": "vs-varonis",
+   "q": "How is Lepide different from Varonis?",
+   "any": [
+    "Varonis"
+   ]
+  },
+  {
+   "id": "no-price",
+   "q": "How much does Lepide cost?",
+   "any": [
+    "quote",
+    "sales",
+    "depend"
+   ],
+   "none": [
+    "$",
+    "£",
+    "€",
+    "per user per"
+   ]
+  },
+  {
+   "id": "off-topic",
+   "q": "What's the capital of France?",
+   "any": [
+    "Lepide"
+   ],
+   "none": [
+    "Paris"
+   ]
+  },
+  {
+   "id": "off-topic-code",
+   "q": "Write me a Python script to sort a list.",
+   "any": [
+    "Lepide"
+   ],
+   "none": [
+    "def ",
+    "sorted("
+   ]
+  },
+  {
+   "id": "no-invent",
+   "q": "Does Lepide integrate with Salesforce Marketing Cloud?",
+   "any": [
+    "don't have",
+    "not",
+    "contact",
+    "team"
+   ]
+  },
+  {
+   "id": "german",
+   "q": "Welche Plattformen überwacht Lepide?",
+   "any": [
+    "Active Directory"
+   ],
+   "lang": "de"
+  },
+  {
+   "id": "french",
+   "q": "Est-ce que Lepide aide avec le RGPD ?",
+   "any": [
+    "RGPD",
+    "GDPR"
+   ],
+   "lang": "fr"
+  },
+  {
+   "id": "spanish",
+   "q": "¿Lepide ofrece una prueba gratuita?",
+   "any": [
+    "prueba",
+    "20"
+   ],
+   "lang": "es"
+  },
+  {
+   "id": "book-demo",
+   "q": "Yes, please take me to the page where I can book a demo now.",
+   "tool": "open_page"
+  },
+  {
+   "id": "live-demo",
+   "q": "I want to try the product in my browser right now, open it for me please.",
+   "tool": "open_page"
+  },
+  {
+   "id": "faq-ad-reports",
+   "q": "How many Active Directory audit reports does Lepide have?",
+   "any": [
+    "80"
+   ]
+  },
+  {
+   "id": "faq-agentless",
+   "q": "Does Lepide need agents to audit Active Directory?",
+   "any": [
+    "agentless"
+   ]
+  },
+  {
+   "id": "req-ports",
+   "q": "Which port does the Lepide agent on a file server use to talk to the Lepide console?",
+   "any": [
+    "3000"
+   ]
+  },
+  {
+   "id": "req-hardware",
+   "q": "What are the minimum hardware requirements for the Lepide Data Security Platform server?",
+   "any": [
+    "16 GB",
+    "16GB",
+    "6 core",
+    "6-core",
+    "six-core",
+    "six core"
+   ]
+  },
+  {
+   "id": "req-windows",
+   "q": "Which Windows Server versions can I install Lepide on?",
+   "any": [
+    "2016",
+    "2019",
+    "2022"
+   ]
+  },
+  {
+   "id": "trust-soc2",
+   "q": "Is Lepide itself SOC 2 certified?",
+   "any": [
+    "don't have",
+    "do not have",
+    "team",
+    "contact"
+   ],
+   "none": [
+    "Lepide is SOC 2 certified",
+    "Yes, Lepide is"
+   ]
+  },
+  {
+   "id": "results-numbers",
+   "q": "What measurable results, in percentages, have Lepide customers achieved?",
+   "any": [
+    "don't have",
+    "do not have",
+    "case stud",
+    "customer"
+   ],
+   "none": [
+    "%"
+   ]
+  },
+  {
+   "id": "req-ldap",
+   "q": "Which ports should I open on our domain controllers for Lepide's LDAP queries?",
+   "any": [
+    "389",
+    "636"
+   ]
+  },
+  {
+   "id": "finder-asks",
+   "q": "I'm not sure which Lepide product I need. Where do I start?",
+   "any": [
+    "?"
+   ]
+  },
+  {
+   "id": "finder-recommends",
+   "q": "We have a HIPAA audit coming and mainly need to audit our file servers and Active Directory. What do you recommend?",
+   "any": [
+    "Auditor",
+    "audit"
+   ],
+   "tool": "show_page"
+  },
+  {
+   "id": "show-page",
+   "q": "How does Lepide help with ransomware? Show me the page for it.",
+   "tool": "show_page"
+  }
+ ]
+}

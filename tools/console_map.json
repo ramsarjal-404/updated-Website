@@ -1,0 +1,583 @@
+[
+ {
+  "file": "active-directory-auditing-1.svg",
+  "page": "active-directory-auditing.html",
+  "head": "audit active directory changes and events",
+  "live": "security-group-changes-ad.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/security-group-changes-ad.jpg"
+ },
+ {
+  "file": "active-directory-auditing-2.svg",
+  "page": "active-directory-auditing.html",
+  "head": "audit the state of your active directory",
+  "live": "users-with-admin-privileges.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/users-with-admin-privileges.jpg"
+ },
+ {
+  "file": "active-directory-auditing-3.svg",
+  "page": "active-directory-auditing.html",
+  "head": "audit user behavior in active directory",
+  "live": "account-lockout.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/account-lockout.jpg"
+ },
+ {
+  "file": "active-directory-auditing-4.svg",
+  "page": "active-directory-auditing.html",
+  "head": "compare group policy changes instantly",
+  "live": "group-policy-comparison.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/group-policy-comparison.jpg"
+ },
+ {
+  "file": "active-directory-security-tool-story-1.svg",
+  "page": "active-directory-security-tool.html",
+  "head": "all object changes",
+  "live": "all-object-changes-ad.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/all-object-changes-ad.jpg"
+ },
+ {
+  "file": "active-directory-security-tool-story-2.svg",
+  "page": "active-directory-security-tool.html",
+  "head": "who has admin rights",
+  "live": "ad-dashboard.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/ad-dashboard.jpg"
+ },
+ {
+  "file": "data-access-governance-story-1.svg",
+  "page": "data-access-governance.html",
+  "head": "sensitive files and folders",
+  "live": "classified-files.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/classified-files.jpg"
+ },
+ {
+  "file": "data-access-governance-story-2.svg",
+  "page": "data-access-governance.html",
+  "head": "effective permissions  fs01finance",
+  "live": "exessive-permissions.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/exessive-permissions.jpg"
+ },
+ {
+  "file": "data-access-governance-story-3.svg",
+  "page": "data-access-governance.html",
+  "head": "excessive permissions",
+  "live": "excessive-permissions-1.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/excessive-permissions-1.jpg"
+ },
+ {
+  "file": "data-access-governance-story-4.svg",
+  "page": "data-access-governance.html",
+  "head": "permission changes",
+  "live": "file-permission-changes.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/file-permission-changes.jpg"
+ },
+ {
+  "file": "detect-and-prevent-insider-threats-story-1.svg",
+  "page": "detect-and-prevent-insider-threats.html",
+  "head": "file reads  loubloom",
+  "live": "lepide-detect.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/lepide-detect.jpg"
+ },
+ {
+  "file": "detect-and-prevent-insider-threats-story-2.svg",
+  "page": "detect-and-prevent-insider-threats.html",
+  "head": "least privilege policy",
+  "live": "policy-management.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/policy-management.jpg"
+ },
+ {
+  "file": "detect-and-prevent-insider-threats-story-3.svg",
+  "page": "detect-and-prevent-insider-threats.html",
+  "head": "audit trail  loubloom",
+  "live": "all-envirenment-changes-la.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/all-envirenment-changes-la.jpg"
+ },
+ {
+  "file": "detect-and-prevent-insider-threats-story-4.svg",
+  "page": "detect-and-prevent-insider-threats.html",
+  "head": "threat model mass file access",
+  "live": "alert-configuration.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/alert-configuration.jpg"
+ },
+ {
+  "file": "detect-and-prevent-insider-threats-story-5.svg",
+  "page": "detect-and-prevent-insider-threats.html",
+  "head": "compliance dashboard",
+  "live": "ccpa-dashboard.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/ccpa-dashboard.jpg"
+ },
+ {
+  "file": "entra-id-auditing-1.svg",
+  "page": "entra-id-auditing.html",
+  "head": "auditing entra id configuration changes",
+  "live": "entra-id-configuration-changes.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/entra-id-configuration-changes.jpg"
+ },
+ {
+  "file": "entra-id-auditing-2.svg",
+  "page": "entra-id-auditing.html",
+  "head": "entra id permissions auditing",
+  "live": "entra-id-permission-changes.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/entra-id-permission-changes.jpg"
+ },
+ {
+  "file": "entra-id-auditing-3.svg",
+  "page": "entra-id-auditing.html",
+  "head": "audit successful and failed login attempts",
+  "live": "entra-id-failed-logons.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/entra-id-failed-logons.jpg"
+ },
+ {
+  "file": "entra-id-auditing-4.svg",
+  "page": "entra-id-auditing.html",
+  "head": "privileged usergroup monitoring",
+  "live": "entra-id-security-group-changes.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/entra-id-security-group-changes.jpg"
+ },
+ {
+  "file": "exchange-auditing-1.svg",
+  "page": "exchange-auditing.html",
+  "head": "audit exchange mailbox permissions",
+  "live": "exchange-server-permission-modifications.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/exchange-server-permission-modifications.jpg"
+ },
+ {
+  "file": "exchange-auditing-2.svg",
+  "page": "exchange-auditing.html",
+  "head": "audit exchange mailbox access and logins",
+  "live": "mailbox-accessed-non-owner.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/mailbox-accessed-non-owner.jpg"
+ },
+ {
+  "file": "exchange-auditing-3.svg",
+  "page": "exchange-auditing.html",
+  "head": "audit mailbox property changes",
+  "live": "exchange-server-properties-modified.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/exchange-server-properties-modified.jpg"
+ },
+ {
+  "file": "exchange-auditing-4.svg",
+  "page": "exchange-auditing.html",
+  "head": "audit server configuration settings",
+  "live": "all-modification-exchange-server.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/all-modification-exchange-server.jpg"
+ },
+ {
+  "file": "exchange-auditing-5.svg",
+  "page": "exchange-auditing.html",
+  "head": "track mailbox activity",
+  "live": "mailbox-modified.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/mailbox-modified.jpg"
+ },
+ {
+  "file": "exchange-auditing-6.svg",
+  "page": "exchange-auditing.html",
+  "head": "monitor email content",
+  "live": "classified-emails.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/classified-emails.jpg"
+ },
+ {
+  "file": "exchange-auditing-7.svg",
+  "page": "exchange-auditing.html",
+  "head": "track database changes",
+  "live": "mailbox-database-modified.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/mailbox-database-modified.jpg"
+ },
+ {
+  "file": "file-server-auditing-1.svg",
+  "page": "file-server-auditing.html",
+  "head": "audit critical file server changes and interaction",
+  "live": "all-file-server-interaction.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/all-file-server-interaction.jpg"
+ },
+ {
+  "file": "file-server-auditing-2.svg",
+  "page": "file-server-auditing.html",
+  "head": "proactively audit file and folder accesspermission",
+  "live": "exessive-permissions.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/exessive-permissions.jpg"
+ },
+ {
+  "file": "file-server-auditing-3.svg",
+  "page": "file-server-auditing.html",
+  "head": "audit and identify file server risks",
+  "live": "open-shares.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/open-shares.jpg"
+ },
+ {
+  "file": "file-server-auditing-4.svg",
+  "page": "file-server-auditing.html",
+  "head": "classify sensitive data",
+  "live": "sensitive-data-type.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/sensitive-data-type.jpg"
+ },
+ {
+  "file": "lepide-ai-1.svg",
+  "page": "lepide-ai.html",
+  "head": "reduce alert fatigue with aipowered security analy",
+  "live": "lepide-ai-report.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/lepide-ai-report.jpg"
+ },
+ {
+  "file": "lepide-ai-2.svg",
+  "page": "lepide-ai.html",
+  "head": "ai audit log analysis with natural language securi",
+  "live": "lepide-ai-1.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/lepide-ai-1.jpg"
+ },
+ {
+  "file": "lepide-auditor-1a.svg",
+  "page": "lepide-auditor.html",
+  "head": "fast and simple change audit reports for user dire",
+  "live": "all-file-server-interaction.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/all-file-server-interaction.jpg"
+ },
+ {
+  "file": "lepide-auditor-1b.svg",
+  "page": "lepide-auditor.html",
+  "head": "fast and simple change audit reports for user dire",
+  "live": "failed-logons.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/failed-logons.jpg"
+ },
+ {
+  "file": "lepide-auditor-1c.svg",
+  "page": "lepide-auditor.html",
+  "head": "fast and simple change audit reports for user dire",
+  "live": "all-entra-id-changes.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/all-entra-id-changes.jpg"
+ },
+ {
+  "file": "lepide-auditor-2a.svg",
+  "page": "lepide-auditor.html",
+  "head": "speed up and simplify it management with instant v",
+  "live": "account-lockout.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/account-lockout.jpg"
+ },
+ {
+  "file": "lepide-auditor-2b.svg",
+  "page": "lepide-auditor.html",
+  "head": "speed up and simplify it management with instant v",
+  "live": null,
+  "url": null
+ },
+ {
+  "file": "lepide-auditor-2c.svg",
+  "page": "lepide-auditor.html",
+  "head": "speed up and simplify it management with instant v",
+  "live": "password-never-expire.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/password-never-expire.jpg"
+ },
+ {
+  "file": "lepide-auditor-3.svg",
+  "page": "lepide-auditor.html",
+  "head": "ease your journey towards compliance",
+  "live": "compliance-file-server.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/compliance-file-server.jpg"
+ },
+ {
+  "file": "lepide-detect-1.svg",
+  "page": "lepide-detect.html",
+  "head": "detect anomalies in user behavior",
+  "live": "anomaly-analysis.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/anomaly-analysis.jpg"
+ },
+ {
+  "file": "lepide-detect-2.svg",
+  "page": "lepide-detect.html",
+  "head": "deploy predefined aidriven threat models",
+  "live": "alert-configuration.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/alert-configuration.jpg"
+ },
+ {
+  "file": "lepide-detect-3.svg",
+  "page": "lepide-detect.html",
+  "head": "advanced ailed threat detection workflows",
+  "live": "threat-detection-workflow.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/threat-detection-workflow.jpg"
+ },
+ {
+  "file": "lepide-identify-1.svg",
+  "page": "lepide-identify.html",
+  "head": "persistent data classification",
+  "live": "classified-files.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/classified-files.jpg"
+ },
+ {
+  "file": "lepide-identify-2.svg",
+  "page": "lepide-identify.html",
+  "head": "satisfy dsars with ediscovery",
+  "live": "discovery.jpg",
+  "url": "https://www.lepide.com/imagesrd/screenshots-new/discovery.jpg"
+ },
+ {
+  "file": "lepide-protect-1.svg",
+  "page": "lepide-protect.html",
+  "head": "identify and revoke excessive permissions using ai",
+  "live": "lepide-protect.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/lepide-protect.jpg"
+ },
+ {
+  "file": "lepide-protect-2.svg",
+  "page": "lepide-protect.html",
+  "head": "remove inactive users to reduce your threat surfac",
+  "live": "inactive-user-ad.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/inactive-user-ad.jpg"
+ },
+ {
+  "file": "lepide-protect-3.svg",
+  "page": "lepide-protect.html",
+  "head": "delegate permissions management to team leaders",
+  "live": "team-management.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/team-management.jpg"
+ },
+ {
+  "file": "lepide-protect-4.svg",
+  "page": "lepide-protect.html",
+  "head": "use policy management to revoke permissions",
+  "live": "policy-management.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/policy-management.jpg"
+ },
+ {
+  "file": "lepide-trust-1.svg",
+  "page": "lepide-trust.html",
+  "head": "analyze permissions",
+  "live": "permissions-by-object.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/permissions-by-object.jpg"
+ },
+ {
+  "file": "lepide-trust-2.svg",
+  "page": "lepide-trust.html",
+  "head": "revoke excessive permissions",
+  "live": "exessive-permissions.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/exessive-permissions.jpg"
+ },
+ {
+  "file": "lepide-trust-3.svg",
+  "page": "lepide-trust.html",
+  "head": "spot data at risk",
+  "live": "open-shares.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/open-shares.jpg"
+ },
+ {
+  "file": "microsoft-365-auditing-1.svg",
+  "page": "microsoft-365-auditing.html",
+  "head": "see when data is shared externally",
+  "live": "external-data-sharing-m365.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/external-data-sharing-m365.jpg"
+ },
+ {
+  "file": "microsoft-365-auditing-2.svg",
+  "page": "microsoft-365-auditing.html",
+  "head": "identify sensitive data being shared and lock it d",
+  "live": "permissions-by-object-m365.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/permissions-by-object-m365.jpg"
+ },
+ {
+  "file": "microsoft-365-auditing-3.svg",
+  "page": "microsoft-365-auditing.html",
+  "head": "more than just microsoft 365 auditing",
+  "live": "microsoft365-dashboard.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/microsoft365-dashboard.jpg"
+ },
+ {
+  "file": "microsoft-365-auditing-4.svg",
+  "page": "microsoft-365-auditing.html",
+  "head": "identify excessive permissions to implement zero t",
+  "live": "exessive-permissions.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/exessive-permissions.jpg"
+ },
+ {
+  "file": "microsoft-365-auditing-5.svg",
+  "page": "microsoft-365-auditing.html",
+  "head": "identify stale data in sharepoint online",
+  "live": "stale-data-m365.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/stale-data-m365.jpg"
+ },
+ {
+  "file": "microsoft-365-copilot-security-1.svg",
+  "page": "microsoft-365-copilot-security.html",
+  "head": "dedicated copilot security dashboard",
+  "live": "copilot-dashboard.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/copilot-dashboard.jpg"
+ },
+ {
+  "file": "microsoft-365-copilot-security-story-1.svg",
+  "page": "microsoft-365-copilot-security.html",
+  "head": "copilot conversation",
+  "live": "copilot-conversion.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/copilot-conversion.jpg"
+ },
+ {
+  "file": "microsoft-365-copilot-security-story-2.svg",
+  "page": "microsoft-365-copilot-security.html",
+  "head": "copilot users",
+  "live": "copilot-usage-comparison.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/copilot-usage-comparison.jpg"
+ },
+ {
+  "file": "microsoft-365-copilot-security-story-3.svg",
+  "page": "microsoft-365-copilot-security.html",
+  "head": "highrisk prompt detected",
+  "live": "copilot-alert.png",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/copilot-alert.png"
+ },
+ {
+  "file": "ransomware-protection-solution-story-1.svg",
+  "page": "ransomware-protection-solution.html",
+  "head": "inactive users",
+  "live": "inactive-users.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/inactive-users.jpg"
+ },
+ {
+  "file": "ransomware-protection-solution-story-2.svg",
+  "page": "ransomware-protection-solution.html",
+  "head": "excessive permissions by user",
+  "live": "excessive-permission-by-user.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/excessive-permission-by-user.jpg"
+ },
+ {
+  "file": "ransomware-protection-solution-story-3.svg",
+  "page": "ransomware-protection-solution.html",
+  "head": "open shares",
+  "live": "open-shares.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/open-shares.jpg"
+ },
+ {
+  "file": "ransomware-protection-solution-story-4.svg",
+  "page": "ransomware-protection-solution.html",
+  "head": "failed file reads  last hour",
+  "live": "failed-reads.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/failed-reads.jpg"
+ },
+ {
+  "file": "ransomware-protection-solution-story-5.svg",
+  "page": "ransomware-protection-solution.html",
+  "head": "files and folders renamed",
+  "live": "file-and-folder-renamed.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/file-and-folder-renamed.jpg"
+ },
+ {
+  "file": "ransomware-protection-solution-story-6.svg",
+  "page": "ransomware-protection-solution.html",
+  "head": "anomaly  ashwilliams",
+  "live": "anomaly-details.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/anomaly-details.jpg"
+ },
+ {
+  "file": "ransomware-protection-solution-story-7.svg",
+  "page": "ransomware-protection-solution.html",
+  "head": "threat model ransomware",
+  "live": "alert-configurations.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/alert-configurations.jpg"
+ },
+ {
+  "file": "ransomware-protection-solution-story-8.svg",
+  "page": "ransomware-protection-solution.html",
+  "head": "classified files under threat",
+  "live": "classified-files.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/classified-files.jpg"
+ },
+ {
+  "file": "ransomware-protection-solution-story-9.svg",
+  "page": "ransomware-protection-solution.html",
+  "head": "incident report",
+  "live": "compliance-report-fsa.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/compliance-report-fsa.jpg"
+ },
+ {
+  "file": "sharepoint-auditing-1.svg",
+  "page": "sharepoint-auditing.html",
+  "head": "see when data is shared externally",
+  "live": "external-data-sharing-sharepoint.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/external-data-sharing-sharepoint.jpg"
+ },
+ {
+  "file": "sharepoint-auditing-2.svg",
+  "page": "sharepoint-auditing.html",
+  "head": "audit sharepoint data access",
+  "live": "all-intiraction-sharepoint.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/all-intiraction-sharepoint.jpg"
+ },
+ {
+  "file": "sharepoint-auditing-3.svg",
+  "page": "sharepoint-auditing.html",
+  "head": "keep track of permission changes",
+  "live": "permission-changes-sharepoint.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/permission-changes-sharepoint.jpg"
+ },
+ {
+  "file": "sharepoint-auditing-4.svg",
+  "page": "sharepoint-auditing.html",
+  "head": "spot users with excessive permissions",
+  "live": "exessive-permissions.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/exessive-permissions.jpg"
+ },
+ {
+  "file": "sharepoint-auditing-5.svg",
+  "page": "sharepoint-auditing.html",
+  "head": "audit sharepoint configuration changes",
+  "live": "configuration-changes-sharepoint.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/configuration-changes-sharepoint.jpg"
+ },
+ {
+  "file": "sharepoint-auditing-6.svg",
+  "page": "sharepoint-auditing.html",
+  "head": "display all sharepoint user profile changes",
+  "live": "user-profile-changes-sharepoint.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/user-profile-changes-sharepoint.jpg"
+ },
+ {
+  "file": "sharepoint-auditing-7.svg",
+  "page": "sharepoint-auditing.html",
+  "head": "deliver improved insight when you need it",
+  "live": "permission-changes-filter.jpg",
+  "url": "https://www.lepide.com/imagesrd/newscreenshots/permission-changes-filter.jpg"
+ },
+ {
+  "file": "sharepoint-auditing-8.svg",
+  "page": "sharepoint-auditing.html",
+  "head": "audit and report on stale data",
+  "live": "stale-data-m365.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/stale-data-m365.jpg"
+ },
+ {
+  "file": "sql-server-auditing-1.svg",
+  "page": "sql-server-auditing.html",
+  "head": "indepth auditing of sql configuration changes",
+  "live": "all-server-object-modifications-sql.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/all-server-object-modifications-sql.jpg"
+ },
+ {
+  "file": "sql-server-auditing-2.svg",
+  "page": "sql-server-auditing.html",
+  "head": "audit sql server permission changes",
+  "live": "permissions-modifications-sql.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/permissions-modifications-sql.jpg"
+ },
+ {
+  "file": "sql-server-auditing-3.svg",
+  "page": "sql-server-auditing.html",
+  "head": "track all sql user modifications",
+  "live": "database-user-modified.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/database-user-modified.jpg"
+ },
+ {
+  "file": "sql-server-auditing-4.svg",
+  "page": "sql-server-auditing.html",
+  "head": "detect changes made to sql logins",
+  "live": "login-modified-sql.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/login-modified-sql.jpg"
+ },
+ {
+  "file": "sql-server-auditing-5.svg",
+  "page": "sql-server-auditing.html",
+  "head": "monitor the health of your sql server",
+  "live": "sql-server-health-monitoring.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/sql-server-health-monitoring.jpg"
+ },
+ {
+  "file": "sql-server-auditing-6.svg",
+  "page": "sql-server-auditing.html",
+  "head": "secure sql server audit delegation",
+  "live": "report-view-sql.jpg",
+  "url": "https://www.lepide.com/imagesrd/updated-screenshots/report-view-sql.jpg"
+ }
+]

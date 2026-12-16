@@ -1,0 +1,1634 @@
+[
+ {
+  "slug": "prerequisites-lepide-data-security-platform",
+  "pid": "3806855170",
+  "title": "Prerequisites - Lepide Data Security Platform",
+  "group": "Getting Started",
+  "upd": "Mar 17, 2026",
+  "desc": "1. Prerequisites for Health Monitoring WMI Services should be up and running. 2. Prerequisites for the Web Console To work with the Lepide Web Console,\u2026"
+ },
+ {
+  "slug": "system-requirements-lepide-data-security-platform",
+  "pid": "3805773826",
+  "title": "System Requirements - Lepide Data Security Platform",
+  "group": "Getting Started",
+  "upd": "Feb 04, 2026",
+  "desc": "Before you start installing the Lepide Data Security Platform, you need to ensure that your computer meets the following requirements: 1. Requirements\u2026"
+ },
+ {
+  "slug": "how-to-install-the-on-premises-platform-lepide-data-security-platform",
+  "pid": "3806691329",
+  "title": "How to Install the On-Premises Platform - Lepide Data Security Platform",
+  "group": "Getting Started",
+  "upd": "Mar 17, 2026",
+  "desc": "1. Installation Run the setup file setup_26_1.exe from the LDSP Setup folder to start the installation The User Account Control dialog box will be\u2026"
+ },
+ {
+  "slug": "how-to-install-the-web-console-lepide-data-security-platform",
+  "pid": "3806003218",
+  "title": "How to Install the Web Console - Lepide Data Security Platform",
+  "group": "Getting Started",
+  "upd": "Mar 17, 2026",
+  "desc": "1. Installation Open the Lepide DSP 26.1 folder to see the LDSP Web Console Application file Right click the LDSP Web Console installation file and choose\u2026"
+ },
+ {
+  "slug": "least-privilege-configuration-for-auditing",
+  "pid": "3837722625",
+  "title": "Least Privilege Configuration for Auditing",
+  "group": "Getting Started",
+  "upd": "Apr 29, 2026",
+  "desc": "This section details the minimum rights and privileges required for configuring the specific components for auditing and the steps which are needed to\u2026"
+ },
+ {
+  "slug": "virtual-appliance-deployment-guide-lepide-data-security-platform",
+  "pid": "3807051790",
+  "title": "Virtual Appliance Deployment Guide - Lepide Data Security Platform",
+  "group": "Getting Started",
+  "upd": "Dec 11, 2025",
+  "desc": "1. Introduction Welcome to the Virtual Appliance Deployment Guide of Lepide Data Security Platform. Lepide Data Security Platform now offers new\u2026"
+ },
+ {
+  "slug": "license-activation-process-lepide-data-security-platform",
+  "pid": "3772186625",
+  "title": "License Activation Process - Lepide Data Security Platform",
+  "group": "Getting Started",
+  "upd": "Nov 12, 2025",
+  "desc": "1. Introduction The license activation process has been simplified in the latest version of Lepide Data Security Platform. You will be provided with a\u2026"
+ },
+ {
+  "slug": "prerequisites-and-requirements-active-directory",
+  "pid": "3829399557",
+  "title": "Prerequisites and Requirements - Active Directory",
+  "group": "Active Directory",
+  "upd": "Jun 24, 2026",
+  "desc": "1. Prerequisites 1.1 Prerequisites to Audit Active Directory The Event Viewer for all domain controllers including the primary domain controller should be\u2026"
+ },
+ {
+  "slug": "configuring-with-least-privileges-active-directory",
+  "pid": "3829366794",
+  "title": "Configuring with Least Privileges - Active Directory",
+  "group": "Active Directory",
+  "upd": "Jun 24, 2026",
+  "desc": "Please refer to the following for configuring with least privileges:\u2026"
+ },
+ {
+  "slug": "configuration-steps-active-directory",
+  "pid": "3829563398",
+  "title": "Configuration Steps - Active Directory",
+  "group": "Active Directory",
+  "upd": "Sep 15, 2026",
+  "desc": "1. Adding an Active Directory Component The following steps will take you through the steps to add an Active Directory, Group Policy and Exchange Server\u2026"
+ },
+ {
+  "slug": "enable-successful-user-logon",
+  "pid": "4078239748",
+  "title": "Enable Successful User Logon",
+  "group": "Troubleshooting Configuration Issues - Active Directory",
+  "upd": "Apr 23, 2026",
+  "desc": "The following article explains how to enable successful user logon/logoff through event viewer security logs. When the Successful Logon/Logoff Report from\u2026"
+ },
+ {
+  "slug": "how-to-add-a-new-domain-controller-for-auditing",
+  "pid": "4109926411",
+  "title": "How to Add a New Domain Controller for Auditing",
+  "group": "Troubleshooting Configuration Issues - Active Directory",
+  "upd": "",
+  "desc": "Product Lepide AD Auditing Category Configuration Version 26.1 Platform Lepide Data Security Platform 1. Overview This article describes how to add a\u2026"
+ },
+ {
+  "slug": "prerequisites-and-requirements-nasuni",
+  "pid": "3829661713",
+  "title": "Prerequisites and Requirements - Nasuni",
+  "group": "Nasuni",
+  "upd": "Sep 02, 2026",
+  "desc": "1. Requirements Before you start installing the Lepide Data Security Platform for File Server, make sure that your computer meets the following\u2026"
+ },
+ {
+  "slug": "configuration-steps-nasuni",
+  "pid": "3829366809",
+  "title": "Configuration Steps - Nasuni",
+  "group": "Nasuni",
+  "upd": "Sep 02, 2026",
+  "desc": "1. Add a Nasuni Component After you have installed the Solution and configured the Lepide service to run with administrative credentials, you can add a\u2026"
+ },
+ {
+  "slug": "pre-requisites-and-requirements-windows-file-server",
+  "pid": "3836248084",
+  "title": "Pre-requisites and Requirements - Windows File Server",
+  "group": "Windows File Server",
+  "upd": "Jun 25, 2026",
+  "desc": "1. System Requirements 1.1 Basic System Requirements Required Processor Minimum 6 core processor Recommended 8 core processor Required RAM Minimum 16 GB\u2026"
+ },
+ {
+  "slug": "configuring-with-least-privilege-windows-file-server",
+  "pid": "3837624322",
+  "title": "Configuring with Least Privilege - Windows File Server",
+  "group": "Windows File Server",
+  "upd": "Jun 25, 2026",
+  "desc": "Please refer to the following for configuring with least privileges:\u2026"
+ },
+ {
+  "slug": "configuration-steps-windows-file-server",
+  "pid": "3835920387",
+  "title": "Configuration Steps - Windows File Server",
+  "group": "Windows File Server",
+  "upd": "Jan 29, 2026",
+  "desc": "1. Adding a Windows File Server Component After you have installed the Solution and configured Lepide service to run with administrative credentials, you\u2026"
+ },
+ {
+  "slug": "prerequisites-and-requirements-netapp",
+  "pid": "3839950926",
+  "title": "Prerequisites and Requirements - NetApp",
+  "group": "NetApp",
+  "upd": "Feb 04, 2026",
+  "desc": "1. Requirements Before you start installing the Lepide Data Security Platform for File Server, make sure that your computer meets the following\u2026"
+ },
+ {
+  "slug": "configuring-with-least-privilege-netapp",
+  "pid": "3841196035",
+  "title": "Configuring with Least Privilege - NetApp",
+  "group": "NetApp",
+  "upd": "Aug 11, 2026",
+  "desc": "Please refer to the following for configuring with least privileges:\u2026"
+ },
+ {
+  "slug": "configuration-steps-netapp",
+  "pid": "3841228803",
+  "title": "Configuration Steps - NetApp",
+  "group": "NetApp",
+  "upd": "Jun 25, 2026",
+  "desc": "1. Add a NetApp 7-Mode Component After you have installed the Solution and configured the Lepide service to run with administrative credentials, you can\u2026"
+ },
+ {
+  "slug": "netapp-cluster-mode-configuration-for-auditing-files-and-folder-changes",
+  "pid": "4046061580",
+  "title": "NetApp Cluster Mode Configuration for Auditing Files and Folder Changes",
+  "group": "Troubleshooting Configuration Issues - NetApp",
+  "upd": "",
+  "desc": "Lepide can integrate with NetApp Cluster mode to provide audit on files and folder changes. The auditing is currently supported for CIFS shared. Auditing\u2026"
+ },
+ {
+  "slug": "prerequisites-and-requirements-nutanix",
+  "pid": "3840442369",
+  "title": "Prerequisites and Requirements - Nutanix",
+  "group": "Nutanix",
+  "upd": "Feb 04, 2026",
+  "desc": "1. Requirements Before you start installing the Lepide Data Security Platform for File Server (Nutanix), make sure that your computer meets the following\u2026"
+ },
+ {
+  "slug": "configuration-steps-nutanix",
+  "pid": "3840344066",
+  "title": "Configuration Steps - Nutanix",
+  "group": "Nutanix",
+  "upd": "Jun 25, 2026",
+  "desc": "1. Add Nutanix After you have installed the Solution and configured the Lepide service to run with administrative credentials, you can add an Nutanix File\u2026"
+ },
+ {
+  "slug": "prerequisites-and-requirements-dell-powerscale-formerly-emc-server",
+  "pid": "3844898819",
+  "title": "Prerequisites and Requirements - Dell PowerScale (formerly EMC Server)",
+  "group": "EMC Server (Dell PowerScale)",
+  "upd": "Oct 27, 2026",
+  "desc": "1. Requirements Before you start installing the Lepide Data Security Platform for File Server, make sure that your computer meets the following\u2026"
+ },
+ {
+  "slug": "configuration-steps-dell-powerscale-formerly-dell-emc-isilon",
+  "pid": "3843620866",
+  "title": "Configuration Steps - Dell PowerScale (formerly Dell EMC Isilon)",
+  "group": "EMC Server (Dell PowerScale)",
+  "upd": "Oct 28, 2026",
+  "desc": "This article takes you through the process of standard configuration of the Lepide Data Security Platform for Dell PowerScale. Please note that this was\u2026"
+ },
+ {
+  "slug": "prerequisites-and-requirements-sql-server",
+  "pid": "3846537217",
+  "title": "Prerequisites and Requirements - SQL Server",
+  "group": "SQL Server",
+  "upd": "Feb 04, 2026",
+  "desc": "1. Requirements 1.1 Basic System Requirements Required Processor Minimum 6 core processor Recommended 8 core processor Required RAM Minimum 16 GB RAM\u2026"
+ },
+ {
+  "slug": "configuration-steps-sql-server",
+  "pid": "3845947393",
+  "title": "Configuration Steps - SQL Server",
+  "group": "SQL Server",
+  "upd": "Sep 15, 2026",
+  "desc": "1. Add SQL Server To add a Microsoft SQL Server, you need to perform the following steps: Add Component Window Select the SQL Server option in Component\u2026"
+ },
+ {
+  "slug": "prerequisites-and-requirements-sharepoint-server",
+  "pid": "3852894209",
+  "title": "Prerequisites and Requirements - SharePoint Server",
+  "group": "SharePoint Server",
+  "upd": "Jun 25, 2026",
+  "desc": "1. Prerequisites to Audit SharePoint The following are the prerequisites to add a SharePoint Server (any version) for auditing Connectivity and\u2026"
+ },
+ {
+  "slug": "configuration-steps-sharepoint-server",
+  "pid": "3853058049",
+  "title": "Configuration Steps - SharePoint Server",
+  "group": "SharePoint Server",
+  "upd": "Jan 09, 2026",
+  "desc": "1. Add a SharePoint Component Before going ahead, make sure that the prerequisites to add SharePoint Server are met. To find out more about prerequisites,\u2026"
+ },
+ {
+  "slug": "prerequisites-and-requirements-exchange-online",
+  "pid": "3854499853",
+  "title": "Prerequisites and Requirements - Exchange Online",
+  "group": "Exchange Online",
+  "upd": "Nov 12, 2025",
+  "desc": "The following are prerequisites to add an Exchange Online component to the Lepide Data Security Platform: The Lepide Server and Agent's Machine need to be\u2026"
+ },
+ {
+  "slug": "configuration-steps-exchange-online",
+  "pid": "3863969795",
+  "title": "Configuration Steps - Exchange Online",
+  "group": "Exchange Online",
+  "upd": "Dec 02, 2025",
+  "desc": "1. Configure the Exchange Online Component 1.1 Register an App and Generate the Client ID, Secret Key and ThumbPrint for Exchange Online Auditing For\u2026"
+ },
+ {
+  "slug": "configuring-with-least-privilege-exchange-online",
+  "pid": "3884122180",
+  "title": "Configuring with Least Privilege - Exchange Online",
+  "group": "Exchange Online",
+  "upd": "Jun 26, 2026",
+  "desc": "Exchange Online Auditing Please refer to the following for configuring with least privileges:\u2026"
+ },
+ {
+  "slug": "adding-a-component-exchange-online",
+  "pid": "3857842185",
+  "title": "Adding a Component - Exchange Online",
+  "group": "Exchange Online",
+  "upd": "Jun 26, 2026",
+  "desc": "From the Web Console Manage Component window, click on the Exchange Online component and the Add Credential for Exchange Online window is displayed with\u2026"
+ },
+ {
+  "slug": "exchange-online-troubleshooting-steps",
+  "pid": "4030824454",
+  "title": "Exchange Online Troubleshooting Steps",
+  "group": "Troubleshooting Configuration Issues - Exchange Online",
+  "upd": "Feb 24, 2026",
+  "desc": "While configuring the Exchange Online component, we need to run the PowerShell commands for generating the Thumbprint and Certificate , first in 32bit\u2026"
+ },
+ {
+  "slug": "prerequisites-and-requirements-sharepoint-online",
+  "pid": "3859120129",
+  "title": "Prerequisites and Requirements - SharePoint Online",
+  "group": "SharePoint Online",
+  "upd": "Nov 12, 2025",
+  "desc": "To add SharePoint Online to the Lepide Data Security Platform for Auditing, an app must be registered on the Microsoft 365 portal. Login to the Microsoft\u2026"
+ },
+ {
+  "slug": "configuration-steps-sharepoint-online",
+  "pid": "3863969804",
+  "title": "Configuration Steps - SharePoint Online",
+  "group": "SharePoint Online",
+  "upd": "Dec 02, 2025",
+  "desc": "1. Configure the SharePoint Online Component 1.1 Register an App and Generate the Client ID and Secret Key for SharePoint Online Auditing For information\u2026"
+ },
+ {
+  "slug": "configuring-with-least-privilege-sharepoint-online",
+  "pid": "3859283969",
+  "title": "Configuring with Least Privilege - SharePoint Online",
+  "group": "SharePoint Online",
+  "upd": "Jun 26, 2026",
+  "desc": "Please refer to the following for configuring with least privileges:\u2026"
+ },
+ {
+  "slug": "adding-a-component-sharepoint-online",
+  "pid": "3858956291",
+  "title": "Adding a Component - SharePoint Online",
+  "group": "SharePoint Online",
+  "upd": "Jun 26, 2026",
+  "desc": "1. Adding a SharePoint Online Component Component Credential From the Web Console Manage Component window, click on the SharePoint Online component and\u2026"
+ },
+ {
+  "slug": "prerequisites-and-requirements-onedrive",
+  "pid": "3887267843",
+  "title": "Prerequisites and Requirements - OneDrive",
+  "group": "OneDrive",
+  "upd": "",
+  "desc": "To add OneDrive component to the Lepide Data Security Platform for Auditing, an app must be registered on the Microsoft 365 portal. The user logging into\u2026"
+ },
+ {
+  "slug": "configuration-steps-onedrive",
+  "pid": "3863904258",
+  "title": "Configuration Steps - OneDrive",
+  "group": "OneDrive",
+  "upd": "Dec 02, 2025",
+  "desc": "1. Configure the OneDrive Component 1.1 Register an App and Generate the Client ID and Secret Key for OneDrive Auditing For information on this please use\u2026"
+ },
+ {
+  "slug": "configuring-with-least-privilege-for-onedrive",
+  "pid": "3922919434",
+  "title": "Configuring with Least Privilege for OneDrive",
+  "group": "OneDrive",
+  "upd": "Jun 26, 2026",
+  "desc": "OneDrive Auditing Please refer to the following for configuring with least privileges:\u2026"
+ },
+ {
+  "slug": "adding-a-component-onedrive",
+  "pid": "3887366145",
+  "title": "Adding a Component - OneDrive",
+  "group": "OneDrive",
+  "upd": "Aug 28, 2026",
+  "desc": "From the Web Console Manage Component window, click on the Microsoft 365 component and the Add Credential for Microsoft 365 window is displayed with the\u2026"
+ },
+ {
+  "slug": "prerequisites-and-requirements-microsoft-teams",
+  "pid": "3887366303",
+  "title": "Prerequisites and Requirements - Microsoft Teams",
+  "group": "Microsoft Teams",
+  "upd": "",
+  "desc": "To add a Teams component to the Lepide Data Security Platform for Auditing, an app must be registered on the Microsoft 365 portal. The user logging into\u2026"
+ },
+ {
+  "slug": "configuration-steps-microsoft-teams",
+  "pid": "3874324485",
+  "title": "Configuration Steps - Microsoft Teams",
+  "group": "Microsoft Teams",
+  "upd": "Dec 02, 2025",
+  "desc": "1. Configure the Microsoft Teams Component 1.1 Register an App and Generate the Client ID and Secret Key for Microsoft Teams Auditing For information on\u2026"
+ },
+ {
+  "slug": "configuring-with-least-privilege-for-microsoft-teams",
+  "pid": "3922690049",
+  "title": "Configuring with Least Privilege for Microsoft Teams",
+  "group": "Microsoft Teams",
+  "upd": "Jun 26, 2026",
+  "desc": "Please refer to the following for configuring with least privileges:\u2026"
+ },
+ {
+  "slug": "adding-a-component-microsoft-teams",
+  "pid": "3887333377",
+  "title": "Adding a Component - Microsoft Teams",
+  "group": "Microsoft Teams",
+  "upd": "Jun 26, 2026",
+  "desc": "From the Web Console Manage Component window, click on the Microsoft 365 component and the Add Credential for Microsoft 365 window is displayed with the\u2026"
+ },
+ {
+  "slug": "prerequisites-and-requirements-entra-id-azure-ad",
+  "pid": "3887366295",
+  "title": "Prerequisites and Requirements - Entra ID (Azure AD)",
+  "group": "Entra ID (Azure AD)",
+  "upd": "",
+  "desc": "To add an Entra ID (Azure AD) component to the Lepide Data Security Platform for Auditing, an app must be registered on the Microsoft 365 portal. The user\u2026"
+ },
+ {
+  "slug": "configuration-steps-entra-id-azure-ad",
+  "pid": "3874783233",
+  "title": "Configuration Steps - Entra ID (Azure AD)",
+  "group": "Entra ID (Azure AD)",
+  "upd": "Dec 02, 2025",
+  "desc": "1. Configure the Entra ID (Azure AD) Component 1.1 Register an App and Generate the Client ID and Secret Key for Entra ID (Azure AD) Auditing For\u2026"
+ },
+ {
+  "slug": "configuring-with-least-privilege-for-entra-id",
+  "pid": "3899981828",
+  "title": "Configuring with Least Privilege for Entra ID",
+  "group": "Entra ID (Azure AD)",
+  "upd": "Jun 26, 2026",
+  "desc": "Microsoft Entra ID Auditing Please refer to the following for configuring with least privileges:\u2026"
+ },
+ {
+  "slug": "adding-a-component-entra-id-azure-ad",
+  "pid": "3887333453",
+  "title": "Adding a Component - Entra ID (Azure AD)",
+  "group": "Entra ID (Azure AD)",
+  "upd": "Jun 26, 2026",
+  "desc": "From the Web Console Manage Component window, click on the Microsoft 365 component and the Add Credential for Microsoft 365 window is displayed with the\u2026"
+ },
+ {
+  "slug": "prerequisites-and-requirements-microsoft-copilot",
+  "pid": "3887136790",
+  "title": "Prerequisites and Requirements - Microsoft Copilot",
+  "group": "Microsoft Copilot",
+  "upd": "",
+  "desc": "To add a Copilot component to the Lepide Data Security Platform for Auditing, an app must be registered on the Microsoft 365 portal. The user logging into\u2026"
+ },
+ {
+  "slug": "configuration-steps-microsoft-copilot",
+  "pid": "3875045377",
+  "title": "Configuration Steps - Microsoft Copilot",
+  "group": "Microsoft Copilot",
+  "upd": "Feb 06, 2026",
+  "desc": "1. Configure the Microsoft Copilot Component 1.1 Register an App and Generate the Client ID and Secret Key for Microsoft Copilot Auditing For information\u2026"
+ },
+ {
+  "slug": "configuring-with-least-privilege-for-microsoft-copilot",
+  "pid": "3923312641",
+  "title": "Configuring with Least Privilege for Microsoft Copilot",
+  "group": "Microsoft Copilot",
+  "upd": "Jun 26, 2026",
+  "desc": "Microsoft Copilot Auditing Please refer to the following for configuring with least privileges:\u2026"
+ },
+ {
+  "slug": "adding-a-component-microsoft-copilot",
+  "pid": "3887366220",
+  "title": "Adding a Component - Microsoft Copilot",
+  "group": "Microsoft Copilot",
+  "upd": "Jun 26, 2026",
+  "desc": "From the Web Console Manage Component window, click on the Microsoft 365 component and the Add Credential for Microsoft 365 window is displayed with the\u2026"
+ },
+ {
+  "slug": "office-365-smtp-configuration",
+  "pid": "4081909762",
+  "title": "Office 365 SMTP Configuration",
+  "group": "Troubleshooting Configuration Issues - Microsoft 365",
+  "upd": "Jun 18, 2026",
+  "desc": "We have seen issues with Office 365 SMTP configuration in most of the customer environments. Here are the steps that need to be done for Office 365 SMTP\u2026"
+ },
+ {
+  "slug": "configuration-steps-google-workspace",
+  "pid": "3874979848",
+  "title": "Configuration Steps - Google Workspace",
+  "group": "Google Workspace",
+  "upd": "Nov 12, 2025",
+  "desc": "1. Steps to Register an App and Generate the Client ID and Client Secret Key for Google Workspace 1.1 Enable Google APIs and Create a Project Go to the\u2026"
+ },
+ {
+  "slug": "adding-a-component-google-workspace",
+  "pid": "3874455557",
+  "title": "Adding a Component - Google Workspace",
+  "group": "Google Workspace",
+  "upd": "Nov 12, 2025",
+  "desc": "1. Add a Google Workspace (GSuite) Component After you have installed the Solution and configured the Lepide service to run with administrative\u2026"
+ },
+ {
+  "slug": "configuration-steps-dropbox",
+  "pid": "3882942467",
+  "title": "Configuration Steps - Dropbox",
+  "group": "Dropbox",
+  "upd": "Nov 18, 2025",
+  "desc": "Creating an Authentication Token The steps to create an Authentication Token which is required when you add a Dropbox component are shown below. These\u2026"
+ },
+ {
+  "slug": "adding-a-component-dropbox",
+  "pid": "3882713090",
+  "title": "Adding a component - Dropbox",
+  "group": "Dropbox",
+  "upd": "Aug 11, 2026",
+  "desc": "1. Adding a Dropbox Component After you have installed the Solution and configured the Lepide service to run with administrative credentials, you can add\u2026"
+ },
+ {
+  "slug": "pre-requisites-and-requirements-aws-s3",
+  "pid": "3888644098",
+  "title": "Pre-requisites and requirements - AWS S3",
+  "group": "AWS S3",
+  "upd": "",
+  "desc": "Prerequisites The following are prerequisites to add an Amazon S3 component to the Lepide Data Security Platform: An S3 bucket needs to be created and the\u2026"
+ },
+ {
+  "slug": "configuration-steps-aws-s3",
+  "pid": "3886088303",
+  "title": "Configuration Steps - AWS S3",
+  "group": "AWS S3",
+  "upd": "Nov 18, 2025",
+  "desc": "Access keys are long-term credentials for an AWS Identity and Access Management (IAM) user or the AWS account root user. Access keys consist of two parts:\u2026"
+ },
+ {
+  "slug": "adding-a-component-aws-s3",
+  "pid": "3887005807",
+  "title": "Adding a Component - AWS S3",
+  "group": "AWS S3",
+  "upd": "",
+  "desc": "1. Adding an Amazon S3 Component An Amazon S3 Component is added from the Web Console Manage Component screen and the steps to do this are as follows:\u2026"
+ },
+ {
+  "slug": "pre-requisites-and-requirements-lepide-identify",
+  "pid": "3856138242",
+  "title": "Pre-Requisites and Requirements - Lepide Identify",
+  "group": "Step 2 - Lepide Identify (Discovery & Classification)",
+  "upd": "Jan 14, 2026",
+  "desc": "Lepide Identify helps you locate and categorize sensitive information across your environment. Before configuration, ensure the following technical\u2026"
+ },
+ {
+  "slug": "configuration-steps-lepide-identify",
+  "pid": "3856171011",
+  "title": "Configuration Steps - Lepide Identify",
+  "group": "Step 2 - Lepide Identify (Discovery & Classification)",
+  "upd": "Nov 12, 2025",
+  "desc": "1. Accessing the Data Discovery and Classification Module Open the Lepide Data Security Platform console. From the left-hand navigation pane, select Data\u2026"
+ },
+ {
+  "slug": "configuration-for-preview",
+  "pid": "4195745794",
+  "title": "Configuration for Preview",
+  "group": "Step 2 - Lepide Identify (Discovery & Classification)",
+  "upd": "",
+  "desc": "Accessing the Data Discovery and Classification Module The configuration process for enabling the Preview option is the same for SharePoint Online,\u2026"
+ },
+ {
+  "slug": "creating-a-new-profile-for-windows-file-server-lepide-identify",
+  "pid": "3856302082",
+  "title": "Creating a New Profile for Windows File Server - Lepide Identify",
+  "group": "Step 2 - Lepide Identify (Discovery & Classification)",
+  "upd": "Jan 14, 2026",
+  "desc": "A Profile defines what to scan and how to classify data stored in your environment. Each profile can include one or more templates, tags, and patterns\u2026"
+ },
+ {
+  "slug": "creating-a-new-profile-for-other-platforms-lepide-identify",
+  "pid": "3856465929",
+  "title": "Creating a New Profile for Other Platforms - Lepide Identify",
+  "group": "Step 2 - Lepide Identify (Discovery & Classification)",
+  "upd": "Jan 19, 2026",
+  "desc": "Lepide Identity allows you to create Profiles for multiple platforms, including NetApp, Exchange, SharePoint, OneDrive, Linux, Unix, and more. 1. Adding a\u2026"
+ },
+ {
+  "slug": "data-discovery-and-classification-reports",
+  "pid": "4195778562",
+  "title": "Data Discovery and Classification Reports",
+  "group": "Step 2 - Lepide Identify (Discovery & Classification)",
+  "upd": "",
+  "desc": "1. Reports The classified reports for each service are available in the Lepide Identify Reports section of the Lepide Web Console . 1.1 Running a Report\u2026"
+ },
+ {
+  "slug": "how-to-trial-and-deploy-our-ddc",
+  "pid": "4043177985",
+  "title": "How to Trial and Deploy our DDC",
+  "group": "Step 2 - Lepide Identify (Discovery & Classification)",
+  "upd": "Mar 13, 2026",
+  "desc": "1. Trial The goal of this trial is to validate the platform\u2019s ability to identify and classify a few key types of sensitive data , demonstrate the\u2026"
+ },
+ {
+  "slug": "files-skipped-due-to-size-report",
+  "pid": "4195713025",
+  "title": "Files Skipped Due to Size Report",
+  "group": "Step 2 - Lepide Identify (Discovery & Classification)",
+  "upd": "",
+  "desc": "This report will list any files which have been skipped from data classification due to their size. To run the report: From, the Lepide Web Console Home\u2026"
+ },
+ {
+  "slug": "configuring-the-solution-to-run-a-scan",
+  "pid": "3954933762",
+  "title": "Configuring the Solution to Run a Scan",
+  "group": "Step 3 - Lepide Trust (Permissions Analysis)",
+  "upd": "Jan 19, 2026",
+  "desc": "1. Agent Machine Requirements and Pre-requisites Agent IP address Share Folder and the permission should be full control Username (domainname\\username)\u2026"
+ },
+ {
+  "slug": "prerequisites-and-requirements-entra-id-azure-ad-lepide-trust",
+  "pid": "3944349699",
+  "title": "Prerequisites and Requirements - Entra ID (Azure AD) - Lepide Trust",
+  "group": "Entra ID - Lepide Trust",
+  "upd": "Jul 08, 2026",
+  "desc": "Please refer to the following for Prerequisites and Requirements:\u2026"
+ },
+ {
+  "slug": "adding-a-component-for-entra-id-azure-ad-lepide-trust",
+  "pid": "3944579077",
+  "title": "Adding a Component for Entra ID (Azure AD) - Lepide Trust",
+  "group": "Entra ID - Lepide Trust",
+  "upd": "Jul 08, 2026",
+  "desc": "Please refer to the following for How to Add a Component:\u2026"
+ },
+ {
+  "slug": "configuring-with-least-privilege-for-entra-id-azure-ad-lepide-trust",
+  "pid": "3944054786",
+  "title": "Configuring with Least Privilege for Entra ID (Azure AD)   - Lepide Trust",
+  "group": "Entra ID - Lepide Trust",
+  "upd": "Jul 08, 2026",
+  "desc": "Please refer to the following for configuring with least privileges:\u2026"
+ },
+ {
+  "slug": "configuration-steps-for-entra-id-azure-ad-lepide-trust",
+  "pid": "3944546306",
+  "title": "Configuration Steps for Entra ID (Azure AD) - Lepide Trust",
+  "group": "Entra ID - Lepide Trust",
+  "upd": "Jul 08, 2026",
+  "desc": "Before configuring Entra ID for Lepide Trust, check the following: To see what the Prerequisites and Requirements are for Entra ID, click here:\u2026"
+ },
+ {
+  "slug": "prerequisites-and-requirements-exchange-online-lepide-trust",
+  "pid": "3949166594",
+  "title": "Prerequisites and Requirements - Exchange Online - Lepide Trust",
+  "group": "Exchange Online - Lepide Trust",
+  "upd": "Jul 08, 2026",
+  "desc": "Please refer to the following for Prerequisites and Requirements:\u2026"
+ },
+ {
+  "slug": "configuration-steps-for-exchange-online-lepide-trust",
+  "pid": "3949264904",
+  "title": "Configuration Steps for Exchange Online - Lepide Trust",
+  "group": "Exchange Online - Lepide Trust",
+  "upd": "Jul 08, 2026",
+  "desc": "Before configuring Exchange Online for Lepide Trust, check the following: To see what the Prerequisites and Requirements are for Exchange Online, click\u2026"
+ },
+ {
+  "slug": "configuring-with-least-privilege-for-exchange-online-lepide-trust",
+  "pid": "3947921412",
+  "title": "Configuring with Least Privilege for Exchange Online   - Lepide Trust",
+  "group": "Exchange Online - Lepide Trust",
+  "upd": "Dec 23, 2025",
+  "desc": "Exchange Online Get Permissions (CPA) Least Privileges Permissions API Name Claim Value Type Permissions Role Office 365 Exchange Online\u2026"
+ },
+ {
+  "slug": "adding-a-component-for-exchange-online-lepide-trust",
+  "pid": "3948576770",
+  "title": "Adding a Component for Exchange Online - Lepide Trust",
+  "group": "Exchange Online - Lepide Trust",
+  "upd": "Jul 08, 2026",
+  "desc": "Please refer to the following for How to Add a Component:\u2026"
+ },
+ {
+  "slug": "prerequisites-and-requirements-sharepoint-online-lepide-trust",
+  "pid": "3948937217",
+  "title": "Prerequisites and Requirements - SharePoint Online - Lepide Trust",
+  "group": "SharePoint Online - Lepide Trust",
+  "upd": "Jul 08, 2026",
+  "desc": "Please refer to the following for Prerequisites and Requirements:\u2026"
+ },
+ {
+  "slug": "configuration-steps-for-sharepoint-online-lepide-trust",
+  "pid": "3949035521",
+  "title": "Configuration Steps for SharePoint Online - Lepide Trust",
+  "group": "SharePoint Online - Lepide Trust",
+  "upd": "Jul 08, 2026",
+  "desc": "Before configuring SharePoint Online for Lepide Trust, check the following: To see what the Prerequisites and Requirements are for SharePoint Online,\u2026"
+ },
+ {
+  "slug": "configuring-with-least-privilege-for-sharepoint-online-lepide-trust",
+  "pid": "3948904450",
+  "title": "Configuring with Least Privilege for SharePoint Online   - Lepide Trust",
+  "group": "SharePoint Online - Lepide Trust",
+  "upd": "Jul 08, 2026",
+  "desc": "Please refer to the following for configuring with least privileges:\u2026"
+ },
+ {
+  "slug": "adding-a-component-for-sharepoint-online-lepide-trust",
+  "pid": "3949264897",
+  "title": "Adding a Component for SharePoint Online - Lepide Trust",
+  "group": "SharePoint Online - Lepide Trust",
+  "upd": "Jul 08, 2026",
+  "desc": "Please refer to the following for How to Add a Component:\u2026"
+ },
+ {
+  "slug": "prerequisites-and-requirements-onedrive-lepide-trust",
+  "pid": "3951493123",
+  "title": "Prerequisites and Requirements - OneDrive - Lepide Trust",
+  "group": "OneDrive - Lepide Trust",
+  "upd": "Jul 08, 2026",
+  "desc": "Please refer to the following for Prerequisites and Requirements:\u2026"
+ },
+ {
+  "slug": "configuration-steps-for-onedrive-lepide-trust",
+  "pid": "3950542853",
+  "title": "Configuration Steps for OneDrive - Lepide Trust",
+  "group": "OneDrive - Lepide Trust",
+  "upd": "Sep 02, 2026",
+  "desc": "Before configuring Exchange Online for Lepide Trust, check the following: To see what the Prerequisites and Requirements are for OneDrive, click here:\u2026"
+ },
+ {
+  "slug": "configuring-with-least-privilege-for-onedrive-lepide-trust",
+  "pid": "3951951874",
+  "title": "Configuring with Least Privilege for OneDrive  - Lepide Trust",
+  "group": "OneDrive - Lepide Trust",
+  "upd": "Jul 08, 2026",
+  "desc": "Please refer to the following for configuring with least privileges:\u2026"
+ },
+ {
+  "slug": "adding-a-component-for-onedrive-lepide-trust",
+  "pid": "3952246785",
+  "title": "Adding a Component for OneDrive - Lepide Trust",
+  "group": "OneDrive - Lepide Trust",
+  "upd": "Jul 08, 2026",
+  "desc": "Please refer to the following for How to Add a Component:\u2026"
+ },
+ {
+  "slug": "prerequisites-and-requirements-active-directory-lepide-trust",
+  "pid": "3971547142",
+  "title": "Prerequisites and Requirements - Active Directory - Lepide Trust",
+  "group": "Active Directory - Lepide Trust",
+  "upd": "Jun 26, 2026",
+  "desc": "Please refer to the following for Prerequisites and Requirements:\u2026"
+ },
+ {
+  "slug": "adding-a-component-for-active-directory-lepide-trust",
+  "pid": "3971383310",
+  "title": "Adding a Component for Active Directory - Lepide Trust",
+  "group": "Active Directory - Lepide Trust",
+  "upd": "Jun 26, 2026",
+  "desc": "Please refer to the following for How to Add a Component:\u2026"
+ },
+ {
+  "slug": "configuration-steps-for-active-directory-lepide-trust",
+  "pid": "3971219461",
+  "title": "Configuration Steps for Active Directory - Lepide Trust",
+  "group": "Active Directory - Lepide Trust",
+  "upd": "Jul 01, 2026",
+  "desc": "Before configuring Active Directory for Lepide Trust, check the following: To see what the Prerequisites and Requirements are for Active Directory, click\u2026"
+ },
+ {
+  "slug": "configuring-with-least-privilege-for-active-directory-lepide-trust",
+  "pid": "3972464645",
+  "title": "Configuring with Least Privilege for Active Directory  - Lepide Trust",
+  "group": "Active Directory - Lepide Trust",
+  "upd": "Jul 01, 2026",
+  "desc": "Please refer to the following for configuring with least privileges:\u2026"
+ },
+ {
+  "slug": "prerequisites-and-requirements-windows-file-servers-lepide-trust",
+  "pid": "3971940367",
+  "title": "Prerequisites and Requirements - Windows File Servers- Lepide Trust",
+  "group": "Windows File Servers - Lepide Trust",
+  "upd": "Jul 01, 2026",
+  "desc": "Please refer to the following for Prerequisites and Requirements:\u2026"
+ },
+ {
+  "slug": "configuration-steps-for-windows-file-server-lepide-trust",
+  "pid": "3971940354",
+  "title": "Configuration Steps for Windows File Server - Lepide Trust",
+  "group": "Windows File Servers - Lepide Trust",
+  "upd": "Jul 01, 2026",
+  "desc": "Before configuring Windows File Server for Lepide Trust, check the following: To see what the Prerequisites and Requirements are for Windows File Server,\u2026"
+ },
+ {
+  "slug": "configuring-with-least-privilege-for-windows-file-servers-lepide-trust",
+  "pid": "3972333582",
+  "title": "Configuring with Least Privilege for Windows File Servers  - Lepide Trust",
+  "group": "Windows File Servers - Lepide Trust",
+  "upd": "Jul 01, 2026",
+  "desc": "Please refer to the following for configuring with least privileges:\u2026"
+ },
+ {
+  "slug": "adding-a-component-for-windows-file-server-lepide-trust",
+  "pid": "3971219473",
+  "title": "Adding a Component for Windows File Server - Lepide Trust",
+  "group": "Windows File Servers - Lepide Trust",
+  "upd": "Jul 01, 2026",
+  "desc": "Please refer to the following for How to Add a Component:\u2026"
+ },
+ {
+  "slug": "prerequisites-and-requirements-sharepoint-server-lepide-trust",
+  "pid": "4167532547",
+  "title": "Prerequisites and Requirements - SharePoint Server- Lepide Trust",
+  "group": "SharePoint Servers - Lepide Trust",
+  "upd": "",
+  "desc": "Please refer to the following for Prerequisites and Requirements:\u2026"
+ },
+ {
+  "slug": "scanning-permissions-and-how-to-modify-or-remove-a-data-set",
+  "pid": "3972694021",
+  "title": "Scanning Permissions and How to Modify or Remove a Data Set",
+  "group": "Step 3 - Lepide Trust (Permissions Analysis)",
+  "upd": "Jan 12, 2026",
+  "desc": "1. Scan Permissions Now To scan the permissions of the selected Data Set, right click on a data set and click Scan Now . Option to Scan Now 2. Modify a\u2026"
+ },
+ {
+  "slug": "lepide-protect",
+  "pid": "3976658951",
+  "title": "Lepide Protect",
+  "group": "Windows File Server - Lepide Protect",
+  "upd": "Feb 27, 2026",
+  "desc": "Contents 1. Installing Lepide Protect 1.1 Requirements and Prerequisites Before you start using Lepide Protect, you need to ensure that you meet the\u2026"
+ },
+ {
+  "slug": "configuring-anomaly-analysis",
+  "pid": "3971907604",
+  "title": "Configuring Anomaly Analysis",
+  "group": "Step 5 - Lepide Detect (Threat Detection)",
+  "upd": "Jan 19, 2026",
+  "desc": "With the Lepide Solution, you can identify single point anomalies to gain an understanding of when users are doing something that is outside of their\u2026"
+ },
+ {
+  "slug": "configuring-threat-models-and-real-time-alerts",
+  "pid": "3972464652",
+  "title": "Configuring Threat Models and Real Time Alerts",
+  "group": "Step 5 - Lepide Detect (Threat Detection)",
+  "upd": "Jan 21, 2026",
+  "desc": "1. What are Threat Models? Real time alerts are generated whenever a potential threat is detected by enabling one of many pre-defined Threat Models which\u2026"
+ },
+ {
+  "slug": "siem-integration",
+  "pid": "4084793359",
+  "title": "SIEM Integration",
+  "group": "Step 5 - Lepide Detect (Threat Detection)",
+  "upd": "Apr 30, 2026",
+  "desc": "How to Configure the Send to SIEM Option The Send to SIEM option is available for Change Alert and Threat Model Alert Configuration and is configured as\u2026"
+ },
+ {
+  "slug": "mobile-app-configuration-guide",
+  "pid": "3994517510",
+  "title": "Mobile App Configuration Guide",
+  "group": "Step 6 (Optional) - Mobile App",
+  "upd": "Sep 02, 2026",
+  "desc": "le app. The Lepide Mobile App is a great tool to add to your identity and data security arsenal. Once configured, it receive real time alerts, provide a\u2026"
+ },
+ {
+  "slug": "configuring-lepide-ai",
+  "pid": "4039999501",
+  "title": "Configuring Lepide AI",
+  "group": "Lepide AI",
+  "upd": "Jul 09, 2026",
+  "desc": "1. Generate the Token for Lepide AI NOTE: The following steps are not required if you already have a M365 Subscription. Click the following link to start\u2026"
+ },
+ {
+  "slug": "excessive-file-copy-read-events-and-disk-space-growth-on-file-server",
+  "pid": "4114579465",
+  "title": "Excessive File Copy / Read Events and Disk Space Growth on File Server",
+  "group": "Troubleshooting Configuration",
+  "upd": "Sep 09, 2026",
+  "desc": "Article ID 1 Product Lepide File Server Auditing Category False Alerts / Noise Tuning / Disk Management Version 26.1 Platform Windows File Server 1. Issue\u2026"
+ },
+ {
+  "slug": "lepide-alert-emails-not-sending-due-to-sender-email-misconfiguration",
+  "pid": "4109139969",
+  "title": "Lepide Alert Emails Not Sending Due to Sender Email Misconfiguration",
+  "group": "Troubleshooting Configuration",
+  "upd": "Jun 03, 2026",
+  "desc": "Category Email Alerts / SMTP Configuration Affected Area Change Alerts / Scheduled Reports 1. Issue Summary Lepide alerts and scheduled reports were\u2026"
+ },
+ {
+  "slug": "lepide-data-security-platform-freezing-frequently",
+  "pid": "4119920646",
+  "title": "Lepide Data Security Platform Freezing Frequently",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issue: The Lepide Data Security Platform is getting frozen repeatedly or becoming unresponsive during usage. Cause: This issue may occur due to continuous\u2026"
+ },
+ {
+  "slug": "unauthorized-changes-detected-in-application-files",
+  "pid": "4120215554",
+  "title": "Unauthorized Changes Detected in Application Files",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issue: While launching the Lepide Data Security Platform, the following error appears and the application crashes: \u201cUnauthorized changes detected in\u2026"
+ },
+ {
+  "slug": "added-users-unable-to-login-to-ldsp-web-console-invalid-login-issue",
+  "pid": "4113760260",
+  "title": "Added Users Unable to Login to LDSP Web Console (Invalid Login Issue)",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issue: Users added in the LDSP Web Console are receiving an \u201cInvalid Login\u201d error while attempting to log in. Cause: This issue typically occurs when the\u2026"
+ },
+ {
+  "slug": "web-console-not-accessible-outside-server",
+  "pid": "4108681223",
+  "title": "Web Console not Accessible Outside Server",
+  "group": "Troubleshooting Configuration",
+  "upd": "Jun 03, 2026",
+  "desc": "Product Lepide Auditor \u2013 Web Console Category Web Console Affected Area Remote Access to Lepide Web Console Version 26.1 1. Issue Summary The Lepide web\u2026"
+ },
+ {
+  "slug": "ports-required-to-be-open-for-ldsp",
+  "pid": "4035510286",
+  "title": "Ports Required to be Open for LDSP",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Component Name Port Number Protocol Direction Source Destination Action File Server 3000 TCP Bidirectional File Server, Application Server File Server,\u2026"
+ },
+ {
+  "slug": "addition-of-a-file-server-in-the-file-server-module",
+  "pid": "4125294598",
+  "title": "Addition of a File server in the File Server Module",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "The Customer informed us that they had newly purchased the Lepide solution 24.4 and wanted to add a new file server in the file server module of Lepide.\u2026"
+ },
+ {
+  "slug": "file-server-auditing-data-flow-to-lepide",
+  "pid": "4082368513",
+  "title": "File Server Auditing \u2013 Data Flow to Lepide",
+  "group": "Troubleshooting Configuration",
+  "upd": "Apr 30, 2026",
+  "desc": "The image above explains how File Server Auditing data flows to Lepide and where data is queued or logged during failure scenarios. Lepide supports two\u2026"
+ },
+ {
+  "slug": "auditing-database-cannot-be-accessed-in-ad-state-reports",
+  "pid": "4143054851",
+  "title": "Auditing Database Cannot Be Accessed in AD State Reports",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issue Users encounter an error stating that the auditing database cannot be accessed while generating AD State Reports in Lepide Data Security Platform.\u2026"
+ },
+ {
+  "slug": "lepide-users-unable-to-log-in-to-the-web-console-after-domain-change",
+  "pid": "4142858244",
+  "title": "Lepide Users Unable to Log In to the Web Console after Domain Change",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Version 26.1 Product Lepide \u2013 Web Console Category User Management / Domain Configuration Affected Area Web Console Login / Role Management Status\u2026"
+ },
+ {
+  "slug": "ad-failed-logon-critical-notification-for-data-insertion",
+  "pid": "4143120395",
+  "title": "AD Failed Logon Critical Notification for Data Insertion",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Overview The customer reported receiving critical notifications related to data insertion failures in the Active Directory (AD) module. Environment\u2026"
+ },
+ {
+  "slug": "after-role-assignment-in-the-web-console-the-user-cannot-generate-the-reports-after-login-with-their-user-id-in-the-web-console",
+  "pid": "4142858270",
+  "title": "After role assignment in the web console, the user cannot generate the reports after login with their user id in the web console.",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "After adding the users in the web console and assigning the role of Data Viewer, when the users are login to the web console with their own credentials,\u2026"
+ },
+ {
+  "slug": "audit-database-error-in-web-console",
+  "pid": "4143185926",
+  "title": "Audit Database Error in Web Console",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Audit Database Error in the Web console while generating reports in the Web Console. The Customer informed us that they are receiving the message in Web\u2026"
+ },
+ {
+  "slug": "ddc-scan-issue-troubleshooting-steps-and-resolution",
+  "pid": "4145709057",
+  "title": "DDC Scan Issue: Troubleshooting Steps and Resolution",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Troubleshooting Note: DDC Scan Issue The customer reported an issue with the DDC scan being stuck at 1%. The following troubleshooting steps were\u2026"
+ },
+ {
+  "slug": "unable-to-see-all-users-in-the-web-console",
+  "pid": "4145577986",
+  "title": "Unable to See all Users in the Web Console",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "An issue with the Web Console where all Users are not showing while adding in the Web Console A customer has informed us that while adding users the in\u2026"
+ },
+ {
+  "slug": "the-when-column-in-the-web-console-is-blank",
+  "pid": "4145676300",
+  "title": "The WHEN Column in the Web Console is Blank",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "The \u201cWhen\u201d Column in the Web Console is Blank or Not Displaying Data Issue The \u201cWhen\u201d column in the Lepide Data Security Platform Web Console appears\u2026"
+ },
+ {
+  "slug": "data-insertion-errors-due-to-sql-express-database-size-limit-and-insufficient-server-resources",
+  "pid": "4149510149",
+  "title": "Data Insertion Errors Due to SQL Express Database Size Limit and Insufficient Server Resources",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issue Summary Lepide Auditor stops inserting audit data into the database across multiple file servers. Logs accumulate in the agent queue and are not\u2026"
+ },
+ {
+  "slug": "lepide-alerts-sending-inconsistently",
+  "pid": "4149936139",
+  "title": "Lepide Alerts Sending Inconsistently",
+  "group": "Troubleshooting Configuration",
+  "upd": "Jul 24, 2026",
+  "desc": "Lepide Alerts Sending Inconsistently - Thresholds Set Too High Issue Summary Lepide alerts are sending inconsistently \u2014 sometimes alert emails arrive as\u2026"
+ },
+ {
+  "slug": "how-to-upgrade-sql-server-to-a-newer-version-2022-in-place-upgrade",
+  "pid": "4150657037",
+  "title": "How to Upgrade SQL Server to a Newer Version (2022) (In-Place Upgrade)",
+  "group": "Troubleshooting Configuration",
+  "upd": "Jul 24, 2026",
+  "desc": "Overview This article explains how to perform an in-place upgrade of SQL Server to a newer version on a server hosting Lepide databases. An in-place\u2026"
+ },
+ {
+  "slug": "the-office-component-is-not-collecting-changes",
+  "pid": "4153769985",
+  "title": "The Office component is not collecting changes",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "The Customer informed us that Azure is not showing any changes in the Lepide reports. Steps to troubleshoot the issue are as follows: It was observed that\u2026"
+ },
+ {
+  "slug": "troubleshooting-large-netapp-file-server-database-size-of-2tb",
+  "pid": "4153901058",
+  "title": "Troubleshooting Large NetApp File Server Database Size of 2TB",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issue with NetApp File server database size very big. The Customer informed us that one of their NetApp file server databases has grown very large about\u2026"
+ },
+ {
+  "slug": "issue-with-the-lepide-active-directory-license-count",
+  "pid": "4153802760",
+  "title": "Issue with the Lepide Active Directory License count",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "The Customer was having an issue with the Active Directory License count. The Customer informed us that in the License page AD (Active Directory) the user\u2026"
+ },
+ {
+  "slug": "issue-with-co-pilot-reports-not-generating-in-the-web-console",
+  "pid": "4153475077",
+  "title": "Issue with Co-pilot reports not generating in the Web console.",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "The Customer informed us that the reports are not generating for Co-pilot in the Web Console. Only the reports for Inactive Users in Co-Pilot report in\u2026"
+ },
+ {
+  "slug": "current-permission-scan-is-in-progress-state",
+  "pid": "4163239937",
+  "title": "Current Permission Scan is in Progress State",
+  "group": "Troubleshooting Configuration",
+  "upd": "Aug 07, 2026",
+  "desc": "Current Permission scan is in progress state and the LepideELMProPerm.exe is not showing in details. The Customer informed us that the CPA scan status is\u2026"
+ },
+ {
+  "slug": "change-the-connection-time-out-and-query-time-out-in-the-secondary-database-and-schedule-data-discovery-module-reports",
+  "pid": "4163174402",
+  "title": "Change the connection time out and query time out in the secondary database and schedule data discovery module reports",
+  "group": "Troubleshooting Configuration",
+  "upd": "Aug 07, 2026",
+  "desc": "TheCustomer wants to change the connection time out and query time out in the secondary database for CPA module and also want to schedule Data discovery\u2026"
+ },
+ {
+  "slug": "issue-with-file-copy-operation-data-not-showing-in-reports",
+  "pid": "4165140490",
+  "title": "Issue with File Copy Operation Data not Showing in Reports",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issues: The Customer informed us that they cannot see the File copy operation in the File server reports. The Customer wants to change the Super Admin\u2026"
+ },
+ {
+  "slug": "data-insertion-failed-message-showing-in-the-details-section-of-the-active-directory-module",
+  "pid": "4164648971",
+  "title": "Data Insertion Failed Message showing in the Details section of the Active directory module",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "The Customer informed us that they are receiving an Alert for the Active Directory component that the data insertion failed: Conversion failed when\u2026"
+ },
+ {
+  "slug": "web-console-not-showing-correct-users-when-adding-members",
+  "pid": "4164681733",
+  "title": "Web Console not showing correct Users when adding Members",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issues: The Customer informed us that the web console not display correct users when they are trying to add users in the web console. The Customer also\u2026"
+ },
+ {
+  "slug": "web-console-not-generating-reports-after-server-migration-or-upgrade-to-26-1",
+  "pid": "4164780043",
+  "title": "Web Console Not Generating Reports After Server Migration or Upgrade to 26.1",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issue Summary After migrating Lepide Auditor to a new server or upgrading to 26.1, the web console loads and is accessible but fails to generate any\u2026"
+ },
+ {
+  "slug": "reducing-false-positive-potential-ransomware-attack-email-alerts",
+  "pid": "4164583433",
+  "title": "Reducing False Positive Potential Ransomware Attack Email Alerts",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Overview This article explains how to reduce frequent false positive email alerts for Potential Ransomware Attack detections generated by Lepide Data\u2026"
+ },
+ {
+  "slug": "resolving-allmb-txt-not-found-issue-in-exchange-on-premises",
+  "pid": "4196433956",
+  "title": "Resolving \"ALLMB.txt Not Found\" Issue in Exchange On-Premises",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issue While configuring or auditing Exchange On-Premises in the Lepide Data Security Platform , the following error is encountered: ALLMB.txt not found\u2026"
+ },
+ {
+  "slug": "auto-archiving-not-working",
+  "pid": "4197449729",
+  "title": "Auto Archiving not Working",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Customer informed us that the Auto Archiving is not working in case of File server module. The steps to troubleshoot the issue are as follows: Checked the\u2026"
+ },
+ {
+  "slug": "sql-log-file-growing-in-gigabytes-and-consuming-disk-space",
+  "pid": "4197646341",
+  "title": "SQL Log File Growing in GigaBytes and Consuming Disk Space",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issue The SQL transaction log file for the CPA database is continuously growing into several GBs and consuming excessive disk space on the server. Cause\u2026"
+ },
+ {
+  "slug": "active-directory-module-is-showing-data-insertion-failed",
+  "pid": "4197613573",
+  "title": "Active Directory Module is showing Data Insertion Failed",
+  "group": "Troubleshooting Configuration",
+  "upd": "Sep 10, 2026",
+  "desc": "The Customer us informed that the Active directory module is showing Data insertion failed in the details section. The steps taken to troubleshoot the\u2026"
+ },
+ {
+  "slug": "exclude-user-from-auditing-in-net-app-file-server",
+  "pid": "4200562805",
+  "title": "Exclude User from Auditing in Net App File Server.",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "The Customer informed us that they are receiving high volume of logs from one NetApp file server and that user is being used as a service account in\u2026"
+ },
+ {
+  "slug": "archiving-the-database-and-restoration-of-the-data-from-the-archived-database",
+  "pid": "4204658697",
+  "title": "Archiving the Database and Restoration of the Data from the Archived Database",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "The Customer informed us that they want to Archive the data of the Active Directory and File Server modules and they also want to know how to restore the\u2026"
+ },
+ {
+  "slug": "lepide-active-directory-cleaner-behavior-in-hybrid-environments",
+  "pid": "4204822542",
+  "title": "Lepide Active Directory Cleaner Behavior in Hybrid Environments",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Overview: Lepide AD Cleaner is designed to identify inactive users and computers based on activity within an on-premises Active Directory (AD)\u2026"
+ },
+ {
+  "slug": "why-ldsp-should-not-be-installed-on-the-c-drive",
+  "pid": "4206034949",
+  "title": "Why LDSP should not be Installed on the C Drive",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Overview It is strongly recommended that the Lepide Data Security Platform (LDSP), like other third-party applications, is not to be installed on the C\u2026"
+ },
+ {
+  "slug": "ssn-detection-behavior-in-ddc-exchange-reports",
+  "pid": "4208001034",
+  "title": "SSN Detection Behavior in DDC Exchange Reports",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issue: A test email containing a 9-digit number was not detected under the Social Security Number (SSN) report in Lepide DDC Exchange scanning. Cause: The\u2026"
+ },
+ {
+  "slug": "copy-events-generated-from-windows-process-activity",
+  "pid": "4207935512",
+  "title": "Copy Events Generated from Windows Process Activity",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issue : Copy events were observed in Lepide reports without expected user action. Findings : Copy events were reproduced during the session Using Process\u2026"
+ },
+ {
+  "slug": "exchange-on-prem-auditing-issues",
+  "pid": "4217110539",
+  "title": "Exchange On-Prem Auditing Issues",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Exchange On-Premises Troubleshooting \u2013 Partial Exchange Servers Not Getting Audited: Issue : Some Exchange On-Premises servers appear as excluded and are\u2026"
+ },
+ {
+  "slug": "share-permissions-vs-security-ntfs-permissions-vs-effective-permissions-in-windows-server",
+  "pid": "4222320643",
+  "title": "Share Permissions vs Security (NTFS) Permissions vs Effective Permissions in Windows Server",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Overview When managing access to files and folders in a Windows Server environment, it is essential to understand the distinction between Share\u2026"
+ },
+ {
+  "slug": "how-to-configure-sharepoint-online-auditing-in-lepide",
+  "pid": "4223467530",
+  "title": "How to Configure SharePoint Online Auditing in Lepide",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Product Lepide Auditor Category SharePoint Online Affected Area Lepide Auditor \u2013 SharePoint Online Component Version 26.1 1. Overview This article\u2026"
+ },
+ {
+  "slug": "file-server-logs-not-processing-due-to-incorrect-file-server-name-in-configuration",
+  "pid": "4223893530",
+  "title": "File Server Logs Not Processing Due to Incorrect File Server Name in Configuration",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Product Lepide Auditor Category File Server Auditing / Configuration Affected Area File Server Agent / Log Processing / SQL Ingestion Severity High \u2014 No\u2026"
+ },
+ {
+  "slug": "exporting-full-permissions-report-for-cpa",
+  "pid": "4225237002",
+  "title": "Exporting Full Permissions Report for CPA",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "How to Export Permissions Across Full Folder Hierarchy in Lepide Summary When exporting permissions directly from the report view, only a partial data set\u2026"
+ },
+ {
+  "slug": "event-log-error-on-server-2025",
+  "pid": "4225302543",
+  "title": "Event Log Error on Server 2025",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Unable to Access Event Log (Error 1783) on Windows Server 2025 Overview This article explains the issue where Lepide is unable to access event logs from\u2026"
+ },
+ {
+  "slug": "microsoft-365-copilot-activities-not-visible-in-lepide",
+  "pid": "4228382739",
+  "title": "Microsoft 365 Copilot Activities Not Visible in Lepide",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Product Lepide Auditor Category Microsoft 365 Copilot / Licensing Affected Area Copilot Interaction History \u2014 User Activity Reports Severity Medium \u2014\u2026"
+ },
+ {
+  "slug": "disable-non-ssl-port-7779-after-configuring-ssl-on-port-443",
+  "pid": "4230545417",
+  "title": "Disable Non-SSL Port 7779 After Configuring SSL on Port 443",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issue Description The Lepide Data Security Platform web console has been successfully configured to use an SSL certificate and is accessible through HTTPS\u2026"
+ },
+ {
+  "slug": "microsoft-365-connection-not-updating-in-lepide-data-security-platform",
+  "pid": "4231528458",
+  "title": "Microsoft 365 Connection Not Updating in Lepide Data Security Platform",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issue Description The Microsoft 365 connection status/details are not updating in the Lepide Data Security Platform console. The console may continue\u2026"
+ },
+ {
+  "slug": "file-server-mdf-file-size-increasing-continuously-in-lepide-data-security-platform",
+  "pid": "4242505753",
+  "title": "File Server MDF File Size Increasing Continuously in Lepide Data Security Platform",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issue Description The File Server MDF database file size is increasing continuously on a daily basis. Cause The increase in MDF size can occur due to a\u2026"
+ },
+ {
+  "slug": "netapp-audit-logs-reaching-lepide-with-significant-delay",
+  "pid": "4242472981",
+  "title": "NetApp Audit Logs Reaching Lepide with Significant Delay",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issue Description NetApp audit logs are reaching the Lepide Data Security Platform with a significant delay. The audit events are not being processed in\u2026"
+ },
+ {
+  "slug": "service-credentials-getting-logged-out-every-week-and-requiring-re-entry",
+  "pid": "4242735139",
+  "title": "Service Credentials Getting Logged Out Every Week and Requiring Re-entry",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issue Description In some environments, the Lepide services may repeatedly log out the configured service credentials on a weekly basis. When this occurs,\u2026"
+ },
+ {
+  "slug": "creating-custom-patterns-in-the-ddc-profile",
+  "pid": "4243685389",
+  "title": "Creating Custom Patterns in the DDC Profile",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Creating custom patterns in the DDC profile. The Customer wants to setup some custom pattern for their Hong Kong ID for the Data Discovery Classification\u2026"
+ },
+ {
+  "slug": "user-account-gets-locked-out-when-adding-a-new-domain-in-ldsp-web-console",
+  "pid": "4243685426",
+  "title": "User Account Gets Locked Out When Adding a New Domain in LDSP Web Console",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issue The user account gets locked out when adding a new domain in the Lepide Data Security Platform (LDSP) Web Console . Cause The newly added domain may\u2026"
+ },
+ {
+  "slug": "unable-to-generate-reports-in-lepide-web-console-audit-database-cannot-be-accessed",
+  "pid": "4243685445",
+  "title": "Unable to Generate Reports in Lepide Web Console \u2013 Audit Database Cannot Be Accessed",
+  "group": "Troubleshooting Configuration",
+  "upd": "Oct 30, 2026",
+  "desc": "Issue Users are unable to generate reports from the Lepide Web Console and receive the following error message: Error! Audit database\u2026"
+ },
+ {
+  "slug": "file-server-reports-are-showing-blank",
+  "pid": "4245258255",
+  "title": "File Server Reports are Showing Blank",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issue File Server reports are generated but contain no data. No file activity is displayed in the reports despite auditing being enabled. The File Server\u2026"
+ },
+ {
+  "slug": "configuring-https-for-the-lepide-web-console",
+  "pid": "4251943077",
+  "title": "Configuring HTTPS for the Lepide Web Console",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Overview This article explains how to configure the Lepide Web Console to use HTTPS instead of HTTP by installing an SSL certificate and updating the\u2026"
+ },
+ {
+  "slug": "how-to-clear-live-feed-alerts-in-the-lepide-main-console",
+  "pid": "4252499973",
+  "title": "How to Clear Live Feed Alerts in the Lepide Main Console",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issue Old or unwanted alerts are appearing in the Live Feed section of the Lepide Main Console, and the customer wants to clear them. Resolution Follow\u2026"
+ },
+ {
+  "slug": "installing-the-lepide-agent-only-on-specific-domain-controllers",
+  "pid": "4252303371",
+  "title": "Installing the Lepide Agent Only on Specific Domain Controllers",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issue The customer is using the Without Agent auditing method but is experiencing connection issues with two newly added Domain Controllers (DCs). The\u2026"
+ },
+ {
+  "slug": "execution-timeout-error-in-current-permission-scan-and-permission-by-object",
+  "pid": "4254171139",
+  "title": "Execution Timeout Error in Current Permission Scan and Permission by Object",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issue Customers may encounter the following error while accessing or running Current Permission Analysis or Permission by Object : Error: Execution\u2026"
+ },
+ {
+  "slug": "unable-to-log-in-to-the-web-console-after-mysql-reinstallation-or-upgrade-to-ldsp-26-1-1",
+  "pid": "4253745155",
+  "title": "Unable to Log In to the Web Console After MySQL Reinstallation or Upgrade to LDSP 26.1.1",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Overview Users may be unable to log in to the Lepide Data Security Platform (LDSP) Web Console after reinstalling MySQL or, in some cases, after upgrading\u2026"
+ },
+ {
+  "slug": "users-cannot-view-reports-in-the-web-console-after-assigning-the-data-viewer-role",
+  "pid": "4254138372",
+  "title": "Users Cannot View Reports in the Web Console After Assigning the Data Viewer Role",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Overview Users may be unable to view reports in the Lepide Web Console even after being assigned the Data Viewer role. This can happen when the reports\u2026"
+ },
+ {
+  "slug": "microsoft-sentinel-generates-kerberoasting-alerts-for-lepide-monitoring",
+  "pid": "4255318021",
+  "title": "Microsoft Sentinel Generates Kerberoasting Alerts for Lepide Monitoring",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issue Microsoft Sentinel/Defender XDR may generate alerts such as: Steal or Forge Kerberos Tickets (T1558) Kerberoasting (T1558.003) when Lepide monitors\u2026"
+ },
+ {
+  "slug": "manually-started-scans-terminate-after-signing-out",
+  "pid": "4255776770",
+  "title": "Manually Started Scans Terminate After Signing Out",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Overview When a scan is started manually on the Lepide server, the scan runs under the currently logged-in user session . If the user signs out while the\u2026"
+ },
+ {
+  "slug": "how-to-replace-the-lepide-logo-in-email-notifications",
+  "pid": "4255678470",
+  "title": "How to Replace the Lepide Logo in Email Notifications",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Overview This article provides the steps to replace the default Lepide logo displayed in notification emails with a custom logo. Prerequisites\u2026"
+ },
+ {
+  "slug": "ad-auditing-when-domain-admin-rights-are-removed-from-the-lepide-service-account",
+  "pid": "4257382406",
+  "title": "AD Auditing When Domain Admin Rights Are Removed from the Lepide Service Account",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Issue The Domain Admin group has been removed from the Lepide service account due to security or least-privilege requirements. However, the customer still\u2026"
+ },
+ {
+  "slug": "netapp-file-server-is-not-showing-in-any-reports",
+  "pid": "4257513479",
+  "title": "NetApp File Server is not Showing in any Reports",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "The Customer informed us that they have setup NetApp file server but the reports are not generating. Troubleshooting steps performed during the session\u2026"
+ },
+ {
+  "slug": "luper-emails-are-not-being-received-in-the-customer-s-environment",
+  "pid": "4257382423",
+  "title": "LUPER Emails are not being Received in the Customer\u2019s Environment",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "The Customer informed us that they are not receiving LUPER emails. They have upgraded the solution to the latest version 26.1 but after the upgrade they\u2026"
+ },
+ {
+  "slug": "launch-lepide-ai-icon-is-not-allowing-the-user-to-click-next-in-the-lepide-protect-module",
+  "pid": "4262854662",
+  "title": "Launch Lepide AI Icon is not allowing the user to click Next in the Lepide Protect Module",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "The Customer informed us that they were trying to create a policy in Lepide Protect module in Web console but they were not able click the Next button as\u2026"
+ },
+ {
+  "slug": "lepide-auditor-for-microsoft-365-copilot-vs-microsoft-purview-detailed-feature-comparison",
+  "pid": "4265017396",
+  "title": "Lepide Auditor for Microsoft 365 Copilot vs Microsoft Purview Detailed Feature Comparison",
+  "group": "Troubleshooting Configuration",
+  "upd": "",
+  "desc": "Detailed feature comparison | Customer and technical evaluation | 19 November 2026 Scope: Lepide Auditor together with relevant Lepide Trust / Identify\u2026"
+ },
+ {
+  "slug": "web-console-user-guide",
+  "pid": "4052451338",
+  "title": "Web Console User Guide",
+  "group": "Using the Platform",
+  "upd": "Sep 03, 2026",
+  "desc": "1. Introduction The Lepide Web Console provides an accessible and user-friendly interface for the Lepide Data Security Platform, offering a modern,\u2026"
+ },
+ {
+  "slug": "lepide-ai-user-guide",
+  "pid": "4039737372",
+  "title": "Lepide AI User Guide",
+  "group": "Using the Platform",
+  "upd": "Apr 10, 2026",
+  "desc": "1. Introduction This guide is an introduction to Lepide AI which forms part of the Lepide Web Console. Lepide AI is an AI tool which offers quick, concise\u2026"
+ },
+ {
+  "slug": "e-discovery-user-guide",
+  "pid": "4056743940",
+  "title": "e Discovery User Guide",
+  "group": "Using the Platform",
+  "upd": "Sep 09, 2026",
+  "desc": "1. Introduction E-discovery (electronic discovery) is the legal procedure for locating, collecting, and delivering Electronically Stored Information (ESI)\u2026"
+ },
+ {
+  "slug": "using-lepide-reports",
+  "pid": "4059103234",
+  "title": "Using Lepide Reports",
+  "group": "Using the Platform",
+  "upd": "Mar 31, 2026",
+  "desc": "1. Introduction There are hundreds of pre-defined reports available for each of the different components within the Solution and these reports can be\u2026"
+ },
+ {
+  "slug": "upgrading-and-reinstalling-the-lepide-data-security-platform",
+  "pid": "4038459396",
+  "title": "Upgrading and Reinstalling the Lepide Data Security Platform",
+  "group": "Using the Platform",
+  "upd": "Sep 02, 2026",
+  "desc": "1. Introduction The purpose of this section is to take you through the steps required to uninstall and re-install the Lepide Data Security Platform (LDSP)\u2026"
+ },
+ {
+  "slug": "how-to-configure-threat-detection-workflows",
+  "pid": "3897163777",
+  "title": "How to Configure Threat Detection Workflows",
+  "group": "Using the Platform",
+  "upd": "Nov 27, 2025",
+  "desc": "1. Introduction Threat Detection Workflows allow you to create real time alerts and responses based on a sequence of events. This provides an essential\u2026"
+ },
+ {
+  "slug": "how-to-report-on-stale-data",
+  "pid": "4080402438",
+  "title": "How to Report on Stale Data",
+  "group": "Using the Platform",
+  "upd": "Jul 24, 2026",
+  "desc": "1. Introduction Understanding and securing your organization\u2019s unstructured data can become difficult and overwhelming without an appropriate data centric\u2026"
+ },
+ {
+  "slug": "how-to-secure-copilot-using-lepide",
+  "pid": "4065460226",
+  "title": "How to Secure Copilot using Lepide",
+  "group": "Using the Platform",
+  "upd": "Jul 24, 2026",
+  "desc": "1. Introduction Microsoft Copilot is an advanced AI tool that can help with a variety of tasks to increase productivity. One of these tasks is its ability\u2026"
+ },
+ {
+  "slug": "how-to-compare-group-policies",
+  "pid": "4070637577",
+  "title": "How to Compare Group Policies",
+  "group": "Using the Platform",
+  "upd": "Apr 30, 2026",
+  "desc": "1. Introduction Lepide Auditor now features a new Group Policy Comparison Report within the web console, designed to simplify the process of identifying\u2026"
+ },
+ {
+  "slug": "how-to-identify-open-shares",
+  "pid": "4090167300",
+  "title": "How to Identify Open Shares",
+  "group": "Using the Platform",
+  "upd": "May 15, 2026",
+  "desc": "1. Introduction The misuse of user privileges is one of the main sources of a data breach within an organization and so appropriate action must be taken\u2026"
+ },
+ {
+  "slug": "archiving-and-data-retention",
+  "pid": "4060479491",
+  "title": "Archiving and Data Retention",
+  "group": "Using the Platform",
+  "upd": "Apr 14, 2026",
+  "desc": "1. Introduction The Archive process allows you to configure and schedule the automatic archiving of auditing logs stored in the main database. 2. Setting\u2026"
+ },
+ {
+  "slug": "how-to-monitor-non-owner-mailbox-access",
+  "pid": "4082434052",
+  "title": "How to Monitor Non-Owner Mailbox Access",
+  "group": "Using the Platform",
+  "upd": "Oct 01, 2026",
+  "desc": "1. Introduction Shared mailboxes are a great way for a specific group of people to perform certain tasks from a common account. However, having shared\u2026"
+ },
+ {
+  "slug": "configure-mailbox-access-auditing",
+  "pid": "4218290186",
+  "title": "Configure Mailbox Access Auditing",
+  "group": "Using the Platform",
+  "upd": "",
+  "desc": "1. Introduction Lepide Data Security Platform lets you audit owner and non-owner access to mailboxes in Exchange Server. This guide will take you through\u2026"
+ },
+ {
+  "slug": "user-password-expiration-reminder",
+  "pid": "4085252108",
+  "title": "User Password Expiration Reminder",
+  "group": "Using the Platform",
+  "upd": "May 07, 2026",
+  "desc": "1. Introduction The Lepide User Password Expiration Reminder makes it easy to streamline password management. You can set up automated emails to notify\u2026"
+ },
+ {
+  "slug": "how-to-perform-an-investigation-on-a-privileged-user",
+  "pid": "4123099137",
+  "title": "How to Perform an Investigation on a Privileged User",
+  "group": "Using the Platform",
+  "upd": "",
+  "desc": "1. Introduction Users who have administrative privileges are the most important users within your organization, but they also represent the biggest risk\u2026"
+ },
+ {
+  "slug": "active-directory-advanced-configuration-guide",
+  "pid": "4175560706",
+  "title": "Active Directory Advanced Configuration Guide",
+  "group": "Using the Platform",
+  "upd": "Sep 23, 2026",
+  "desc": "1. Introduction The Lepide Data Security Platform provides a comprehensive way to provide visibility across Active Directory, Group Policy, Exchange\u2026"
+ },
+ {
+  "slug": "file-server-advanced-guide",
+  "pid": "4202463259",
+  "title": "File Server Advanced Guide",
+  "group": "Using the Platform",
+  "upd": "Oct 16, 2026",
+  "desc": "Contents 1. Introduction This guide helps you to install, configure, and manage the Lepide Data Security Platform for File Server. The solution provides a\u2026"
+ },
+ {
+  "slug": "active-directory-cleaner",
+  "pid": "4207968281",
+  "title": "Active Directory Cleaner",
+  "group": "Using the Platform",
+  "upd": "Oct 16, 2026",
+  "desc": "1. Introduction The Active Directory Cleaner enables you to configure alerts and remedial actions for inactive users. It can be configured while adding a\u2026"
+ },
+ {
+  "slug": "enable-logon-and-logoff-events-monitoring",
+  "pid": "4226908165",
+  "title": "Enable Logon and Logoff Events Monitoring",
+  "group": "Using the Platform",
+  "upd": "Nov 16, 2026",
+  "desc": "1. Introduction This guide takes you through the necessary steps to enable the auditing of logon/logoff events. In both agentless and agent-based\u2026"
+ },
+ {
+  "slug": "enable-auditing-manually",
+  "pid": "4229365776",
+  "title": "Enable Auditing Manually",
+  "group": "Using the Platform",
+  "upd": "Oct 16, 2026",
+  "desc": "1. Introduction Welcome to the Enable Auditing Manually guide created for Lepide Data Security Platform. This solution provides a comprehensive means of\u2026"
+ },
+ {
+  "slug": "troubleshooting-folders",
+  "pid": "4035837954",
+  "title": "Troubleshooting Folders",
+  "group": "Troubleshooting When Using the Platform",
+  "upd": "Mar 09, 2026",
+  "desc": "Active Directory S. No. Folder Path Notes 1 C:\\lepidedebugdeep For AD Logs 2 C:\\lepidedebugdeepdeep For AD Logs 3 C:\\lepidedebugdeepgp For GPO Logs 4\u2026"
+ },
+ {
+  "slug": "excluding-folders-from-inheritance-in-the-lepide-data-security-platform",
+  "pid": "4110090245",
+  "title": "Excluding Folders from Inheritance in the Lepide Data Security Platform",
+  "group": "Troubleshooting When Using the Platform",
+  "upd": "",
+  "desc": "1. Issue Certain folders need to be excluded from permission-based reports in Lepide Data Security Platform. These folders should not be included in\u2026"
+ },
+ {
+  "slug": "how-to-report-and-alert-on-files-being-copied",
+  "pid": "4112285701",
+  "title": "How to Report and Alert on Files being Copied",
+  "group": "User Guides",
+  "upd": "Jun 10, 2026",
+  "desc": "o 1. Introduction Data breaches are a serious threat to any organization and so appropriate action must to be taken to keep the risk of these threats to a\u2026"
+ },
+ {
+  "slug": "compatibility-matrix-protect",
+  "pid": "4010934273",
+  "title": "Compatibility Matrix - Protect",
+  "group": "Compatibility Matrix",
+  "upd": "Mar 05, 2026",
+  "desc": "Components Server Version File Server Windows Server 2016 Windows Server 2019 Windows Server 2022 Windows Server 2012R2 Windows Server 2012 Windows Server\u2026"
+ },
+ {
+  "slug": "compatibility-matrix-ediscovery",
+  "pid": "4010901505",
+  "title": "Compatibility Matrix - eDiscovery",
+  "group": "Compatibility Matrix",
+  "upd": "Mar 05, 2026",
+  "desc": "Feature Components Server Version eDiscovery File Server Windows Server 2016 Windows Server 2019 Windows Server 2022 Windows Server 2012R2 Windows Server\u2026"
+ },
+ {
+  "slug": "compatibility-matrix-permissions-analysis",
+  "pid": "4010409986",
+  "title": "Compatibility Matrix - Permissions Analysis",
+  "group": "Compatibility Matrix",
+  "upd": "Mar 05, 2026",
+  "desc": "Components Server Version File Server Windows Server 2016 Windows Server 2019 Windows Server 2022 Windows Server 2012R2 Windows Server 2012 Windows Server\u2026"
+ },
+ {
+  "slug": "compatibility-matrix-audit-health-monitoring",
+  "pid": "4010573825",
+  "title": "Compatibility Matrix - Audit Health Monitoring",
+  "group": "Compatibility Matrix",
+  "upd": "Mar 05, 2026",
+  "desc": "Feature Components Server Version Auditing Active Directory Windows Server 2016 Windows Server 2019 Windows Server 2022 Windows Server 2012 R2 Windows\u2026"
+ },
+ {
+  "slug": "compatibility-matrix-ddc",
+  "pid": "4010344451",
+  "title": "Compatibility Matrix - DDC",
+  "group": "Compatibility Matrix",
+  "upd": "Sep 11, 2026",
+  "desc": "Components Server Version File Server Windows Server 2016 Windows Server 2019 Windows Server 2022 Windows Server 2012R2 Windows Server 2012 Windows Server\u2026"
+ },
+ {
+  "slug": "prerequisites-and-requirements-lepide-active-directory-self-service-ladss",
+  "pid": "4079583235",
+  "title": "Prerequisites and Requirements - Lepide Active Directory Self Service (LADSS)",
+  "group": "Lepide Active Directory Self Service",
+  "upd": "Aug 28, 2026",
+  "desc": "1. System Requirements Before you install Lepide Active Directory Self Service, make sure that your computer meets the following requirements: 1.1 Minimum\u2026"
+ },
+ {
+  "slug": "configuration-guide-lepide-active-directory-self-service-ladss",
+  "pid": "4073291777",
+  "title": "Configuration Guide - Lepide Active Directory Self Service (LADSS)",
+  "group": "Lepide Active Directory Self Service",
+  "upd": "Apr 28, 2026",
+  "desc": "1. Installing Lepide Active Directory Self Service To start the installation, download the setup file of Lepide Active Directory Self Service from\u2026"
+ }
+]

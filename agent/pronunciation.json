@@ -1,0 +1,8 @@
+{
+  "_note": "How the voice says these words. The text keeps the real spelling; only the speech changes. Edit an alias and re-run tools/elevenlabs_sync.py.",
+  "rules": [
+    {"word": "Lepide", "alias": "Lep-eyed"},
+    {"word": "LEPIDE", "alias": "Lep-eyed"},
+    {"word": "lepide", "alias": "Lep-eyed"}
+  ]
+}

@@ -1,0 +1,2794 @@
+[
+ {
+  "pid": "3806855170",
+  "slug": "prerequisites-lepide-data-security-platform",
+  "title": "Prerequisites - Lepide Data Security Platform",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Getting Started - Lepide Data Security Platform"
+  ],
+  "depth": 3,
+  "order": 0
+ },
+ {
+  "pid": "3805773826",
+  "slug": "system-requirements-lepide-data-security-platform",
+  "title": "System Requirements - Lepide Data Security Platform",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Getting Started - Lepide Data Security Platform"
+  ],
+  "depth": 3,
+  "order": 1
+ },
+ {
+  "pid": "3806691329",
+  "slug": "how-to-install-the-on-premises-platform-lepide-data-security-platform",
+  "title": "How to Install the On-Premises Platform - Lepide Data Security Platform",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Getting Started - Lepide Data Security Platform"
+  ],
+  "depth": 3,
+  "order": 2
+ },
+ {
+  "pid": "3806003218",
+  "slug": "how-to-install-the-web-console-lepide-data-security-platform",
+  "title": "How to Install the Web Console - Lepide Data Security Platform",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Getting Started - Lepide Data Security Platform"
+  ],
+  "depth": 3,
+  "order": 3
+ },
+ {
+  "pid": "3837722625",
+  "slug": "least-privilege-configuration-for-auditing",
+  "title": "Least Privilege Configuration for Auditing",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Getting Started - Lepide Data Security Platform"
+  ],
+  "depth": 3,
+  "order": 4
+ },
+ {
+  "pid": "3807051790",
+  "slug": "virtual-appliance-deployment-guide-lepide-data-security-platform",
+  "title": "Virtual Appliance Deployment Guide - Lepide Data Security Platform",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Getting Started - Lepide Data Security Platform"
+  ],
+  "depth": 3,
+  "order": 5
+ },
+ {
+  "pid": "3772186625",
+  "slug": "license-activation-process-lepide-data-security-platform",
+  "title": "License Activation Process - Lepide Data Security Platform",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Getting Started - Lepide Data Security Platform"
+  ],
+  "depth": 3,
+  "order": 6
+ },
+ {
+  "pid": "3829399557",
+  "slug": "prerequisites-and-requirements-active-directory",
+  "title": "Prerequisites and Requirements - Active Directory",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Active Directory - Lepide Auditor"
+  ],
+  "depth": 5,
+  "order": 7
+ },
+ {
+  "pid": "3829366794",
+  "slug": "configuring-with-least-privileges-active-directory",
+  "title": "Configuring with Least Privileges - Active Directory",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Active Directory - Lepide Auditor"
+  ],
+  "depth": 5,
+  "order": 8
+ },
+ {
+  "pid": "3829563398",
+  "slug": "configuration-steps-active-directory",
+  "title": "Configuration Steps - Active Directory",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Active Directory - Lepide Auditor"
+  ],
+  "depth": 5,
+  "order": 9
+ },
+ {
+  "pid": "4078239748",
+  "slug": "enable-successful-user-logon",
+  "title": "Enable Successful User Logon",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Active Directory - Lepide Auditor",
+   "Troubleshooting Configuration Issues - Active Directory"
+  ],
+  "depth": 6,
+  "order": 10
+ },
+ {
+  "pid": "4109926411",
+  "slug": "how-to-add-a-new-domain-controller-for-auditing",
+  "title": "How to Add a New Domain Controller for Auditing",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Active Directory - Lepide Auditor",
+   "Troubleshooting Configuration Issues - Active Directory"
+  ],
+  "depth": 6,
+  "order": 11
+ },
+ {
+  "pid": "3829661713",
+  "slug": "prerequisites-and-requirements-nasuni",
+  "title": "Prerequisites and Requirements - Nasuni",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "File Server - Lepide Auditor",
+   "Nasuni - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 12
+ },
+ {
+  "pid": "3829366809",
+  "slug": "configuration-steps-nasuni",
+  "title": "Configuration Steps - Nasuni",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "File Server - Lepide Auditor",
+   "Nasuni - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 13
+ },
+ {
+  "pid": "3836248084",
+  "slug": "pre-requisites-and-requirements-windows-file-server",
+  "title": "Pre-requisites and Requirements - Windows File Server",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "File Server - Lepide Auditor",
+   "Windows File Server - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 14
+ },
+ {
+  "pid": "3837624322",
+  "slug": "configuring-with-least-privilege-windows-file-server",
+  "title": "Configuring with Least Privilege - Windows File Server",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "File Server - Lepide Auditor",
+   "Windows File Server - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 15
+ },
+ {
+  "pid": "3835920387",
+  "slug": "configuration-steps-windows-file-server",
+  "title": "Configuration Steps - Windows File Server",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "File Server - Lepide Auditor",
+   "Windows File Server - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 16
+ },
+ {
+  "pid": "3839950926",
+  "slug": "prerequisites-and-requirements-netapp",
+  "title": "Prerequisites and Requirements - NetApp",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "File Server - Lepide Auditor",
+   "NetApp - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 17
+ },
+ {
+  "pid": "3841196035",
+  "slug": "configuring-with-least-privilege-netapp",
+  "title": "Configuring with Least Privilege - NetApp",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "File Server - Lepide Auditor",
+   "NetApp - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 18
+ },
+ {
+  "pid": "3841228803",
+  "slug": "configuration-steps-netapp",
+  "title": "Configuration Steps - NetApp",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "File Server - Lepide Auditor",
+   "NetApp - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 19
+ },
+ {
+  "pid": "4046061580",
+  "slug": "netapp-cluster-mode-configuration-for-auditing-files-and-folder-changes",
+  "title": "NetApp Cluster Mode Configuration for Auditing Files and Folder Changes",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "File Server - Lepide Auditor",
+   "NetApp - Lepide Auditor",
+   "Troubleshooting Configuration Issues - NetApp"
+  ],
+  "depth": 7,
+  "order": 20
+ },
+ {
+  "pid": "3840442369",
+  "slug": "prerequisites-and-requirements-nutanix",
+  "title": "Prerequisites and Requirements - Nutanix",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "File Server - Lepide Auditor",
+   "Nutanix - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 21
+ },
+ {
+  "pid": "3840344066",
+  "slug": "configuration-steps-nutanix",
+  "title": "Configuration Steps - Nutanix",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "File Server - Lepide Auditor",
+   "Nutanix - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 22
+ },
+ {
+  "pid": "3844898819",
+  "slug": "prerequisites-and-requirements-dell-powerscale-formerly-emc-server",
+  "title": "Prerequisites and Requirements - Dell PowerScale (formerly EMC Server)",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "File Server - Lepide Auditor",
+   "EMC Server (Dell PowerScale) - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 23
+ },
+ {
+  "pid": "3843620866",
+  "slug": "configuration-steps-dell-powerscale-formerly-dell-emc-isilon",
+  "title": "Configuration Steps - Dell PowerScale (formerly Dell EMC Isilon)",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "File Server - Lepide Auditor",
+   "EMC Server (Dell PowerScale) - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 24
+ },
+ {
+  "pid": "3846537217",
+  "slug": "prerequisites-and-requirements-sql-server",
+  "title": "Prerequisites and Requirements - SQL Server",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "SQL Server - Lepide Auditor"
+  ],
+  "depth": 5,
+  "order": 25
+ },
+ {
+  "pid": "3845947393",
+  "slug": "configuration-steps-sql-server",
+  "title": "Configuration Steps - SQL Server",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "SQL Server - Lepide Auditor"
+  ],
+  "depth": 5,
+  "order": 26
+ },
+ {
+  "pid": "3852894209",
+  "slug": "prerequisites-and-requirements-sharepoint-server",
+  "title": "Prerequisites and Requirements - SharePoint Server",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "SharePoint Server - Lepide Auditor"
+  ],
+  "depth": 5,
+  "order": 27
+ },
+ {
+  "pid": "3853058049",
+  "slug": "configuration-steps-sharepoint-server",
+  "title": "Configuration Steps - SharePoint Server",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "SharePoint Server - Lepide Auditor"
+  ],
+  "depth": 5,
+  "order": 28
+ },
+ {
+  "pid": "3854499853",
+  "slug": "prerequisites-and-requirements-exchange-online",
+  "title": "Prerequisites and Requirements - Exchange Online",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "Exchange Online - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 29
+ },
+ {
+  "pid": "3863969795",
+  "slug": "configuration-steps-exchange-online",
+  "title": "Configuration Steps - Exchange Online",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "Exchange Online - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 30
+ },
+ {
+  "pid": "3884122180",
+  "slug": "configuring-with-least-privilege-exchange-online",
+  "title": "Configuring with Least Privilege - Exchange Online",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "Exchange Online - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 31
+ },
+ {
+  "pid": "3857842185",
+  "slug": "adding-a-component-exchange-online",
+  "title": "Adding a Component - Exchange Online",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "Exchange Online - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 32
+ },
+ {
+  "pid": "4030824454",
+  "slug": "exchange-online-troubleshooting-steps",
+  "title": "Exchange Online Troubleshooting Steps",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "Exchange Online - Lepide Auditor",
+   "Troubleshooting Configuration Issues - Exchange Online"
+  ],
+  "depth": 7,
+  "order": 33
+ },
+ {
+  "pid": "3859120129",
+  "slug": "prerequisites-and-requirements-sharepoint-online",
+  "title": "Prerequisites and Requirements - SharePoint Online",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "SharePoint Online - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 34
+ },
+ {
+  "pid": "3863969804",
+  "slug": "configuration-steps-sharepoint-online",
+  "title": "Configuration Steps - SharePoint Online",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "SharePoint Online - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 35
+ },
+ {
+  "pid": "3859283969",
+  "slug": "configuring-with-least-privilege-sharepoint-online",
+  "title": "Configuring with Least Privilege - SharePoint Online",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "SharePoint Online - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 36
+ },
+ {
+  "pid": "3858956291",
+  "slug": "adding-a-component-sharepoint-online",
+  "title": "Adding a Component - SharePoint Online",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "SharePoint Online - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 37
+ },
+ {
+  "pid": "3887267843",
+  "slug": "prerequisites-and-requirements-onedrive",
+  "title": "Prerequisites and Requirements - OneDrive",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "OneDrive - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 38
+ },
+ {
+  "pid": "3863904258",
+  "slug": "configuration-steps-onedrive",
+  "title": "Configuration Steps - OneDrive",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "OneDrive - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 39
+ },
+ {
+  "pid": "3922919434",
+  "slug": "configuring-with-least-privilege-for-onedrive",
+  "title": "Configuring with Least Privilege for OneDrive",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "OneDrive - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 40
+ },
+ {
+  "pid": "3887366145",
+  "slug": "adding-a-component-onedrive",
+  "title": "Adding a Component - OneDrive",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "OneDrive - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 41
+ },
+ {
+  "pid": "3887366303",
+  "slug": "prerequisites-and-requirements-microsoft-teams",
+  "title": "Prerequisites and Requirements - Microsoft Teams",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "Microsoft Teams - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 42
+ },
+ {
+  "pid": "3874324485",
+  "slug": "configuration-steps-microsoft-teams",
+  "title": "Configuration Steps - Microsoft Teams",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "Microsoft Teams - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 43
+ },
+ {
+  "pid": "3922690049",
+  "slug": "configuring-with-least-privilege-for-microsoft-teams",
+  "title": "Configuring with Least Privilege for Microsoft Teams",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "Microsoft Teams - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 44
+ },
+ {
+  "pid": "3887333377",
+  "slug": "adding-a-component-microsoft-teams",
+  "title": "Adding a Component - Microsoft Teams",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "Microsoft Teams - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 45
+ },
+ {
+  "pid": "3887366295",
+  "slug": "prerequisites-and-requirements-entra-id-azure-ad",
+  "title": "Prerequisites and Requirements - Entra ID (Azure AD)",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "Entra ID (Azure AD) - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 46
+ },
+ {
+  "pid": "3874783233",
+  "slug": "configuration-steps-entra-id-azure-ad",
+  "title": "Configuration Steps - Entra ID (Azure AD)",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "Entra ID (Azure AD) - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 47
+ },
+ {
+  "pid": "3899981828",
+  "slug": "configuring-with-least-privilege-for-entra-id",
+  "title": "Configuring with Least Privilege for Entra ID",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "Entra ID (Azure AD) - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 48
+ },
+ {
+  "pid": "3887333453",
+  "slug": "adding-a-component-entra-id-azure-ad",
+  "title": "Adding a Component - Entra ID (Azure AD)",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "Entra ID (Azure AD) - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 49
+ },
+ {
+  "pid": "3887136790",
+  "slug": "prerequisites-and-requirements-microsoft-copilot",
+  "title": "Prerequisites and Requirements - Microsoft Copilot",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "Microsoft Copilot - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 50
+ },
+ {
+  "pid": "3875045377",
+  "slug": "configuration-steps-microsoft-copilot",
+  "title": "Configuration Steps - Microsoft Copilot",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "Microsoft Copilot - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 51
+ },
+ {
+  "pid": "3923312641",
+  "slug": "configuring-with-least-privilege-for-microsoft-copilot",
+  "title": "Configuring with Least Privilege for Microsoft Copilot",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "Microsoft Copilot - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 52
+ },
+ {
+  "pid": "3887366220",
+  "slug": "adding-a-component-microsoft-copilot",
+  "title": "Adding a Component - Microsoft Copilot",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "Microsoft Copilot - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 53
+ },
+ {
+  "pid": "4081909762",
+  "slug": "office-365-smtp-configuration",
+  "title": "Office 365 SMTP Configuration",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Microsoft 365 - Lepide Auditor",
+   "Troubleshooting Configuration Issues - Microsoft 365"
+  ],
+  "depth": 6,
+  "order": 54
+ },
+ {
+  "pid": "3874979848",
+  "slug": "configuration-steps-google-workspace",
+  "title": "Configuration Steps - Google Workspace",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Cloud Components - Lepide Auditor",
+   "Google Workspace - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 55
+ },
+ {
+  "pid": "3874455557",
+  "slug": "adding-a-component-google-workspace",
+  "title": "Adding a Component - Google Workspace",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Cloud Components - Lepide Auditor",
+   "Google Workspace - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 56
+ },
+ {
+  "pid": "3882942467",
+  "slug": "configuration-steps-dropbox",
+  "title": "Configuration Steps - Dropbox",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Cloud Components - Lepide Auditor",
+   "Dropbox - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 57
+ },
+ {
+  "pid": "3882713090",
+  "slug": "adding-a-component-dropbox",
+  "title": "Adding a component - Dropbox",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Cloud Components - Lepide Auditor",
+   "Dropbox - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 58
+ },
+ {
+  "pid": "3888644098",
+  "slug": "pre-requisites-and-requirements-aws-s3",
+  "title": "Pre-requisites and requirements - AWS S3",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Cloud Components - Lepide Auditor",
+   "AWS S3 - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 59
+ },
+ {
+  "pid": "3886088303",
+  "slug": "configuration-steps-aws-s3",
+  "title": "Configuration Steps - AWS S3",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Cloud Components - Lepide Auditor",
+   "AWS S3 - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 60
+ },
+ {
+  "pid": "3887005807",
+  "slug": "adding-a-component-aws-s3",
+  "title": "Adding a Component - AWS S3",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 1 - Lepide Auditor (Auditing & Reporting)",
+   "Cloud Components - Lepide Auditor",
+   "AWS S3 - Lepide Auditor"
+  ],
+  "depth": 6,
+  "order": 61
+ },
+ {
+  "pid": "3856138242",
+  "slug": "pre-requisites-and-requirements-lepide-identify",
+  "title": "Pre-Requisites and Requirements - Lepide Identify",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 2 - Lepide Identify (Discovery & Classification)"
+  ],
+  "depth": 4,
+  "order": 62
+ },
+ {
+  "pid": "3856171011",
+  "slug": "configuration-steps-lepide-identify",
+  "title": "Configuration Steps - Lepide Identify",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 2 - Lepide Identify (Discovery & Classification)"
+  ],
+  "depth": 4,
+  "order": 63
+ },
+ {
+  "pid": "4195745794",
+  "slug": "configuration-for-preview",
+  "title": "Configuration for Preview",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 2 - Lepide Identify (Discovery & Classification)"
+  ],
+  "depth": 4,
+  "order": 64
+ },
+ {
+  "pid": "3856302082",
+  "slug": "creating-a-new-profile-for-windows-file-server-lepide-identify",
+  "title": "Creating a New Profile for Windows File Server - Lepide Identify",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 2 - Lepide Identify (Discovery & Classification)"
+  ],
+  "depth": 4,
+  "order": 65
+ },
+ {
+  "pid": "3856465929",
+  "slug": "creating-a-new-profile-for-other-platforms-lepide-identify",
+  "title": "Creating a New Profile for Other Platforms - Lepide Identify",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 2 - Lepide Identify (Discovery & Classification)"
+  ],
+  "depth": 4,
+  "order": 66
+ },
+ {
+  "pid": "4195778562",
+  "slug": "data-discovery-and-classification-reports",
+  "title": "Data Discovery and Classification Reports",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 2 - Lepide Identify (Discovery & Classification)"
+  ],
+  "depth": 4,
+  "order": 67
+ },
+ {
+  "pid": "4043177985",
+  "slug": "how-to-trial-and-deploy-our-ddc",
+  "title": "How to Trial and Deploy our DDC",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 2 - Lepide Identify (Discovery & Classification)"
+  ],
+  "depth": 4,
+  "order": 68
+ },
+ {
+  "pid": "4195713025",
+  "slug": "files-skipped-due-to-size-report",
+  "title": "Files Skipped Due to Size Report",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 2 - Lepide Identify (Discovery & Classification)"
+  ],
+  "depth": 4,
+  "order": 69
+ },
+ {
+  "pid": "3954933762",
+  "slug": "configuring-the-solution-to-run-a-scan",
+  "title": "Configuring the Solution to Run a Scan",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)"
+  ],
+  "depth": 4,
+  "order": 70
+ },
+ {
+  "pid": "3944349699",
+  "slug": "prerequisites-and-requirements-entra-id-azure-ad-lepide-trust",
+  "title": "Prerequisites and Requirements - Entra ID (Azure AD) - Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "Microsoft 365 - Lepide Trust",
+   "Entra ID - Lepide Trust"
+  ],
+  "depth": 6,
+  "order": 71
+ },
+ {
+  "pid": "3944579077",
+  "slug": "adding-a-component-for-entra-id-azure-ad-lepide-trust",
+  "title": "Adding a Component for Entra ID (Azure AD) - Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "Microsoft 365 - Lepide Trust",
+   "Entra ID - Lepide Trust"
+  ],
+  "depth": 6,
+  "order": 72
+ },
+ {
+  "pid": "3944054786",
+  "slug": "configuring-with-least-privilege-for-entra-id-azure-ad-lepide-trust",
+  "title": "Configuring with Least Privilege for Entra ID (Azure AD)   - Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "Microsoft 365 - Lepide Trust",
+   "Entra ID - Lepide Trust"
+  ],
+  "depth": 6,
+  "order": 73
+ },
+ {
+  "pid": "3944546306",
+  "slug": "configuration-steps-for-entra-id-azure-ad-lepide-trust",
+  "title": "Configuration Steps for Entra ID (Azure AD) - Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "Microsoft 365 - Lepide Trust",
+   "Entra ID - Lepide Trust"
+  ],
+  "depth": 6,
+  "order": 74
+ },
+ {
+  "pid": "3949166594",
+  "slug": "prerequisites-and-requirements-exchange-online-lepide-trust",
+  "title": "Prerequisites and Requirements - Exchange Online - Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "Microsoft 365 - Lepide Trust",
+   "Exchange Online - Lepide Trust"
+  ],
+  "depth": 6,
+  "order": 75
+ },
+ {
+  "pid": "3949264904",
+  "slug": "configuration-steps-for-exchange-online-lepide-trust",
+  "title": "Configuration Steps for Exchange Online - Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "Microsoft 365 - Lepide Trust",
+   "Exchange Online - Lepide Trust"
+  ],
+  "depth": 6,
+  "order": 76
+ },
+ {
+  "pid": "3947921412",
+  "slug": "configuring-with-least-privilege-for-exchange-online-lepide-trust",
+  "title": "Configuring with Least Privilege for Exchange Online   - Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "Microsoft 365 - Lepide Trust",
+   "Exchange Online - Lepide Trust"
+  ],
+  "depth": 6,
+  "order": 77
+ },
+ {
+  "pid": "3948576770",
+  "slug": "adding-a-component-for-exchange-online-lepide-trust",
+  "title": "Adding a Component for Exchange Online - Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "Microsoft 365 - Lepide Trust",
+   "Exchange Online - Lepide Trust"
+  ],
+  "depth": 6,
+  "order": 78
+ },
+ {
+  "pid": "3948937217",
+  "slug": "prerequisites-and-requirements-sharepoint-online-lepide-trust",
+  "title": "Prerequisites and Requirements - SharePoint Online - Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "Microsoft 365 - Lepide Trust",
+   "SharePoint Online - Lepide Trust"
+  ],
+  "depth": 6,
+  "order": 79
+ },
+ {
+  "pid": "3949035521",
+  "slug": "configuration-steps-for-sharepoint-online-lepide-trust",
+  "title": "Configuration Steps for SharePoint Online - Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "Microsoft 365 - Lepide Trust",
+   "SharePoint Online - Lepide Trust"
+  ],
+  "depth": 6,
+  "order": 80
+ },
+ {
+  "pid": "3948904450",
+  "slug": "configuring-with-least-privilege-for-sharepoint-online-lepide-trust",
+  "title": "Configuring with Least Privilege for SharePoint Online   - Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "Microsoft 365 - Lepide Trust",
+   "SharePoint Online - Lepide Trust"
+  ],
+  "depth": 6,
+  "order": 81
+ },
+ {
+  "pid": "3949264897",
+  "slug": "adding-a-component-for-sharepoint-online-lepide-trust",
+  "title": "Adding a Component for SharePoint Online - Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "Microsoft 365 - Lepide Trust",
+   "SharePoint Online - Lepide Trust"
+  ],
+  "depth": 6,
+  "order": 82
+ },
+ {
+  "pid": "3951493123",
+  "slug": "prerequisites-and-requirements-onedrive-lepide-trust",
+  "title": "Prerequisites and Requirements - OneDrive - Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "Microsoft 365 - Lepide Trust",
+   "OneDrive - Lepide Trust"
+  ],
+  "depth": 6,
+  "order": 83
+ },
+ {
+  "pid": "3950542853",
+  "slug": "configuration-steps-for-onedrive-lepide-trust",
+  "title": "Configuration Steps for OneDrive - Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "Microsoft 365 - Lepide Trust",
+   "OneDrive - Lepide Trust"
+  ],
+  "depth": 6,
+  "order": 84
+ },
+ {
+  "pid": "3951951874",
+  "slug": "configuring-with-least-privilege-for-onedrive-lepide-trust",
+  "title": "Configuring with Least Privilege for OneDrive  - Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "Microsoft 365 - Lepide Trust",
+   "OneDrive - Lepide Trust"
+  ],
+  "depth": 6,
+  "order": 85
+ },
+ {
+  "pid": "3952246785",
+  "slug": "adding-a-component-for-onedrive-lepide-trust",
+  "title": "Adding a Component for OneDrive - Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "Microsoft 365 - Lepide Trust",
+   "OneDrive - Lepide Trust"
+  ],
+  "depth": 6,
+  "order": 86
+ },
+ {
+  "pid": "3971547142",
+  "slug": "prerequisites-and-requirements-active-directory-lepide-trust",
+  "title": "Prerequisites and Requirements - Active Directory - Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "Active Directory - Lepide Trust"
+  ],
+  "depth": 5,
+  "order": 87
+ },
+ {
+  "pid": "3971383310",
+  "slug": "adding-a-component-for-active-directory-lepide-trust",
+  "title": "Adding a Component for Active Directory - Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "Active Directory - Lepide Trust"
+  ],
+  "depth": 5,
+  "order": 88
+ },
+ {
+  "pid": "3971219461",
+  "slug": "configuration-steps-for-active-directory-lepide-trust",
+  "title": "Configuration Steps for Active Directory - Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "Active Directory - Lepide Trust"
+  ],
+  "depth": 5,
+  "order": 89
+ },
+ {
+  "pid": "3972464645",
+  "slug": "configuring-with-least-privilege-for-active-directory-lepide-trust",
+  "title": "Configuring with Least Privilege for Active Directory  - Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "Active Directory - Lepide Trust"
+  ],
+  "depth": 5,
+  "order": 90
+ },
+ {
+  "pid": "3971940367",
+  "slug": "prerequisites-and-requirements-windows-file-servers-lepide-trust",
+  "title": "Prerequisites and Requirements - Windows File Servers- Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "File Servers - Lepide Trust",
+   "Windows File Servers - Lepide Trust"
+  ],
+  "depth": 6,
+  "order": 91
+ },
+ {
+  "pid": "3971940354",
+  "slug": "configuration-steps-for-windows-file-server-lepide-trust",
+  "title": "Configuration Steps for Windows File Server - Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "File Servers - Lepide Trust",
+   "Windows File Servers - Lepide Trust"
+  ],
+  "depth": 6,
+  "order": 92
+ },
+ {
+  "pid": "3972333582",
+  "slug": "configuring-with-least-privilege-for-windows-file-servers-lepide-trust",
+  "title": "Configuring with Least Privilege for Windows File Servers  - Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "File Servers - Lepide Trust",
+   "Windows File Servers - Lepide Trust"
+  ],
+  "depth": 6,
+  "order": 93
+ },
+ {
+  "pid": "3971219473",
+  "slug": "adding-a-component-for-windows-file-server-lepide-trust",
+  "title": "Adding a Component for Windows File Server - Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "File Servers - Lepide Trust",
+   "Windows File Servers - Lepide Trust"
+  ],
+  "depth": 6,
+  "order": 94
+ },
+ {
+  "pid": "4167532547",
+  "slug": "prerequisites-and-requirements-sharepoint-server-lepide-trust",
+  "title": "Prerequisites and Requirements - SharePoint Server- Lepide Trust",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)",
+   "SharePoint Servers - Lepide Trust"
+  ],
+  "depth": 5,
+  "order": 95
+ },
+ {
+  "pid": "3972694021",
+  "slug": "scanning-permissions-and-how-to-modify-or-remove-a-data-set",
+  "title": "Scanning Permissions and How to Modify or Remove a Data Set",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 3 - Lepide Trust (Permissions Analysis)"
+  ],
+  "depth": 4,
+  "order": 96
+ },
+ {
+  "pid": "3976658951",
+  "slug": "lepide-protect",
+  "title": "Lepide Protect",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 4 - Lepide Protect (Permissions Management)",
+   "File Servers",
+   "Windows File Server - Lepide Protect"
+  ],
+  "depth": 6,
+  "order": 97
+ },
+ {
+  "pid": "3971907604",
+  "slug": "configuring-anomaly-analysis",
+  "title": "Configuring Anomaly Analysis",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 5 - Lepide Detect (Threat Detection)"
+  ],
+  "depth": 4,
+  "order": 98
+ },
+ {
+  "pid": "3972464652",
+  "slug": "configuring-threat-models-and-real-time-alerts",
+  "title": "Configuring Threat Models and Real Time Alerts",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 5 - Lepide Detect (Threat Detection)"
+  ],
+  "depth": 4,
+  "order": 99
+ },
+ {
+  "pid": "4084793359",
+  "slug": "siem-integration",
+  "title": "SIEM Integration",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 5 - Lepide Detect (Threat Detection)"
+  ],
+  "depth": 4,
+  "order": 100
+ },
+ {
+  "pid": "3994517510",
+  "slug": "mobile-app-configuration-guide",
+  "title": "Mobile App Configuration Guide",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Step 6 (Optional) - Mobile App"
+  ],
+  "depth": 4,
+  "order": 101
+ },
+ {
+  "pid": "4039999501",
+  "slug": "configuring-lepide-ai",
+  "title": "Configuring Lepide AI",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Lepide AI"
+  ],
+  "depth": 4,
+  "order": 102
+ },
+ {
+  "pid": "4114579465",
+  "slug": "excessive-file-copy-read-events-and-disk-space-growth-on-file-server",
+  "title": "Excessive File Copy / Read Events and Disk Space Growth on File Server",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 103
+ },
+ {
+  "pid": "4109139969",
+  "slug": "lepide-alert-emails-not-sending-due-to-sender-email-misconfiguration",
+  "title": "Lepide Alert Emails Not Sending Due to Sender Email Misconfiguration",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 104
+ },
+ {
+  "pid": "4119920646",
+  "slug": "lepide-data-security-platform-freezing-frequently",
+  "title": "Lepide Data Security Platform Freezing Frequently",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 105
+ },
+ {
+  "pid": "4120215554",
+  "slug": "unauthorized-changes-detected-in-application-files",
+  "title": "Unauthorized Changes Detected in Application Files",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 106
+ },
+ {
+  "pid": "4113760260",
+  "slug": "added-users-unable-to-login-to-ldsp-web-console-invalid-login-issue",
+  "title": "Added Users Unable to Login to LDSP Web Console (Invalid Login Issue)",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 107
+ },
+ {
+  "pid": "4108681223",
+  "slug": "web-console-not-accessible-outside-server",
+  "title": "Web Console not Accessible Outside Server",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 108
+ },
+ {
+  "pid": "4035510286",
+  "slug": "ports-required-to-be-open-for-ldsp",
+  "title": "Ports Required to be Open for LDSP",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 109
+ },
+ {
+  "pid": "4125294598",
+  "slug": "addition-of-a-file-server-in-the-file-server-module",
+  "title": "Addition of a File server in the File Server Module",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 110
+ },
+ {
+  "pid": "4082368513",
+  "slug": "file-server-auditing-data-flow-to-lepide",
+  "title": "File Server Auditing – Data Flow to Lepide",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 111
+ },
+ {
+  "pid": "4143054851",
+  "slug": "auditing-database-cannot-be-accessed-in-ad-state-reports",
+  "title": "Auditing Database Cannot Be Accessed in AD State Reports",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 112
+ },
+ {
+  "pid": "4142858244",
+  "slug": "lepide-users-unable-to-log-in-to-the-web-console-after-domain-change",
+  "title": "Lepide Users Unable to Log In to the Web Console after Domain Change",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 113
+ },
+ {
+  "pid": "4143120395",
+  "slug": "ad-failed-logon-critical-notification-for-data-insertion",
+  "title": "AD Failed Logon Critical Notification for Data Insertion",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 114
+ },
+ {
+  "pid": "4142858270",
+  "slug": "after-role-assignment-in-the-web-console-the-user-cannot-generate-the-reports-after-login-with-their-user-id-in-the-web-console",
+  "title": "After role assignment in the web console, the user cannot generate the reports after login with their user id in the web console.",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 115
+ },
+ {
+  "pid": "4143185926",
+  "slug": "audit-database-error-in-web-console",
+  "title": "Audit Database Error in Web Console",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 116
+ },
+ {
+  "pid": "4145709057",
+  "slug": "ddc-scan-issue-troubleshooting-steps-and-resolution",
+  "title": "DDC Scan Issue: Troubleshooting Steps and Resolution",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 117
+ },
+ {
+  "pid": "4145577986",
+  "slug": "unable-to-see-all-users-in-the-web-console",
+  "title": "Unable to See all Users in the Web Console",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 118
+ },
+ {
+  "pid": "4145676300",
+  "slug": "the-when-column-in-the-web-console-is-blank",
+  "title": "The WHEN Column in the Web Console is Blank",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 119
+ },
+ {
+  "pid": "4149510149",
+  "slug": "data-insertion-errors-due-to-sql-express-database-size-limit-and-insufficient-server-resources",
+  "title": "Data Insertion Errors Due to SQL Express Database Size Limit and Insufficient Server Resources",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 120
+ },
+ {
+  "pid": "4149936139",
+  "slug": "lepide-alerts-sending-inconsistently",
+  "title": "Lepide Alerts Sending Inconsistently",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 121
+ },
+ {
+  "pid": "4150657037",
+  "slug": "how-to-upgrade-sql-server-to-a-newer-version-2022-in-place-upgrade",
+  "title": "How to Upgrade SQL Server to a Newer Version (2022) (In-Place Upgrade)",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 122
+ },
+ {
+  "pid": "4153769985",
+  "slug": "the-office-component-is-not-collecting-changes",
+  "title": "The Office component is not collecting changes",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 123
+ },
+ {
+  "pid": "4153901058",
+  "slug": "troubleshooting-large-netapp-file-server-database-size-of-2tb",
+  "title": "Troubleshooting Large NetApp File Server Database Size of 2TB",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 124
+ },
+ {
+  "pid": "4153802760",
+  "slug": "issue-with-the-lepide-active-directory-license-count",
+  "title": "Issue with the Lepide Active Directory License count",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 125
+ },
+ {
+  "pid": "4153475077",
+  "slug": "issue-with-co-pilot-reports-not-generating-in-the-web-console",
+  "title": "Issue with Co-pilot reports not generating in the Web console.",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 126
+ },
+ {
+  "pid": "4163239937",
+  "slug": "current-permission-scan-is-in-progress-state",
+  "title": "Current Permission Scan is in Progress State",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 127
+ },
+ {
+  "pid": "4163174402",
+  "slug": "change-the-connection-time-out-and-query-time-out-in-the-secondary-database-and-schedule-data-discovery-module-reports",
+  "title": "Change the connection time out and query time out in the secondary database and schedule data discovery module reports",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 128
+ },
+ {
+  "pid": "4165140490",
+  "slug": "issue-with-file-copy-operation-data-not-showing-in-reports",
+  "title": "Issue with File Copy Operation Data not Showing in Reports",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 129
+ },
+ {
+  "pid": "4164648971",
+  "slug": "data-insertion-failed-message-showing-in-the-details-section-of-the-active-directory-module",
+  "title": "Data Insertion Failed Message showing in the Details section of the Active directory module",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 130
+ },
+ {
+  "pid": "4164681733",
+  "slug": "web-console-not-showing-correct-users-when-adding-members",
+  "title": "Web Console not showing correct Users when adding Members",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 131
+ },
+ {
+  "pid": "4164780043",
+  "slug": "web-console-not-generating-reports-after-server-migration-or-upgrade-to-26-1",
+  "title": "Web Console Not Generating Reports After Server Migration or Upgrade to 26.1",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 132
+ },
+ {
+  "pid": "4164583433",
+  "slug": "reducing-false-positive-potential-ransomware-attack-email-alerts",
+  "title": "Reducing False Positive Potential Ransomware Attack Email Alerts",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 133
+ },
+ {
+  "pid": "4196433956",
+  "slug": "resolving-allmb-txt-not-found-issue-in-exchange-on-premises",
+  "title": "Resolving \"ALLMB.txt Not Found\" Issue in Exchange On-Premises",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 134
+ },
+ {
+  "pid": "4197449729",
+  "slug": "auto-archiving-not-working",
+  "title": "Auto Archiving not Working",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 135
+ },
+ {
+  "pid": "4197646341",
+  "slug": "sql-log-file-growing-in-gigabytes-and-consuming-disk-space",
+  "title": "SQL Log File Growing in GigaBytes and Consuming Disk Space",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 136
+ },
+ {
+  "pid": "4197613573",
+  "slug": "active-directory-module-is-showing-data-insertion-failed",
+  "title": "Active Directory Module is showing Data Insertion Failed",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 137
+ },
+ {
+  "pid": "4200562805",
+  "slug": "exclude-user-from-auditing-in-net-app-file-server",
+  "title": "Exclude User from Auditing in Net App File Server.",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 138
+ },
+ {
+  "pid": "4204658697",
+  "slug": "archiving-the-database-and-restoration-of-the-data-from-the-archived-database",
+  "title": "Archiving the Database and Restoration of the Data from the Archived Database",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 139
+ },
+ {
+  "pid": "4204822542",
+  "slug": "lepide-active-directory-cleaner-behavior-in-hybrid-environments",
+  "title": "Lepide Active Directory Cleaner Behavior in Hybrid Environments",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 140
+ },
+ {
+  "pid": "4206034949",
+  "slug": "why-ldsp-should-not-be-installed-on-the-c-drive",
+  "title": "Why LDSP should not be Installed on the C Drive",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 141
+ },
+ {
+  "pid": "4208001034",
+  "slug": "ssn-detection-behavior-in-ddc-exchange-reports",
+  "title": "SSN Detection Behavior in DDC Exchange Reports",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 142
+ },
+ {
+  "pid": "4207935512",
+  "slug": "copy-events-generated-from-windows-process-activity",
+  "title": "Copy Events Generated from Windows Process Activity",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 143
+ },
+ {
+  "pid": "4217110539",
+  "slug": "exchange-on-prem-auditing-issues",
+  "title": "Exchange On-Prem Auditing Issues",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 144
+ },
+ {
+  "pid": "4222320643",
+  "slug": "share-permissions-vs-security-ntfs-permissions-vs-effective-permissions-in-windows-server",
+  "title": "Share Permissions vs Security (NTFS) Permissions vs Effective Permissions in Windows Server",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 145
+ },
+ {
+  "pid": "4223467530",
+  "slug": "how-to-configure-sharepoint-online-auditing-in-lepide",
+  "title": "How to Configure SharePoint Online Auditing in Lepide",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 146
+ },
+ {
+  "pid": "4223893530",
+  "slug": "file-server-logs-not-processing-due-to-incorrect-file-server-name-in-configuration",
+  "title": "File Server Logs Not Processing Due to Incorrect File Server Name in Configuration",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 147
+ },
+ {
+  "pid": "4225237002",
+  "slug": "exporting-full-permissions-report-for-cpa",
+  "title": "Exporting Full Permissions Report for CPA",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 148
+ },
+ {
+  "pid": "4225302543",
+  "slug": "event-log-error-on-server-2025",
+  "title": "Event Log Error on Server 2025",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 149
+ },
+ {
+  "pid": "4228382739",
+  "slug": "microsoft-365-copilot-activities-not-visible-in-lepide",
+  "title": "Microsoft 365 Copilot Activities Not Visible in Lepide",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 150
+ },
+ {
+  "pid": "4230545417",
+  "slug": "disable-non-ssl-port-7779-after-configuring-ssl-on-port-443",
+  "title": "Disable Non-SSL Port 7779 After Configuring SSL on Port 443",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 151
+ },
+ {
+  "pid": "4231528458",
+  "slug": "microsoft-365-connection-not-updating-in-lepide-data-security-platform",
+  "title": "Microsoft 365 Connection Not Updating in Lepide Data Security Platform",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 152
+ },
+ {
+  "pid": "4242505753",
+  "slug": "file-server-mdf-file-size-increasing-continuously-in-lepide-data-security-platform",
+  "title": "File Server MDF File Size Increasing Continuously in Lepide Data Security Platform",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 153
+ },
+ {
+  "pid": "4242472981",
+  "slug": "netapp-audit-logs-reaching-lepide-with-significant-delay",
+  "title": "NetApp Audit Logs Reaching Lepide with Significant Delay",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 154
+ },
+ {
+  "pid": "4242735139",
+  "slug": "service-credentials-getting-logged-out-every-week-and-requiring-re-entry",
+  "title": "Service Credentials Getting Logged Out Every Week and Requiring Re-entry",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 155
+ },
+ {
+  "pid": "4243685389",
+  "slug": "creating-custom-patterns-in-the-ddc-profile",
+  "title": "Creating Custom Patterns in the DDC Profile",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 156
+ },
+ {
+  "pid": "4243685426",
+  "slug": "user-account-gets-locked-out-when-adding-a-new-domain-in-ldsp-web-console",
+  "title": "User Account Gets Locked Out When Adding a New Domain in LDSP Web Console",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 157
+ },
+ {
+  "pid": "4243685445",
+  "slug": "unable-to-generate-reports-in-lepide-web-console-audit-database-cannot-be-accessed",
+  "title": "Unable to Generate Reports in Lepide Web Console – Audit Database Cannot Be Accessed",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 158
+ },
+ {
+  "pid": "4245258255",
+  "slug": "file-server-reports-are-showing-blank",
+  "title": "File Server Reports are Showing Blank",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 159
+ },
+ {
+  "pid": "4251943077",
+  "slug": "configuring-https-for-the-lepide-web-console",
+  "title": "Configuring HTTPS for the Lepide Web Console",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 160
+ },
+ {
+  "pid": "4252499973",
+  "slug": "how-to-clear-live-feed-alerts-in-the-lepide-main-console",
+  "title": "How to Clear Live Feed Alerts in the Lepide Main Console",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 161
+ },
+ {
+  "pid": "4252303371",
+  "slug": "installing-the-lepide-agent-only-on-specific-domain-controllers",
+  "title": "Installing the Lepide Agent Only on Specific Domain Controllers",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 162
+ },
+ {
+  "pid": "4254171139",
+  "slug": "execution-timeout-error-in-current-permission-scan-and-permission-by-object",
+  "title": "Execution Timeout Error in Current Permission Scan and Permission by Object",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 163
+ },
+ {
+  "pid": "4253745155",
+  "slug": "unable-to-log-in-to-the-web-console-after-mysql-reinstallation-or-upgrade-to-ldsp-26-1-1",
+  "title": "Unable to Log In to the Web Console After MySQL Reinstallation or Upgrade to LDSP 26.1.1",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 164
+ },
+ {
+  "pid": "4254138372",
+  "slug": "users-cannot-view-reports-in-the-web-console-after-assigning-the-data-viewer-role",
+  "title": "Users Cannot View Reports in the Web Console After Assigning the Data Viewer Role",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 165
+ },
+ {
+  "pid": "4255318021",
+  "slug": "microsoft-sentinel-generates-kerberoasting-alerts-for-lepide-monitoring",
+  "title": "Microsoft Sentinel Generates Kerberoasting Alerts for Lepide Monitoring",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 166
+ },
+ {
+  "pid": "4255776770",
+  "slug": "manually-started-scans-terminate-after-signing-out",
+  "title": "Manually Started Scans Terminate After Signing Out",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 167
+ },
+ {
+  "pid": "4255678470",
+  "slug": "how-to-replace-the-lepide-logo-in-email-notifications",
+  "title": "How to Replace the Lepide Logo in Email Notifications",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 168
+ },
+ {
+  "pid": "4257382406",
+  "slug": "ad-auditing-when-domain-admin-rights-are-removed-from-the-lepide-service-account",
+  "title": "AD Auditing When Domain Admin Rights Are Removed from the Lepide Service Account",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 169
+ },
+ {
+  "pid": "4257513479",
+  "slug": "netapp-file-server-is-not-showing-in-any-reports",
+  "title": "NetApp File Server is not Showing in any Reports",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 170
+ },
+ {
+  "pid": "4257382423",
+  "slug": "luper-emails-are-not-being-received-in-the-customer-s-environment",
+  "title": "LUPER Emails are not being Received in the Customer’s Environment",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 171
+ },
+ {
+  "pid": "4262854662",
+  "slug": "launch-lepide-ai-icon-is-not-allowing-the-user-to-click-next-in-the-lepide-protect-module",
+  "title": "Launch Lepide AI Icon is not allowing the user to click Next in the Lepide Protect Module",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 172
+ },
+ {
+  "pid": "4265017396",
+  "slug": "lepide-auditor-for-microsoft-365-copilot-vs-microsoft-purview-detailed-feature-comparison",
+  "title": "Lepide Auditor for Microsoft 365 Copilot vs Microsoft Purview Detailed Feature Comparison",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "Configuring the Platform - Lepide Data Security Platform",
+   "Troubleshooting Configuration"
+  ],
+  "depth": 4,
+  "order": 173
+ },
+ {
+  "pid": "4052451338",
+  "slug": "web-console-user-guide",
+  "title": "Web Console User Guide",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "User Guides - Lepide Data Security Platform",
+   "Using the Platform"
+  ],
+  "depth": 4,
+  "order": 174
+ },
+ {
+  "pid": "4039737372",
+  "slug": "lepide-ai-user-guide",
+  "title": "Lepide AI User Guide",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "User Guides - Lepide Data Security Platform",
+   "Using the Platform"
+  ],
+  "depth": 4,
+  "order": 175
+ },
+ {
+  "pid": "4056743940",
+  "slug": "e-discovery-user-guide",
+  "title": "e Discovery User Guide",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "User Guides - Lepide Data Security Platform",
+   "Using the Platform"
+  ],
+  "depth": 4,
+  "order": 176
+ },
+ {
+  "pid": "4059103234",
+  "slug": "using-lepide-reports",
+  "title": "Using Lepide Reports",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "User Guides - Lepide Data Security Platform",
+   "Using the Platform"
+  ],
+  "depth": 4,
+  "order": 177
+ },
+ {
+  "pid": "4038459396",
+  "slug": "upgrading-and-reinstalling-the-lepide-data-security-platform",
+  "title": "Upgrading and Reinstalling the Lepide Data Security Platform",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "User Guides - Lepide Data Security Platform",
+   "Using the Platform"
+  ],
+  "depth": 4,
+  "order": 178
+ },
+ {
+  "pid": "3897163777",
+  "slug": "how-to-configure-threat-detection-workflows",
+  "title": "How to Configure Threat Detection Workflows",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "User Guides - Lepide Data Security Platform",
+   "Using the Platform"
+  ],
+  "depth": 4,
+  "order": 179
+ },
+ {
+  "pid": "4080402438",
+  "slug": "how-to-report-on-stale-data",
+  "title": "How to Report on Stale Data",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "User Guides - Lepide Data Security Platform",
+   "Using the Platform"
+  ],
+  "depth": 4,
+  "order": 180
+ },
+ {
+  "pid": "4065460226",
+  "slug": "how-to-secure-copilot-using-lepide",
+  "title": "How to Secure Copilot using Lepide",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "User Guides - Lepide Data Security Platform",
+   "Using the Platform"
+  ],
+  "depth": 4,
+  "order": 181
+ },
+ {
+  "pid": "4070637577",
+  "slug": "how-to-compare-group-policies",
+  "title": "How to Compare Group Policies",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "User Guides - Lepide Data Security Platform",
+   "Using the Platform"
+  ],
+  "depth": 4,
+  "order": 182
+ },
+ {
+  "pid": "4090167300",
+  "slug": "how-to-identify-open-shares",
+  "title": "How to Identify Open Shares",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "User Guides - Lepide Data Security Platform",
+   "Using the Platform"
+  ],
+  "depth": 4,
+  "order": 183
+ },
+ {
+  "pid": "4060479491",
+  "slug": "archiving-and-data-retention",
+  "title": "Archiving and Data Retention",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "User Guides - Lepide Data Security Platform",
+   "Using the Platform"
+  ],
+  "depth": 4,
+  "order": 184
+ },
+ {
+  "pid": "4082434052",
+  "slug": "how-to-monitor-non-owner-mailbox-access",
+  "title": "How to Monitor Non-Owner Mailbox Access",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "User Guides - Lepide Data Security Platform",
+   "Using the Platform"
+  ],
+  "depth": 4,
+  "order": 185
+ },
+ {
+  "pid": "4218290186",
+  "slug": "configure-mailbox-access-auditing",
+  "title": "Configure Mailbox Access Auditing",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "User Guides - Lepide Data Security Platform",
+   "Using the Platform"
+  ],
+  "depth": 4,
+  "order": 186
+ },
+ {
+  "pid": "4085252108",
+  "slug": "user-password-expiration-reminder",
+  "title": "User Password Expiration Reminder",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "User Guides - Lepide Data Security Platform",
+   "Using the Platform"
+  ],
+  "depth": 4,
+  "order": 187
+ },
+ {
+  "pid": "4123099137",
+  "slug": "how-to-perform-an-investigation-on-a-privileged-user",
+  "title": "How to Perform an Investigation on a Privileged User",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "User Guides - Lepide Data Security Platform",
+   "Using the Platform"
+  ],
+  "depth": 4,
+  "order": 188
+ },
+ {
+  "pid": "4175560706",
+  "slug": "active-directory-advanced-configuration-guide",
+  "title": "Active Directory Advanced Configuration Guide",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "User Guides - Lepide Data Security Platform",
+   "Using the Platform"
+  ],
+  "depth": 4,
+  "order": 189
+ },
+ {
+  "pid": "4202463259",
+  "slug": "file-server-advanced-guide",
+  "title": "File Server Advanced Guide",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "User Guides - Lepide Data Security Platform",
+   "Using the Platform"
+  ],
+  "depth": 4,
+  "order": 190
+ },
+ {
+  "pid": "4207968281",
+  "slug": "active-directory-cleaner",
+  "title": "Active Directory Cleaner",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "User Guides - Lepide Data Security Platform",
+   "Using the Platform"
+  ],
+  "depth": 4,
+  "order": 191
+ },
+ {
+  "pid": "4226908165",
+  "slug": "enable-logon-and-logoff-events-monitoring",
+  "title": "Enable Logon and Logoff Events Monitoring",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "User Guides - Lepide Data Security Platform",
+   "Using the Platform"
+  ],
+  "depth": 4,
+  "order": 192
+ },
+ {
+  "pid": "4229365776",
+  "slug": "enable-auditing-manually",
+  "title": "Enable Auditing Manually",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "User Guides - Lepide Data Security Platform",
+   "Using the Platform"
+  ],
+  "depth": 4,
+  "order": 193
+ },
+ {
+  "pid": "4035837954",
+  "slug": "troubleshooting-folders",
+  "title": "Troubleshooting Folders",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "User Guides - Lepide Data Security Platform",
+   "Troubleshooting When Using the Platform"
+  ],
+  "depth": 4,
+  "order": 194
+ },
+ {
+  "pid": "4110090245",
+  "slug": "excluding-folders-from-inheritance-in-the-lepide-data-security-platform",
+  "title": "Excluding Folders from Inheritance in the Lepide Data Security Platform",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "User Guides - Lepide Data Security Platform",
+   "Troubleshooting When Using the Platform"
+  ],
+  "depth": 4,
+  "order": 195
+ },
+ {
+  "pid": "4112285701",
+  "slug": "how-to-report-and-alert-on-files-being-copied",
+  "title": "How to Report and Alert on Files being Copied",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "User Guides - Lepide Data Security Platform"
+  ],
+  "depth": 3,
+  "order": 196
+ },
+ {
+  "pid": "4010934273",
+  "slug": "compatibility-matrix-protect",
+  "title": "Compatibility Matrix - Protect",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "FAQs - Lepide Data Security Platform",
+   "Compatibility Matrix"
+  ],
+  "depth": 4,
+  "order": 197
+ },
+ {
+  "pid": "4010901505",
+  "slug": "compatibility-matrix-ediscovery",
+  "title": "Compatibility Matrix - eDiscovery",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "FAQs - Lepide Data Security Platform",
+   "Compatibility Matrix"
+  ],
+  "depth": 4,
+  "order": 198
+ },
+ {
+  "pid": "4010409986",
+  "slug": "compatibility-matrix-permissions-analysis",
+  "title": "Compatibility Matrix - Permissions Analysis",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "FAQs - Lepide Data Security Platform",
+   "Compatibility Matrix"
+  ],
+  "depth": 4,
+  "order": 199
+ },
+ {
+  "pid": "4010573825",
+  "slug": "compatibility-matrix-audit-health-monitoring",
+  "title": "Compatibility Matrix - Audit Health Monitoring",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "FAQs - Lepide Data Security Platform",
+   "Compatibility Matrix"
+  ],
+  "depth": 4,
+  "order": 200
+ },
+ {
+  "pid": "4010344451",
+  "slug": "compatibility-matrix-ddc",
+  "title": "Compatibility Matrix - DDC",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Data Security Platform",
+   "FAQs - Lepide Data Security Platform",
+   "Compatibility Matrix"
+  ],
+  "depth": 4,
+  "order": 201
+ },
+ {
+  "pid": "4079583235",
+  "slug": "prerequisites-and-requirements-lepide-active-directory-self-service-ladss",
+  "title": "Prerequisites and Requirements - Lepide Active Directory Self Service (LADSS)",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Active Directory Self Service"
+  ],
+  "depth": 2,
+  "order": 202
+ },
+ {
+  "pid": "4073291777",
+  "slug": "configuration-guide-lepide-active-directory-self-service-ladss",
+  "title": "Configuration Guide - Lepide Active Directory Self Service (LADSS)",
+  "path": [
+   "Welcome to Lepide Technical Library",
+   "Lepide Active Directory Self Service"
+  ],
+  "depth": 2,
+  "order": 203
+ }
+]

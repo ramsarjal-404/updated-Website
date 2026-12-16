@@ -1,0 +1,49 @@
+{
+  "_note": "How the assistant takes turns and listens. Applied by tools/elevenlabs_sync.py and tools/elevenlabs_voice.py. turn: patience before it speaks into a silence (turn_timeout, seconds), starting to think before the visitor finishes (speculative_turn), and a short filler when a reply is slow (soft_timeout_config, generated in the visitor's language). asr.keywords: words speech recognition should expect, so 'Lepide' isn't heard as something else. Credit limits: silence_end_call_timeout ends a call after that many silent seconds; conversation.max_duration_seconds caps a call; call_limits caps calls at once (agent_concurrency_limit) and conversations per day (daily_limit). Raise daily_limit when the site goes live.",
+  "turn": {
+    "turn_timeout": 12,
+    "speculative_turn": true,
+    "soft_timeout_config": {
+      "timeout_seconds": 1.5,
+      "message": "Let me check.",
+      "use_llm_generated_message": true,
+      "llm_generated_message_prompt_override": "Say a very short, natural filler of two to four words in the visitor's language that fits what they just asked, for example 'Good question.' or 'Let me check.' Vary it. No answer content.",
+      "randomize_fillers": true,
+      "max_soft_timeouts_per_generation": 1
+    },
+    "silence_end_call_timeout": 40
+  },
+  "asr": {
+    "keywords": [
+      "Lepide",
+      "Lepide Auditor",
+      "Lepide Data Security Platform",
+      "Lepide Detect",
+      "Lepide Identify",
+      "Lepide Protect",
+      "Active Directory",
+      "Entra ID",
+      "SharePoint",
+      "OneDrive",
+      "Microsoft 365",
+      "Copilot",
+      "NetApp",
+      "Nutanix",
+      "Dell EMC",
+      "HIPAA",
+      "GDPR",
+      "CMMC",
+      "PCI DSS",
+      "Varonis",
+      "Netwrix"
+    ]
+  },
+  "conversation": {
+    "max_duration_seconds": 300
+  },
+  "call_limits": {
+    "agent_concurrency_limit": 3,
+    "daily_limit": 50,
+    "bursting_enabled": false
+  }
+}

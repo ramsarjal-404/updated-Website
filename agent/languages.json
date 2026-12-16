@@ -1,0 +1,13 @@
+{
+  "_note": "Languages the assistant speaks besides English. Visitors pick one from the widget's language menu, or simply speak it. Applied by tools/elevenlabs_sync.py. The knowledge stays in English; the assistant translates its answers.",
+  "tts_model": "eleven_v4_turbo",
+  "languages": {
+    "de": "Hallo, ich bin der Assistent von Lepide. Fragen Sie mich alles über Lepide, zum Beispiel was es überwacht, wie es bei Compliance hilft oder wie Sie loslegen.",
+    "fr": "Bonjour, je suis l'assistant de Lepide. Posez-moi vos questions sur Lepide : ce qu'il audite, comment il aide à la conformité ou comment démarrer.",
+    "es": "Hola, soy el asistente de Lepide. Pregúnteme lo que quiera sobre Lepide: qué audita, cómo ayuda con el cumplimiento normativo o cómo empezar.",
+    "it": "Ciao, sono l'assistente di Lepide. Chiedimi qualsiasi cosa su Lepide: cosa monitora, come aiuta con la conformità o come iniziare.",
+    "nl": "Hallo, ik ben de assistent van Lepide. Vraag me alles over Lepide, zoals wat het controleert, hoe het helpt met compliance of hoe u aan de slag gaat.",
+    "pt": "Olá, sou o assistente da Lepide. Pergunte-me qualquer coisa sobre a Lepide: o que ela audita, como ajuda na conformidade ou como começar.",
+    "ja": "こんにちは、Lepideのアシスタントです。Lepideが何を監査するのか、コンプライアンスにどう役立つのか、始め方など、何でもお尋ねください。"
+  }
+}

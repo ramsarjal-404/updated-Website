@@ -1,0 +1,943 @@
+{
+ "areas": [
+  {
+   "id": "auditing",
+   "title": "Auditing & Reporting",
+   "items": [
+    {
+     "name": "Windows Active Directory",
+     "href": "active-directory-auditing.html",
+     "desc": "Get complete visibility into Active Directory changes, states, and user behavior with our AD auditing tool.",
+     "keys": [
+      "Everything you need to audit Active Directory",
+      "Complete audit trail for all events/changes",
+      "Flexible Active Directory auditing",
+      "Detailed account lockout analysis",
+      "Track and report on logon activities",
+      "Analyze effective and historic permissions",
+      "Rollback unwanted changes",
+      "Audit Group Policy events and changes",
+      "What we audit in Active Directory",
+      "Level up your Active Directory auditing game",
+      "Real time alerts and response",
+      "Customizable, easy-to-use reports",
+      "Flexible deployment to suit your needs",
+      "Analyze and spot anomalies"
+     ],
+     "logo": "assets/logos/ad.svg"
+    },
+    {
+     "name": "Group Policy Auditing",
+     "href": "group-policy-auditing.html",
+     "desc": "Group Policy auditing tool from Lepide provides granular means of tracking Group Policy changes to maintain security and integrity.",
+     "keys": [
+      "Group Policy auditing",
+      "Configuration reporting",
+      "Real time alerting",
+      "Pre-Defined reporting",
+      "Filter, search and sort",
+      "Automate response",
+      "How Lepide helps audit Group Policy changes",
+      "Monitor GPO changes with an intuitive dashboard",
+      "Easily meet compliance demands",
+      "Granular audit reports for Group Policy changes",
+      "Roll back unwanted Group Policy changes",
+      "Prepare an incident response mechanism",
+      "See Both the before and after values of changes"
+     ],
+     "logo": "https://www.lepide.com/imagesrd/platforms-icon/ms-window.svg"
+    },
+    {
+     "name": "Windows File Server",
+     "href": "file-server-auditing.html",
+     "desc": "The easiest, yet most comprehensive way to audit file server changes and data access, track interactions with data and detect threats.",
+     "keys": [
+      "Everything you need to audit Windows file servers",
+      "Audit file server changes and interactions",
+      "Complete file server permission analysis",
+      "Remediate excessive permissions",
+      "Understand your sensitive data",
+      "Spot data open to all users",
+      "Audit and monitor file copy events",
+      "What we audit in Windows file server",
+      "Level up your File Server auditing game",
+      "Real time alerts and response",
+      "Customizable, easy-to-use reports",
+      "Flexible deployment to suit your needs",
+      "Analyze and spot anomalies",
+      "Our AI helper will be your best friend"
+     ],
+     "logo": "assets/logos/file-server.svg"
+    },
+    {
+     "name": "Microsoft 365",
+     "href": "microsoft-365-auditing.html",
+     "desc": "Get more visibility over how your users are accessing and interacting with your sensitive data with advanced Microsoft 365 auditing capabilities to prevent data breaches and meet compliance.",
+     "keys": [
+      "Everything you need to audit Microsoft 365",
+      "Track login activity and user behavior",
+      "Monitor data access",
+      "Audit Non-Owner mailbox activity",
+      "Analyze permission changes",
+      "Classify sensitive data",
+      "Pre-Defined threat models",
+      "Keep an eye on teams users",
+      "Compliance reporting",
+      "How Lepide helps Audit Microsoft 365 changes",
+      "The Lepide Guide for Microsoft 365 Copilot"
+     ],
+     "logo": "assets/logos/365.svg"
+    },
+    {
+     "name": "Microsoft Entra ID",
+     "href": "entra-id-auditing.html",
+     "desc": "Get immediate understanding of the changes and logons in your Microsoft Entra ID (formerly Azure AD). Detect and respond to threats, investigate incidents, and ensure compliance, all from one simple Platform.",
+     "keys": [
+      "Everything you need to audit Entra ID",
+      "Monitor Entra ID changes",
+      "Track Entra ID sign-ins",
+      "Better Entra ID reporting",
+      "Audit permission changes",
+      "Find what you need easily",
+      "Entra ID state reporting",
+      "What we audit in Entra ID (Azure AD)",
+      "How we help audit Entra ID changes",
+      "Granular monitoring of Entra ID changes",
+      "Detailed Entra ID reports",
+      "Customized / interactive search",
+      "Overcome the limitations of native Entra ID auditing",
+      "Pre-defined Entra ID state reports"
+     ],
+     "logo": "assets/logos/entra-id.svg"
+    },
+    {
+     "name": "Exchange On-prem & Online",
+     "href": "exchange-auditing.html",
+     "desc": "Our powerful Exchange auditing tool (for on-premises and online) gives you valuable insights into mailbox access, permissions changes, configuration changes and more. It helps maintain the integrity of your Exchange infrastructure.",
+     "keys": [
+      "Everything you need to audit Exchange",
+      "On-Premise and cloud Exchange auditing",
+      "Monitor non-owner mailbox access",
+      "Real time customizable alerts",
+      "Pre-defined reporting for security and compliance",
+      "Spot sensitive data sent over Exchange",
+      "Analyze permissions to mailboxes",
+      "What we audit in Exchange Server and Exchange Online",
+      "What changes we audit in Exchange",
+      "Monitor and Audit Exchange Changes",
+      "Granular Audit Reports for Exchange Changes",
+      "Reports on Exchange Security and Compliance",
+      "Exchange Server Health Monitoring"
+     ],
+     "logo": "assets/logos/exchange.svg"
+    },
+    {
+     "name": "MS Teams",
+     "href": "monitor-microsoft-teams-user-activities.html",
+     "desc": "Audit who is accessing what data and monitor user activities in MS Teams to maintain security and get more visibility over your environment.",
+     "keys": [
+      "How Lepide helps in the Microsoft Teams Auditing",
+      "Understand how your sensitive data Is being shared in Teams",
+      "Uncover how your employees are using Teams",
+      "See when data is shared externally"
+     ],
+     "logo": "assets/logos/ms-teams.png"
+    },
+    {
+     "name": "Google Workspace",
+     "href": "google-workspace-auditing.html",
+     "desc": "Use Lepide Auditor for Google Workspace to audit changes to files, folders, and permissions and provide insights into link sharing.",
+     "keys": [
+      "How Lepide helps to audit Google Workspace",
+      "Track logins to Google Workspace",
+      "Track changes made to sensitive data",
+      "Track Administrative changes in Google Workspace"
+     ],
+     "logo": "assets/logos/google-workspace.png"
+    },
+    {
+     "name": "NetApp",
+     "href": "netapp-filer-auditing.html",
+     "desc": "NetApp Filer auditing tool from Lepide provides comprehensive way of monitoring changes made to NetApp filer data and permissions.",
+     "keys": [
+      "How we help audit NetApp Filer changes",
+      "Intuitive dashboard",
+      "Granular Reports",
+      "Real Time Alerting",
+      "Audit Both 7-Mode and Cluster Mode Configurations",
+      "Make Compliance Reporting Easier",
+      "Give Context to Changes Made"
+     ],
+     "logo": "assets/logos/netapp.png"
+    },
+    {
+     "name": "Dell EMC PowerScale",
+     "href": "dell-powerscale-auditing.html",
+     "desc": "Audit file activity, permission changes, and sensitive data on Dell PowerScale with Lepide. Get real-time alerts and reports.",
+     "keys": [
+      "Audit Dell PowerScale Changes",
+      "Compliance reports",
+      "Pre-Defined threat models",
+      "Classify sensitive data",
+      "Track permissions",
+      "Dell PowerScale Auditing with Lepide",
+      "Audit user behavior",
+      "Track permissions",
+      "Discover & classify"
+     ],
+     "logo": "assets/logos/dellpowerscale.png"
+    },
+    {
+     "name": "SharePoint On-prem & Online",
+     "href": "sharepoint-auditing.html",
+     "desc": "The simplest and the most cost-effective means of auditing changes made to the content, configuration, and permissions of SharePoint Server and SharePoint Online.",
+     "keys": [
+      "Everything you need to audit SharePoint",
+      "Insight into changes",
+      "Read access auditing",
+      "Pre-defined reporting",
+      "Classify sensitive data",
+      "Analyze permission changes",
+      "What changes we audit in SharePoint",
+      "The Lepide Guide for Microsoft 365 Copilot"
+     ],
+     "logo": "assets/logos/sharepoint.png"
+    },
+    {
+     "name": "SQL Server",
+     "href": "sql-server-auditing.html",
+     "desc": "The simplest, most cost-effective means of auditing changes and permissions across your SQL Servers",
+     "keys": [
+      "Everything you need to audit SQL Server",
+      "SQL Server change auditing",
+      "Pre-defined reporting",
+      "Filter, search and sort",
+      "Audit permission changes",
+      "What we audit in SQL Server",
+      "How Lepide helps audit SQL Server changes",
+      "Monitor SQL Server with an Intuitive Dashboard",
+      "Easily Meet Compliance Demands",
+      "Granular Audit Reports for SQL Server Changes",
+      "Real Time Alerts for Critical SQL Server Changes"
+     ],
+     "logo": "assets/logos/sql.svg"
+    },
+    {
+     "name": "Amazon S3",
+     "href": "aws-s3-auditing.html",
+     "desc": "Audit changes to AWS S3 Buckets with Lepide Amazon S3 Auditor, including changes to the data and configurations. Monitor Access Control Lists surrounding Amazon S3 data to prevent privilege abuse.",
+     "keys": [
+      "How we help to audit Amazon S3 changes",
+      "Report on AWS S3 Open Buckets",
+      "Who’s accessing critical data within the Buckets?",
+      "Who’s making configuration changes"
+     ],
+     "logo": "assets/logos/aws3.png"
+    },
+    {
+     "name": "Nasuni",
+     "href": "nasuni-auditing.html",
+     "desc": "The Nasuni Auditing Solution provides enhanced visibility into data held within the Nasuni file server environments with detailed auditing and reporting.",
+     "keys": [
+      "Everything you need to audit Nasuni",
+      "Nasuni security and compliance",
+      "Incident investigations made simple",
+      "Nasuni Auditing with Lepide"
+     ],
+     "logo": "assets/logos/nasuni1.png"
+    },
+    {
+     "name": "Nutanix",
+     "href": "nutanix-auditing.html",
+     "desc": "Lepide’s Nutanix file auditing solution delivers greater visibility into file activity within Nutanix file server environments with detailed file auditing and monitoring.",
+     "keys": [
+      "Lepide Auditor for Nutanix file storage",
+      "Comprehensive Nutanix auditing and reporting",
+      "Track Nutanix permission changes"
+     ],
+     "logo": "assets/logos/nutanix.png"
+    }
+   ]
+  },
+  {
+   "id": "data-security",
+   "title": "Data Security",
+   "items": [
+    {
+     "name": "Microsoft 365 Copilot Security",
+     "href": "microsoft-365-copilot-security.html",
+     "desc": "Ensure secure deployment of Copilot and continuously protect your sensitive data whilst Copilot is used. Detect high risk prompts, limit access, and identify threats all from one place.",
+     "keys": [
+      "Ensure a safe Copilot deployment with Lepide",
+      "Reduce your risk",
+      "Track Copilot activity",
+      "Spot threats",
+      "Dedicated Copilot security dashboard",
+      "How Lepide helps you protect your data when using Copilot",
+      "Spot data access with complete conversation visibility",
+      "Monitor Copilot access",
+      "Copilot threat detection",
+      "Microsoft 365 Copilot: Security Risks and How to Avoid Them"
+     ],
+     "logo": "assets/logos/ms-copilot.svg"
+    },
+    {
+     "name": "AI Security",
+     "href": "lepide-ai.html",
+     "desc": "Security teams don't lack data — they lack clarity. Lepide AI surfaces the insights that matter instantly.",
+     "keys": [
+      "How Lepide AI transforms security visibility into actionable AI-driven insight",
+      "Lepide AI",
+      "Reduce alert fatigue with AI-powered security analytics",
+      "AI audit log analysis with natural language security queries",
+      "From visibility to decisions: how Lepide AI changes the game"
+     ],
+     "icon": "ai"
+    },
+    {
+     "name": "DSPM",
+     "href": "dspm.html",
+     "desc": "Lepide’s DSPM solution enables you to find out where your sensitive data is, who has access to it, how it has been used, and what the security posture of the stored data or application is.",
+     "keys": [
+      "Data management and compliance",
+      "Manage your attack surface",
+      "Enforce least privilege",
+      "Simplify your data protection",
+      "Data discovery and classification",
+      "Manage access to your most sensitive data",
+      "Data detection and response",
+      "Improve alignment with regulatory compliance"
+     ],
+     "icon": "dspm"
+    },
+    {
+     "name": "Data Classification",
+     "href": "data-classification.html",
+     "desc": "Data classification software from Lepide to discover and classify your sensitive data to improve security and meet compliance mandates.",
+     "keys": [
+      "Discover and classify your most sensitive data",
+      "Sensitive data discovery",
+      "Persistent classification",
+      "Security with context",
+      "Data Classification as a means of security",
+      "Automate Threat Response",
+      "Reduce False Positives",
+      "Govern Access More Effectively",
+      "Spot Risky User Behavior",
+      "Pre-Defined Criteria Sets Make Locating Sensitive Data Easy",
+      "Secure and Protect Your Most Sensitive Unstructured Data",
+      "How Data Classification Works"
+     ],
+     "icon": "tag"
+    },
+    {
+     "name": "Data Access Governance",
+     "href": "data-access-governance.html",
+     "desc": "Continuously discover, review, and control access to sensitive data across cloud and on-prem, before it becomes a breach or an audit failure.",
+     "keys": [
+      "Data breaches start with over-permissioned users",
+      "Excessive access",
+      "Lack of visibility",
+      "Flaws in policies",
+      "Simple, affordable data access governance software",
+      "Discover sensitive data",
+      "Analyze effective permissions",
+      "Remediate over-permissioned users",
+      "Keep on top of permission changes",
+      "Solving real problems in a simple, affordable way",
+      "For IT & security teams",
+      "For compliance teams",
+      "For regulated industries",
+      "How to Enable Lepide for Data Access Governance"
+     ],
+     "icon": "dag"
+    },
+    {
+     "name": "Compromised Users",
+     "href": "detect-compromised-users.html",
+     "desc": "Detect compromised users and take action to contain the threat with proactive and continuous auditing, behavioral analytics, alerting and reporting.",
+     "keys": [
+      "Detect Compromised Users. Contain the Threat",
+      "Detect Changes in User Behavior",
+      "Ensure Passwords are Secure",
+      "Automate Response to Threats",
+      "Spot Changes in Behavior That Indicate Compromise",
+      "Ensure Passwords are Regularly Updated",
+      "Spot Users Logging on at Unusual Times",
+      "Respond to Compromised Users – Fast"
+     ],
+     "icon": "compromised"
+    },
+    {
+     "name": "Data Breaches",
+     "href": "data-breaches.html",
+     "desc": "Lepide enables organizations to take significant measures to prevent, detect and respond to data breaches faster.",
+     "keys": [
+      "Prevent Data Breaches By Limiting Threat Surface Area",
+      "Detect Data Breaches in Real Time with Threat Models and Anomaly Spotting",
+      "Investigate the Cause and What Was Affected in a Data Breach",
+      "Respond to Breaches in Real Time and Provide Accurate Information to SIEM"
+     ],
+     "icon": "breach"
+    },
+    {
+     "name": "Data Loss Prevention",
+     "href": "data-loss-prevention.html",
+     "desc": "Prevent data breaches and protect sensitive information with our advanced Data Loss Prevention software. Safeguard your critical assets with ease.",
+     "keys": [
+      "Data Loss Prevention (DLP) Solution",
+      "Continuous auditing and threat response",
+      "Spot data leaving the organization",
+      "Get real time alerts",
+      "Data Loss Prevention Software to Enhance Your Security Investigations",
+      "Data classification adds context",
+      "Understanding file copy events",
+      "Get a full audit trail",
+      "Respond to Data Loss Events",
+      "React to anomalous user behavior",
+      "Detect and react to ransomware"
+     ],
+     "icon": "dlp"
+    },
+    {
+     "name": "Insider Threats",
+     "href": "detect-and-prevent-insider-threats.html",
+     "desc": "Protect your organization from malicious, negligent, and compromised insiders through proactive auditing, user behavior analysis, and automated threat response.",
+     "keys": [
+      "Most data breaches start from the inside",
+      "Understand permissions",
+      "Monitor your users",
+      "React to insider threats faster",
+      "How Lepide helps you prevent insider threats",
+      "Monitor the behavior of your privileged users",
+      "Enforce least privilege to reduce risk",
+      "Investigate incidents with full audit trails",
+      "Automate threat response and containment",
+      "Dedicated compliance dashboards",
+      "The Hidden Risks Behind Insider Threats"
+     ],
+     "icon": "insider"
+    },
+    {
+     "name": "Microsoft 365 Security",
+     "href": "microsoft-365-security.html",
+     "desc": "We help organizations in finding and fixing vulnerable security states in Microsoft 365 and detecting and responding to threats in real time.",
+     "keys": [
+      "Assess and prioritize risk across Microsoft 365",
+      "Identify Vulnerabilities and Lock Down Sensitive Data"
+     ],
+     "logo": "assets/logos/365.svg",
+     "badge": "lock"
+    },
+    {
+     "name": "Cloud Data Security",
+     "href": "cloud-data-security.html",
+     "desc": "Protect sensitive data in the cloud, including Office 365, Azure AD, OneDrive, Amazon S3, Dropbox, G Suite and more.",
+     "keys": [
+      "Protect sensitive data in the Cloud"
+     ],
+     "icon": "cloud"
+    },
+    {
+     "name": "Ransomware Protection",
+     "href": "ransomware-protection-solution.html",
+     "desc": "Improve your ransomware attack protection capabilities and safeguard your on-premise and cloud data with Lepide.",
+     "keys": [
+      "Reduce your attack surface",
+      "Detect ransomware attacks",
+      "Respond and recover",
+      "Ransomware protection starts with your attack surface",
+      "Identify and disable inactive users",
+      "Users with excessive permissions",
+      "Open shares",
+      "Detect the spread of ransomware",
+      "Detect failed file reads",
+      "Spot files being renamed",
+      "Identify changes in user behavior",
+      "Respond to ransomware attacks in real time",
+      "Dedicated ransomware threat model",
+      "Identify the potential damage"
+     ],
+     "icon": "ransom"
+    },
+    {
+     "name": "Remote Worker Security",
+     "href": "remote-worker-monitoring.html",
+     "desc": "Maintain data protection and compliance with a remote workforce by analyzing user behavior and detecting risk early.",
+     "keys": [
+      "Ensure Data Security with Remote Workers",
+      "Maintain Data Security",
+      "Detect Risk Early",
+      "Boost Productivity",
+      "Screen Recording of Remote Workers",
+      "Monitor employee interactions with sensitive data",
+      "Real time alerts for anomalous User behaviors",
+      "Detect and respond to threats",
+      "Audit and monitor logon/logoff activities",
+      "Self service portal for Active Directory password resets"
+     ],
+     "icon": "remote"
+    },
+    {
+     "name": "Zero Trust",
+     "href": "zero-trust.html",
+     "desc": "Know where your sensitive data is, see who has access to it, and limit access based on what data they need to do their jobs.",
+     "keys": [
+      "Locate and Classify Sensitive Data",
+      "Limit Access to Sensitive Data Based on what Your Employees Need",
+      "Track and Alert on Permission Changes"
+     ],
+     "icon": "zt"
+    }
+   ]
+  },
+  {
+   "id": "identity",
+   "title": "Identity Access Management",
+   "items": [
+    {
+     "name": "Active Directory Security",
+     "href": "active-directory-security-tool.html",
+     "desc": "Disrupt attack paths and secure Active Directory by finding and fixing vulnerable security states, and detecting and responding to threats in real time.",
+     "keys": [
+      "Add more intelligence to your Active Directory security",
+      "Reduce your threat surface area & minimize downtime",
+      "Simplify IT Tasks",
+      "Threat Surface",
+      "Track and store all Active Directory events for future investigations",
+      "Easily audit the structure of your Active Directory",
+      "Who Really Has Administrative Access?"
+     ],
+     "logo": "assets/logos/ad.svg",
+     "badge": "lock"
+    },
+    {
+     "name": "Active Directory Self Service",
+     "href": "active-directory-self-service.html",
+     "desc": "Empower Active Directory end users for self-password resets and self-account unlocks through a web-based application.",
+     "keys": [
+      "Lepide Active Directory Self Service",
+      "Prevent Breaches",
+      "Empower Your IT",
+      "Report on Activity",
+      "Prevent Brute Force Attacks and Compromised Users",
+      "Delegate Active Directory Updates and Password Resets",
+      "Give Users the Ability to Unlock Accounts",
+      "Remind Your Users When Their Passwords are Due to Expire",
+      "1,000 + customers in over 120 countries are using Lepide"
+     ],
+     "logo": "assets/logos/ad.svg",
+     "badge": "key"
+    },
+    {
+     "name": "Manage Inactive AD Accounts",
+     "href": "active-directory-cleanup.html",
+     "desc": "Lepide Active Directory Cleaner allows you to track inactive users and computer accounts and clean up them by disabling, deleting, moving or resetting passwords.",
+     "keys": [
+      "Active Directory Cleanup software",
+      "How we cleanup inactive Active Directory accounts",
+      "Find inactive user accounts",
+      "Get a quick overview of your entire network",
+      "Manage your inactive accounts",
+      "Schedule and automate AD Clean-up actions",
+      "Generate comprehensive reports"
+     ],
+     "logo": "assets/logos/ad.svg",
+     "badge": "clock"
+    },
+    {
+     "name": "AD Password Expiry Notifications",
+     "href": "password-expiration-notification.html",
+     "desc": "Effortless password expiration reminders for Active Directory users. Try our easy-to-use notification tool now.",
+     "keys": [
+      "Password Expiration Notification tool",
+      "Automate password reminders to free up your IT team",
+      "Clean up passwords that never expire",
+      "Generate comprehensive password reports in seconds"
+     ],
+     "logo": "assets/logos/ad.svg",
+     "badge": "bell"
+    },
+    {
+     "name": "Privileged Access Management",
+     "href": "privileged-access-management.html",
+     "desc": "Strengthen security, control user privileges, and maintain compliance with our powerful privileged access management solution for ultimate protection.",
+     "keys": [
+      "Identify Your Privileged Users",
+      "Ensure a Smooth PAM Deployment",
+      "Understand Your Privileged User Behavior",
+      "Understand User Behavior at the Data Level"
+     ],
+     "icon": "pam"
+    }
+   ]
+  },
+  {
+   "id": "compliance",
+   "title": "Compliance",
+   "items": [
+    {
+     "name": "PCI DSS Compliance",
+     "href": "pci-compliance.html",
+     "desc": "Prepare for the PCI compliance audit regulations by utilizing the numerous pre-defined PCI audit reports contained within Lepide.",
+     "keys": [
+      "Detect excessive access to cardholder data",
+      "Monitor privileged users and suspicious activity",
+      "Strengthen PCI DSS auditing and accountability",
+      "How Lepide helps support PCI DSS security requirements",
+      "Restrict access to system components and cardholder data by business need to know",
+      "Identify users and authenticate access to system components",
+      "Log and monitor all access to system components and cardholder data",
+      "Protect stored account data",
+      "Test security of systems and networks regularly",
+      "Restrict physical and logical access",
+      "Incident response and monitoring",
+      "How Lepide helps strengthen PCI DSS compliance and security",
+      "Detect excessive access to cardholder and payment data",
+      "Monitor privileged users and suspicious activity"
+     ],
+     "icon": "card"
+    },
+    {
+     "name": "GDPR Compliance",
+     "href": "gdpr-compliance.html",
+     "desc": "Prepare for the GDPR compliance audit regulations by utilizing the numerous pre-defined GDPR audit reports contained within Lepide.",
+     "keys": [
+      "Detect excessive access to personal and sensitive data",
+      "Strengthen GDPR auditing and accountability",
+      "How Lepide helps support GDPR security requirements",
+      "Security of processing",
+      "Records of processing activities",
+      "Notification of a personal data breach",
+      "Integrity and confidentiality of personal data",
+      "Data protection by design and by default",
+      "Accountability principle",
+      "Access control and user accountability",
+      "How Lepide helps strengthen GDPR compliance and security",
+      "Detect excessive access to personal and sensitive data"
+     ],
+     "icon": "eu"
+    },
+    {
+     "name": "CCPA Compliance",
+     "href": "ccpa-compliance.html",
+     "desc": "Prepare your organization for CCPA compliance with Lepide Data Security Platform. Predefined CCPA compliance audit reports and ongoing data classification, access governance and user behavior analytics.",
+     "keys": [
+      "Detect excessive access to consumer and personal data",
+      "Monitor access to sensitive consumer information",
+      "Strengthen CCPA auditing and accountability",
+      "How Lepide helps support CCPA security requirements",
+      "Implement and maintain reasonable security procedures and practices",
+      "Protect personal information from unauthorized access, disclosure, or theft",
+      "Consumer right to know what personal information is collected and accessed",
+      "Consumer right to delete personal information",
+      "Consumer right to limit disclosure and access to personal information",
+      "Accountability and monitoring of access to personal information",
+      "Detect and respond to unauthorized access or misuse of personal information",
+      "Monitor privileged users and authentication activity",
+      "How Lepide helps strengthen CCPA compliance and security",
+      "Detect excessive access to consumer and personal data"
+     ],
+     "icon": "privacy"
+    },
+    {
+     "name": "SOX Compliance",
+     "href": "sox-compliance.html",
+     "desc": "Prepare for the SOX compliance audit regulations by utilizing the numerous pre-defined SOX audit reports contained within Lepide.",
+     "keys": [
+      "Detect excessive access to financial data",
+      "Strengthen SOX auditing and accountability",
+      "How Lepide helps support SOX security requirements",
+      "Corporate responsibility for financial reports",
+      "Management assessment of internal controls",
+      "Audit trails and accountability",
+      "Change management and monitoring",
+      "Access control and least privilege",
+      "Incident detection and investigations",
+      "Account management and accountability",
+      "How Lepide helps strengthen SOX compliance and security",
+      "Detect excessive access to financial and operational data",
+      "Monitor privileged users and suspicious activity"
+     ],
+     "icon": "report"
+    },
+    {
+     "name": "GLBA Compliance",
+     "href": "glba-compliance.html",
+     "desc": "Prepare for the GLBA compliance audit regulations by utilizing the numerous pre-defined GLBA audit reports contained within Lepide.",
+     "keys": [
+      "Detect excessive access to customer and financial data",
+      "Strengthen GLBA auditing and accountability",
+      "How Lepide helps support GLBA security requirements",
+      "Protect customer information through administrative, technical, and physical safeguards",
+      "Identify and assess risks to customer information",
+      "Design and implement safeguards to control identified risks",
+      "Monitor and log user activity relating to customer information",
+      "Detect, prevent, and respond to attacks or system failures",
+      "Monitor authorized users and access rights",
+      "Protect against unauthorized access to customer information",
+      "Maintain oversight of information security programs",
+      "How Lepide helps strengthen GLBA compliance and security",
+      "Detect excessive access to customer and financial data"
+     ],
+     "icon": "coins"
+    },
+    {
+     "name": "HIPAA Compliance",
+     "href": "hipaa-compliance.html",
+     "desc": "Prepare for the HIPAA compliance audit regulations by utilizing the numerous pre-defined HIPAA audit reports contained within Lepide.",
+     "keys": [
+      "Detect excessive access to PHI and sensitive patient data",
+      "Strengthen HIPAA auditing and accountability",
+      "How Lepide helps support HIPAA security requirements",
+      "Audit controls",
+      "Integrity controls",
+      "Information system activity review",
+      "Security incident procedures",
+      "Workforce security",
+      "Person or entity authentication",
+      "How Lepide helps strengthen HIPAA compliance and security",
+      "Detect excessive access to PHI and sensitive patient data"
+     ],
+     "icon": "medfile"
+    },
+    {
+     "name": "FISMA Compliance",
+     "href": "fisma-compliance.html",
+     "desc": "Prepare for the FISMA compliance audit regulations by utilizing the numerous pre-defined FISMA audit reports contained within Lepide.",
+     "keys": [
+      "Detect excessive access to sensitive government data",
+      "Strengthen FISMA auditing and accountability",
+      "How Lepide helps support FISMA security requirements",
+      "Audit and accountability",
+      "Identification and authentication",
+      "Least privilege",
+      "Security continuous monitoring",
+      "Incident response",
+      "Account management",
+      "Monitoring access to sensitive data",
+      "Privileged account monitoring",
+      "How Lepide helps strengthen FISMA compliance and security"
+     ],
+     "icon": "flag"
+    },
+    {
+     "name": "CMMC Compliance",
+     "href": "cmmc-compliance.html",
+     "desc": "Achieve and maintain CMMC compliance with real time alerts, pre-defined reports and proactive user behavior analytics",
+     "keys": [
+      "Detect excessive access to Controlled Unclassified Information",
+      "Strengthen CMMC auditing and accountability",
+      "How Lepide helps support CMMC security requirements",
+      "Limit system access to authorized users, processes, and devices",
+      "Review and update logged events",
+      "Monitor and control remote access sessions",
+      "Identify information system users, processes acting on behalf of users, and devices",
+      "Track, review, approve, and audit changes to systems",
+      "How Lepide helps strengthen CMMC compliance and security",
+      "Detect excessive access to Controlled Unclassified Information",
+      "Accelerate investigations and incident response",
+      "Strengthen auditing and accountability across hybrid environments"
+     ],
+     "icon": "levels"
+    },
+    {
+     "name": "CJIS Compliance",
+     "href": "cjis-compliance.html",
+     "desc": "Discover, classify, analyze, protect and audit criminal justice information with Lepide Data Security Platform to meet CJIS compliance",
+     "keys": [
+      "Detect excessive access to criminal justice information",
+      "Strengthen CJIS auditing and accountability",
+      "How Lepide helps support CJIS security requirements",
+      "Auditing and accountability",
+      "Identification and authentication",
+      "Least privilege and account management",
+      "Incident response",
+      "Media protection and data monitoring",
+      "Privileged account monitoring",
+      "How Lepide helps strengthen CJIS compliance and security",
+      "Detect excessive access to criminal justice information",
+      "Monitor privileged users and suspicious activity"
+     ],
+     "icon": "finger"
+    },
+    {
+     "name": "ISO Compliance",
+     "href": "iso-compliance.html",
+     "desc": "Ensure compliance with ISO 27001 by utilizing numerous pre-defined compliance audit reports contained within Lepide.",
+     "keys": [
+      "Detect excessive access to sensitive and regulated data",
+      "Strengthen ISO 27001 auditing and accountability",
+      "How Lepide helps support ISO 27001 security requirements",
+      "User access management",
+      "Privileged access management",
+      "Logging and monitoring",
+      "Protection from malware and suspicious activity",
+      "Operations security",
+      "Information security incident management",
+      "Information security continuity",
+      "Compliance and accountability",
+      "Monitoring access to sensitive data"
+     ],
+     "icon": "globe"
+    }
+   ]
+  },
+  {
+   "id": "industry",
+   "title": "Industry",
+   "items": [
+    {
+     "name": "Finance/Banking Industry",
+     "href": "industry-finance.html",
+     "desc": "Protect sensitive financial and customer data with the Lepide Data Security Platform for auditing, threat detection, and access governance.",
+     "keys": [
+      "Detect excessive access",
+      "Monitor privileged users",
+      "Strengthen least privilege",
+      "How Lepide helps financial institutions reduce identity and data risk",
+      "Reduce insider and privileged access risk",
+      "Detect suspicious activity across hybrid environments",
+      "Strengthen least privilege and access governance",
+      "Simplify audit and compliance reporting"
+     ],
+     "icon": "bank"
+    },
+    {
+     "name": "Healthcare Industry",
+     "href": "industry-healthcare.html",
+     "desc": "The Lepide Data Security Platform helps healthcare organizations protect patient data, monitor access, and support HIPAA compliance.",
+     "keys": [
+      "Detect hidden access to PHI",
+      "Reduce ransomware exposure",
+      "Track privileged and permission changes",
+      "How Lepide helps healthcare organizations reduce identity and data risk",
+      "Reduce ransomware risk across hybrid environments",
+      "Find excessive access to PHI and sensitive data",
+      "Accelerate incident response and investigations",
+      "Simplify HIPAA and compliance reporting"
+     ],
+     "icon": "health"
+    },
+    {
+     "name": "Education Industry",
+     "href": "industry-education.html",
+     "desc": "Protect sensitive student and research data with the Lepide Data Security Platform for auditing, access governance, and threat detection.",
+     "keys": [
+      "Find hidden risks",
+      "Reduce ransomware exposure",
+      "Track permission changes",
+      "How Lepide helps educational institutions reduce identity and data risk",
+      "Reduce ransomware exposure before it spreads",
+      "Find excessive access to student and research data",
+      "Simplify audits and compliance reporting",
+      "Identify dormant and risky accounts"
+     ],
+     "icon": "edu"
+    },
+    {
+     "name": "Government",
+     "href": "industry-government.html",
+     "desc": "Secure government and public sector data with the Lepide Data Security Platform for auditing, threat detection, and compliance.",
+     "keys": [
+      "Detect excessive access to government data",
+      "Reduce ransomware and insider risk",
+      "Simplify compliance and audit reporting",
+      "How Lepide helps state and local government agencies reduce identity and data risk",
+      "Reduce ransomware exposure across government environments",
+      "Find excessive access to sensitive government data",
+      "Detect suspicious activity and accelerate investigations",
+      "Simplify CJIS, NIST, and compliance reporting"
+     ],
+     "icon": "gov"
+    },
+    {
+     "name": "Technology Sector",
+     "href": "industry-technology.html",
+     "desc": "Helping technology organizations of every size to secure sensitive data and meet compliance demands.",
+     "keys": [
+      "Secure sensitive data",
+      "Maintain system uptime",
+      "Achieve and stay compliant",
+      "How Lepide helps in the Technology Industry",
+      "Spot and address risks to your security",
+      "React faster with real time alerts",
+      "Investigate security incidents with ease",
+      "Easily achieve and maintain compliance",
+      "See how Lepide helps you achieve compliance"
+     ],
+     "icon": "chip"
+    }
+   ]
+  },
+  {
+   "id": "it-management",
+   "title": "IT Management",
+   "items": [
+    {
+     "name": "IT Operations",
+     "href": "it-operations.html",
+     "desc": "Lepide IT operations solutions help you reduce repetitive IT tasks, resolve issues faster, and gain complete visibility across your environment.",
+     "keys": [
+      "Lepide provides the visibility and control you’ve been missing",
+      "Resolve account lockouts with ease",
+      "Simplify access reviews",
+      "Quick and simple audit reports"
+     ],
+     "icon": "gear"
+    },
+    {
+     "name": "Restore Deleted Objects",
+     "href": "restore-deleted-ad-objects.html",
+     "desc": "Lepide helps you to restore deleted AD objects from the regular backups of Active Directory states.",
+     "keys": [
+      "How to restore deleted AD objects with Lepide",
+      "Restore objects from tombstone state",
+      "Active Directory object restoration",
+      "Group Policy object restoration",
+      "Report from backup snapshots"
+     ],
+     "logo": "assets/logos/ad.svg",
+     "badge": "restore"
+    },
+    {
+     "name": "Rollback Unwanted Changes",
+     "href": "rollback-active-directory-changes.html",
+     "desc": "Rollback the Active Directory changes back to their original state as quickly as possible with Lepide Data Security Platform",
+     "keys": [
+      "Rollback Active Directory and Group Policy changes",
+      "Capture backup snapshots",
+      "Easily roll back changes"
+     ],
+     "logo": "assets/logos/ad.svg",
+     "badge": "undo"
+    },
+    {
+     "name": "Session Recording",
+     "href": "session-recording.html",
+     "desc": "Monitor multiple systems and computers in real time with screen recording. Take action when you see something happening that you don’t like.",
+     "keys": [
+      "Session Recording",
+      "Maintain Data Security",
+      "Detect Risk Early",
+      "Boost Productivity"
+     ],
+     "icon": "rec"
+    },
+    {
+     "name": "Server Health Check",
+     "href": "health-monitoring.html",
+     "desc": "Monitor the health of Active Directory, Exchange Server and SQL Servers with Lepide Data Security Platform through instant alerts on critical situations.",
+     "keys": [
+      "Server Health Check",
+      "How We Help in Monitoring Health of Your Critical IT Systems",
+      "Active Directory Health Check",
+      "Exchange Server Health Check",
+      "SQL Server Health Check"
+     ],
+     "icon": "pulse"
+    }
+   ]
+  }
+ ]
+}

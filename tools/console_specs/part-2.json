@@ -1,0 +1,1565 @@
+[
+ {
+  "file": "sharepoint-auditing-1.svg",
+  "source": "external-data-sharing-sharepoint.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "SharePoint",
+   "External Data Sharing (SharePoint)"
+  ],
+  "title": "External Data Sharing (SharePoint)",
+  "desc": "Shows SharePoint objects that have been shared with external users.",
+  "chips": [
+   [
+    "SharePoint",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Object Path",
+   "Shared With",
+   "Shared By",
+   "When"
+  ],
+  "widths": [
+   "22%",
+   "30%",
+   "22%",
+   "26%"
+  ],
+  "rows": [
+   [
+    "lepide.sharepoint…",
+    "syedlepide@gma…",
+    "syed@lepide.com",
+    "01-03-2025 09:14:17"
+   ],
+   [
+    "lepide.sharepoint…",
+    "datatheft@outlo…",
+    "simon@lepide.com",
+    "01-03-2025 10:24:01"
+   ],
+   [
+    "lepide.sharepoint…",
+    "gemma.hayes@li…",
+    "gemma@lepide.com",
+    "01-03-2025 10:24:57"
+   ],
+   [
+    "lepide.sharepoint…",
+    "chris.meles@gma…",
+    "james@lepide.com",
+    "01-03-2025 11:00:42"
+   ],
+   [
+    "lepide.sharepoint…",
+    "insider.threat@g…",
+    "simon@lepide.com",
+    "01-03-2025 15:55:01"
+   ]
+  ]
+ },
+ {
+  "file": "sharepoint-auditing-2.svg",
+  "source": "all-intiraction-sharepoint.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "SharePoint",
+   "All Interactions (SharePoint)"
+  ],
+  "title": "All Interactions (SharePoint)",
+  "desc": "Shows all user interactions with SharePoint content.",
+  "chips": [
+   [
+    "SharePoint",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Who",
+   "Operation",
+   "Content Type",
+   "Compliance"
+  ],
+  "widths": [
+   "22%",
+   "22%",
+   "30%",
+   "26%"
+  ],
+  "rows": [
+   [
+    "LPDE4\\Marty.Byrde",
+    "Document Copied",
+    "Credit Card - Diner's Club",
+    "CCPA, GDPR, PCI …"
+   ],
+   [
+    "LPDE4\\Marty.Byrde",
+    "Document Moved",
+    "Credit Card - Amex",
+    "CCPA, GDPR, PCI …"
+   ],
+   [
+    "LPDE4\\Neal.Gamby",
+    "Folder Renamed",
+    "No Sensitive Content",
+    "N/A"
+   ],
+   [
+    "LPDE4\\Neal.Gamby",
+    "Folder Created",
+    "No Sensitive Content",
+    "N/A"
+   ],
+   [
+    "LPDE4\\Lee.Russell",
+    "Document Copied",
+    "Protected Health Information",
+    "HIPAA, GDPR, CCPA"
+   ]
+  ]
+ },
+ {
+  "file": "sharepoint-auditing-3.svg",
+  "source": "permission-changes-sharepoint.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "SharePoint",
+   "Permission Changes (SharePoint)"
+  ],
+  "title": "Permission Changes (SharePoint)",
+  "desc": "Shows permissions granted and removed on SharePoint objects.",
+  "chips": [
+   [
+    "SharePoint",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Email ID",
+   "Object Type",
+   "When",
+   "Operation"
+  ],
+  "widths": [
+   "32%",
+   "16%",
+   "28%",
+   "24%"
+  ],
+  "rows": [
+   [
+    "Jamse@lepideCorp1.onmicrosoft.com",
+    "Document",
+    "27-09-2023 08:19:51 AM",
+    {
+     "pill": "Permission Granted",
+     "tone": "ok"
+    }
+   ],
+   [
+    "Ash@lepideCorp1.onmicrosoft.com",
+    "Item",
+    "19-04-2023 02:03:31 AM",
+    {
+     "pill": "Permission Removed",
+     "tone": "med"
+    }
+   ],
+   [
+    "Hank@lepideCorp1.onmicrosoft.com",
+    "Folder",
+    "15-05-2023 12:17:01 PM",
+    {
+     "pill": "Permission Removed",
+     "tone": "med"
+    }
+   ],
+   [
+    "Joel@lepideCorp1.onmicrosoft.com",
+    "Document",
+    "27-09-2023 08:15:51 AM",
+    {
+     "pill": "Permission Granted",
+     "tone": "ok"
+    }
+   ],
+   [
+    "Paul@lepideCorp1.onmicrosoft.com",
+    "Folder",
+    "20-11-2023 08:30:51 PM",
+    {
+     "pill": "Permission Granted",
+     "tone": "ok"
+    }
+   ]
+  ]
+ },
+ {
+  "file": "sharepoint-auditing-4.svg",
+  "source": "exessive-permissions.jpg",
+  "module": "trust",
+  "crumb": [
+   "Home",
+   "Lepide Trust",
+   "Reports",
+   "Permissions",
+   "Excessive Permissions"
+  ],
+  "title": "Excessive Permissions",
+  "desc": "Shows accounts holding more access than they need, with their effective permissions.",
+  "chips": [],
+  "cols": [
+   "Account",
+   "Effective permission",
+   "Read",
+   "Change",
+   "Full"
+  ],
+  "widths": [
+   "24%",
+   "36%",
+   "13%",
+   "14%",
+   "13%"
+  ],
+  "rows": [
+   [
+    "lpde4\\justin.hammer",
+    "Full Control",
+    {
+     "check": true
+    },
+    {
+     "check": true
+    },
+    {
+     "check": true
+    }
+   ],
+   [
+    "lpde4\\kelly.maxwell",
+    "Delete subfolders and file…",
+    {
+     "check": true
+    },
+    {
+     "check": true
+    },
+    ""
+   ],
+   [
+    "lpde4\\lilly.diana",
+    "Read permissions, Chang…",
+    {
+     "check": true
+    },
+    {
+     "check": true
+    },
+    ""
+   ],
+   [
+    "lpde4\\john.smith",
+    "List folder / read data, Rea…",
+    {
+     "check": true
+    },
+    {
+     "check": true
+    },
+    ""
+   ]
+  ]
+ },
+ {
+  "file": "sharepoint-auditing-5.svg",
+  "source": "configuration-changes-sharepoint.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "SharePoint",
+   "Configuration Changes (SharePoint)"
+  ],
+  "title": "Configuration Changes (SharePoint)",
+  "desc": "Shows configuration changes and activity on SharePoint objects.",
+  "chips": [
+   [
+    "SharePoint",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Object Name",
+   "Who",
+   "When",
+   "Operation"
+  ],
+  "widths": [
+   "24%",
+   "24%",
+   "28%",
+   "24%"
+  ],
+  "rows": [
+   [
+    "NFForm.xml",
+    "app@sharepoint",
+    "27-09-2023 08:19:51 AM",
+    "Accessed"
+   ],
+   [
+    "NFForm.xml",
+    "app@sharepoint",
+    "19-04-2023 02:03:31 AM",
+    "Accessed"
+   ],
+   [
+    "Healthcare",
+    "simon@lepidesof…",
+    "15-05-2023 12:17:01 PM",
+    "Site Collection …"
+   ],
+   [
+    "http://lepidesharep…",
+    "simon@lepidesof…",
+    "27-09-2023 08:15:51 AM",
+    "Page Prefetched"
+   ],
+   [
+    "Financial report.csv",
+    "james@lepidesof…",
+    "20-11-2023 08:30:51 PM",
+    "Accessed"
+   ]
+  ]
+ },
+ {
+  "file": "sharepoint-auditing-6.svg",
+  "source": "user-profile-changes-sharepoint.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "SharePoint",
+   "User Profile Changes (SharePoint)"
+  ],
+  "title": "User Profile Changes (SharePoint)",
+  "desc": "Shows changes made to SharePoint user profiles.",
+  "chips": [
+   [
+    "SharePoint",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Who",
+   "Site URL",
+   "When",
+   "Operation"
+  ],
+  "widths": [
+   "20%",
+   "24%",
+   "28%",
+   "28%"
+  ],
+  "rows": [
+   [
+    "John Smith",
+    "lepide.com.sharepo…",
+    "27-09-2023 08:19:51 AM",
+    "User Job Title Modified"
+   ],
+   [
+    "Sherice Reynolds",
+    "lepide.com.sharepo…",
+    "19-04-2023 02:03:31 AM",
+    "User Department Up…"
+   ],
+   [
+    "Neil Phillips",
+    "lepide.com.sharepo…",
+    "15-05-2023 12:17:01 PM",
+    "User Profile Updated"
+   ],
+   [
+    "Shamima Jacobs",
+    "lepide.com.sharepo…",
+    "27-09-2023 08:15:51 AM",
+    "User Manager Changed"
+   ],
+   [
+    "James Robinson",
+    "lepide.com.sharepo…",
+    "20-11-2023 08:30:51 PM",
+    "User Department Up…"
+   ]
+  ]
+ },
+ {
+  "file": "sharepoint-auditing-7.svg",
+  "source": "permission-changes-filter.jpg",
+  "module": "auditor",
+  "type": "dialog",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "SharePoint",
+   "Modify Filters"
+  ],
+  "title": "Modify Filters",
+  "desc": "Shows the filter options available when narrowing a SharePoint permission changes report.",
+  "kick": "Filter by Operation",
+  "blocks": [
+   {
+    "kind": "fields",
+    "items": [
+     [
+      "Filter Criteria",
+      "Include"
+     ]
+    ]
+   },
+   {
+    "kind": "checks",
+    "items": [
+     [
+      "Permissions Granted",
+      false
+     ],
+     [
+      "Permissions Revoked",
+      false
+     ]
+    ]
+   },
+   {
+    "kind": "actions",
+    "items": [
+     [
+      "Cancel",
+      false
+     ],
+     [
+      "Apply",
+      true
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "file": "sharepoint-auditing-8.svg",
+  "source": "stale-data-m365.jpg",
+  "module": "identify",
+  "crumb": [
+   "Home",
+   "Lepide Identify",
+   "Reports",
+   "Microsoft 365",
+   "Stale Data"
+  ],
+  "title": "Stale Data",
+  "desc": "Shows sites that contain stale data, with folder size and stale item count.",
+  "chips": [],
+  "cols": [
+   "Object Name",
+   "Object Type",
+   "Folder Size",
+   "Stale Count"
+  ],
+  "widths": [
+   "34%",
+   "22%",
+   "22%",
+   "22%"
+  ],
+  "rows": [
+   [
+    "Budget forecast",
+    "Site",
+    "47.00MB",
+    "401"
+   ],
+   [
+    "Shareholders",
+    "Site",
+    "15.00KB",
+    "3"
+   ],
+   [
+    "Projections",
+    "Site",
+    "85.22MB",
+    "845"
+   ],
+   [
+    "Marketing plan 2026",
+    "Site",
+    "12.74MB",
+    "217"
+   ]
+  ]
+ },
+ {
+  "file": "detect-and-prevent-insider-threats-story-1.svg",
+  "source": "lepide-detect.jpg",
+  "module": "detect",
+  "type": "board",
+  "crumb": [
+   "Home",
+   "Lepide Detect"
+  ],
+  "title": "Lepide Detect",
+  "desc": "Shows detected anomalies, live anomaly feed, alerts by criticality and risk assessment.",
+  "cols": 2,
+  "widgets": [
+   {
+    "kind": "line",
+    "title": "Anomalies Detected",
+    "labels": [
+     "Mar 5",
+     "Mar 6",
+     "Mar 7",
+     "Mar 8",
+     "Mar 9",
+     "Mar 10"
+    ],
+    "series": [
+     {
+      "name": "Anomalies",
+      "values": [
+       14,
+       13,
+       19,
+       17,
+       70,
+       11
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "feed",
+    "title": "Anomalies - Live Feed",
+    "items": [
+     [
+      "Anomaly Detected",
+      "Idep\\Neal.gamby Logoff 1 object(s) at 09/07/2024 22:06:42 from DMD01…",
+      "09-07-2024 10:06:42 PM",
+      "hi"
+     ],
+     [
+      "Anomaly Detected",
+      "Idep\\Neal.gamby Session Locked 1 object(s) at 09/07/2024 22:06:37 from RD…",
+      "09-07-2024 10:06:37 PM",
+      "hi"
+     ],
+     [
+      "Anomaly Detected",
+      "Idep\\Neal.gamby Disconnected to the Remote Terminal or remote Desktop…",
+      "",
+      "hi"
+     ],
+     [
+      "Anomaly Detected",
+      "Idep\\Neal.gamby Interactive Logon 1 object(s) at 09/07/2024 22:06:27 from…",
+      "",
+      "hi"
+     ]
+    ]
+   },
+   {
+    "kind": "bar",
+    "title": "Alerts by Criticality",
+    "labels": [
+     "Mar 5",
+     "Mar 6",
+     "Mar 7",
+     "Mar 8",
+     "Mar 9",
+     "Mar 10"
+    ],
+    "series": [
+     {
+      "name": "Low",
+      "values": [
+       5,
+       4,
+       6,
+       6,
+       7,
+       5
+      ]
+     },
+     {
+      "name": "Medium",
+      "values": [
+       3,
+       2,
+       5,
+       6,
+       18,
+       4
+      ]
+     },
+     {
+      "name": "High",
+      "values": [
+       4,
+       2,
+       5,
+       4,
+       27,
+       5
+      ]
+     }
+    ],
+    "colors": [
+     "#3a9d4f",
+     "#f5a800",
+     "#e5231b"
+    ]
+   },
+   {
+    "kind": "area",
+    "title": "Risk Assessment",
+    "labels": [
+     "Mar 5",
+     "Mar 6",
+     "Mar 7",
+     "Mar 8",
+     "Mar 9",
+     "Mar 10"
+    ],
+    "series": [
+     {
+      "name": "Low",
+      "values": [
+       10,
+       30,
+       70,
+       60,
+       40,
+       25
+      ]
+     },
+     {
+      "name": "Medium",
+      "values": [
+       5,
+       40,
+       45,
+       30,
+       15,
+       5
+      ]
+     },
+     {
+      "name": "High",
+      "values": [
+       5,
+       8,
+       10,
+       25,
+       45,
+       70
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "detect-and-prevent-insider-threats-story-2.svg",
+  "source": "policy-management.jpg",
+  "module": "protect",
+  "crumb": [
+   "Home",
+   "Lepide Protect",
+   "Policy Management"
+  ],
+  "title": "Policy Management (Lepide Protect)",
+  "desc": "Shows least privilege policies, whether each is active and the progress of its restoration.",
+  "chips": [],
+  "cols": [
+   "Policy Name",
+   "Active",
+   "Updated",
+   "Action"
+  ],
+  "widths": [
+   "34%",
+   "14%",
+   "20%",
+   "32%"
+  ],
+  "rows": [
+   [
+    "Remove Inactive User…",
+    {
+     "toggle": true
+    },
+    "13/06/2025",
+    {
+     "pill": "Restoration In Progress 75%",
+     "tone": "info"
+    }
+   ],
+   [
+    "Least privilege - finan…",
+    {
+     "toggle": true
+    },
+    "13/06/2025",
+    {
+     "pill": "Restoration Completed 100%",
+     "tone": "ok"
+    }
+   ],
+   [
+    "Least privilege - techn…",
+    {
+     "toggle": true
+    },
+    "13/06/2025",
+    {
+     "pill": "Restoration In Progress 92 %",
+     "tone": "info"
+    }
+   ],
+   [
+    "Least privilege - mark…",
+    {
+     "toggle": true
+    },
+    "13/06/2025",
+    {
+     "pill": "Restoration Completed 100%",
+     "tone": "ok"
+    }
+   ]
+  ]
+ },
+ {
+  "file": "detect-and-prevent-insider-threats-story-3.svg",
+  "source": "all-envirenment-changes-la.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "All Environments",
+   "All Environment Changes"
+  ],
+  "title": "All Environment Changes",
+  "desc": "Shows changes made across Active Directory, Exchange Server and Azure Active Directory.",
+  "chips": [],
+  "cols": [
+   "Component Name",
+   "Who",
+   "When",
+   "Operation"
+  ],
+  "widths": [
+   "26%",
+   "26%",
+   "26%",
+   "22%"
+  ],
+  "rows": [
+   [
+    "Active Directory",
+    "lpde4\\Marty.Byrde",
+    "01-05-2025 11:23:34",
+    "Properties M…"
+   ],
+   [
+    "Active Directory",
+    "lpde4\\Neal.Gamby",
+    "01-05-2025 11:19:53",
+    "Interactive L…"
+   ],
+   [
+    "Exchange Server",
+    "lpde4\\Neal.Gamby",
+    "01-05-2025 11:10:26",
+    "Properties M…"
+   ],
+   [
+    "Azure Active Directory",
+    "lpde4\\Lee.Russell",
+    "01-05-2025 11:02:18",
+    "User Logged in"
+   ]
+  ]
+ },
+ {
+  "file": "detect-and-prevent-insider-threats-story-4.svg",
+  "source": "alert-configuration.jpg",
+  "module": "detect",
+  "crumb": [
+   "Home",
+   "Lepide Detect",
+   "Alert Configuration"
+  ],
+  "title": "Alert Configuration",
+  "desc": "Shows configured threat alerts and whether each is enabled.",
+  "chips": [],
+  "cols": [
+   "Alert Name",
+   "Description",
+   "Status",
+   "Action"
+  ],
+  "widths": [
+   "38%",
+   "22%",
+   "18%",
+   "22%"
+  ],
+  "rows": [
+   [
+    "Potential brute force attack",
+    "",
+    {
+     "pill": "Disabled",
+     "tone": "hi"
+    },
+    {
+     "link": "Save  Edit"
+    }
+   ],
+   [
+    "Mass delete behaviors (OU)",
+    "",
+    {
+     "pill": "Disabled",
+     "tone": "hi"
+    },
+    {
+     "link": "Edit"
+    }
+   ],
+   [
+    "Mass delete behaviors (User)",
+    "",
+    {
+     "pill": "Disabled",
+     "tone": "hi"
+    },
+    {
+     "link": "Edit"
+    }
+   ],
+   [
+    "Potential business disruption",
+    "",
+    {
+     "pill": "Disabled",
+     "tone": "hi"
+    },
+    {
+     "link": "Edit"
+    }
+   ]
+  ]
+ },
+ {
+  "file": "detect-and-prevent-insider-threats-story-5.svg",
+  "source": "ccpa-dashboard.jpg",
+  "module": "grid",
+  "type": "board",
+  "crumb": [
+   "Home",
+   "Dashboards",
+   "CCPA Dashboard"
+  ],
+  "title": "CCPA Dashboard",
+  "desc": "Shows sensitive data by type, anomalous user behavior, risk reduction and excessive permissions for CCPA data.",
+  "cols": 2,
+  "widgets": [
+   {
+    "kind": "bar",
+    "title": "Sensitive Data by Type - CCPA",
+    "labels": [
+     "Zip code",
+     "US Passport number",
+     "US driver's license",
+     "Email address",
+     "Social security number",
+     "Direct phone"
+    ],
+    "values": [
+     34,
+     46,
+     55,
+     106,
+     32,
+     84
+    ],
+    "colors": [
+     "#ff0000",
+     "#ffc000",
+     "#3a7d22",
+     "#45b0e0",
+     "#7a1f6e",
+     "#595959"
+    ]
+   },
+   {
+    "kind": "feed",
+    "title": "Live Feed - Anomalous User Behavior - CCPA Data",
+    "items": [
+     [
+      "Anomaly Detected",
+      "Idep\\Neal.gamby copied 1 object(s) at 09/07/2024 22:06:42 from DMD01…",
+      "09-07-2024 10:06:42 PM",
+      "hi"
+     ],
+     [
+      "Anomaly Detected",
+      "Idep\\Neal.gamby deleted 12 object(s) at 09/07/2024 22:06:37 from RD…",
+      "09-07-2024 10:06:37 PM",
+      "hi"
+     ],
+     [
+      "Anomaly Detected",
+      "Idep\\Neal.gamby 7 failed access attempts on files containing CCPA data at…",
+      "",
+      "hi"
+     ],
+     [
+      "Anomaly Detected",
+      "Idep\\Neal.gamby copied 17 object(s) containing CCPA data at 09/07/2024…",
+      "",
+      "hi"
+     ]
+    ]
+   },
+   {
+    "kind": "line",
+    "title": "Measurable Risk Reduction - CCPA",
+    "labels": [
+     "Mar 5",
+     "Mar 6",
+     "Mar 7",
+     "Mar 8",
+     "Mar 9",
+     "Mar 10"
+    ],
+    "series": [
+     {
+      "name": "",
+      "values": [
+       20,
+       55,
+       10,
+       5,
+       12,
+       15
+      ]
+     },
+     {
+      "name": "",
+      "values": [
+       8,
+       15,
+       8,
+       2,
+       45,
+       28
+      ]
+     },
+     {
+      "name": "",
+      "values": [
+       14,
+       5,
+       10,
+       3,
+       6,
+       2
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "area",
+    "title": "Users with Excessive Permissions - CCPA",
+    "labels": [
+     "Mar 5",
+     "Mar 6",
+     "Mar 7",
+     "Mar 8",
+     "Mar 9",
+     "Mar 10"
+    ],
+    "series": [
+     {
+      "name": "",
+      "values": [
+       45,
+       35,
+       70,
+       100,
+       60,
+       70
+      ]
+     },
+     {
+      "name": "",
+      "values": [
+       30,
+       40,
+       45,
+       45,
+       30,
+       10
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "file-server-auditing-1.svg",
+  "source": "all-file-server-interaction.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "File Server",
+   "All File Server Interactions (File Server)"
+  ],
+  "title": "All File Server Interactions (File Server)",
+  "desc": "Shows all file and folder interactions on the file server.",
+  "chips": [
+   [
+    "File Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "When",
+   "Who",
+   "Object name",
+   "Operation"
+  ],
+  "widths": [
+   "28%",
+   "26%",
+   "26%",
+   "20%"
+  ],
+  "rows": [
+   [
+    "19-03-2025 12:07:00",
+    "lpde4\\Marty.Byrde",
+    "Statement.csv",
+    "File Copied"
+   ],
+   [
+    "19-03-2025 12:07:12",
+    "lpde4\\Marty.Byrde",
+    "Manchester Office",
+    "Folder Moved"
+   ],
+   [
+    "19-03-2025 12:07:17",
+    "lpde4\\Neal.Gamby",
+    "New Folder",
+    "Folder Created"
+   ],
+   [
+    "19-03-2025 12:07:32",
+    "lpde4\\Lee.Russell",
+    "Sketch UK.txt",
+    "File Moved"
+   ]
+  ]
+ },
+ {
+  "file": "file-server-auditing-2.svg",
+  "source": "exessive-permissions.jpg",
+  "module": "trust",
+  "crumb": [
+   "Home",
+   "Lepide Trust",
+   "Reports",
+   "File Server",
+   "Excessive Permissions"
+  ],
+  "title": "Excessive Permissions",
+  "desc": "Shows accounts holding more access than they need, with their effective permissions.",
+  "chips": [],
+  "cols": [
+   "Account",
+   "Effective permission",
+   "Read",
+   "Change",
+   "Full"
+  ],
+  "widths": [
+   "24%",
+   "36%",
+   "13%",
+   "14%",
+   "13%"
+  ],
+  "rows": [
+   [
+    "lpde4\\justin.hammer",
+    "Full Control",
+    {
+     "check": true
+    },
+    {
+     "check": true
+    },
+    {
+     "check": true
+    }
+   ],
+   [
+    "lpde4\\kelly.maxwell",
+    "Delete subfolders and file…",
+    {
+     "check": true
+    },
+    {
+     "check": true
+    },
+    ""
+   ],
+   [
+    "lpde4\\lilly.diana",
+    "Read permissions, Chang…",
+    {
+     "check": true
+    },
+    {
+     "check": true
+    },
+    ""
+   ],
+   [
+    "lpde4\\john.smith",
+    "List folder / read data, Rea…",
+    {
+     "check": true
+    },
+    {
+     "check": true
+    },
+    ""
+   ]
+  ]
+ },
+ {
+  "file": "file-server-auditing-3.svg",
+  "source": "open-shares.jpg",
+  "module": "identify",
+  "crumb": [
+   "Home",
+   "Lepide Identify",
+   "Reports",
+   "File Server",
+   "Open Shares (File Server)"
+  ],
+  "title": "Open Shares (File Server)",
+  "desc": "Shows file shares that are open to broad groups and how access is applied.",
+  "chips": [
+   [
+    "File Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Share Folder",
+   "Owner",
+   "Open to",
+   "Open through"
+  ],
+  "widths": [
+   "24%",
+   "24%",
+   "26%",
+   "26%"
+  ],
+  "rows": [
+   [
+    "Budget forecast",
+    "lpde4\\Lee.Russell",
+    "NTAUTHORITY\\Every…",
+    "Directly Applied:N…"
+   ],
+   [
+    "Shareholders",
+    "lpde4\\Lee.Russell",
+    "NTAUTHORITY\\Every…",
+    "Directly Applied:N…"
+   ],
+   [
+    "Projections",
+    "lpde4\\Neal.Gamby",
+    "NTAUTHORITY\\Every…",
+    "Directly Applied:N…"
+   ],
+   [
+    "Marketing plan",
+    "lpde4\\Adminis…",
+    "NTAUTHORITY\\Every…",
+    "Directly Applied:N…"
+   ]
+  ]
+ },
+ {
+  "file": "file-server-auditing-4.svg",
+  "source": "sensitive-data-type.jpg",
+  "module": "identify",
+  "type": "board",
+  "crumb": [
+   "Home",
+   "Lepide Identify",
+   "Reports",
+   "File Server",
+   "Sensitive Data by Type (File Server)"
+  ],
+  "title": "Sensitive Data by Type (File Server)",
+  "desc": "Shows the number of files holding each type of sensitive data on the file server.",
+  "cols": 1,
+  "widgets": [
+   {
+    "kind": "bar",
+    "title": "Sensitive Data by Type",
+    "labels": [
+     "Zip code",
+     "US Passport number",
+     "US driver's license",
+     "Email address",
+     "Social security number",
+     "Direct phone"
+    ],
+    "values": [
+     34,
+     46,
+     55,
+     106,
+     32,
+     84
+    ],
+    "colors": [
+     "#ff0000",
+     "#ffc000",
+     "#3a7d22",
+     "#45b0e0",
+     "#7a1f6e",
+     "#595959"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "active-directory-security-tool-story-1.svg",
+  "source": "all-object-changes-ad.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "Active Directory",
+   "All Object Changes (Active Directory)"
+  ],
+  "title": "All Object Changes (Active Directory)",
+  "desc": "Shows all changes made to Active Directory objects.",
+  "chips": [
+   [
+    "Active Directory",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Who Modified",
+   "When",
+   "Operation",
+   "What"
+  ],
+  "widths": [
+   "20%",
+   "22%",
+   "22%",
+   "36%"
+  ],
+  "rows": [
+   [
+    "Marty.Byrde",
+    "16-01-2024 11:21",
+    "Properties Modified",
+    "Properties Modified : [Us…"
+   ],
+   [
+    "Neal.Gamby",
+    "16-01-2024 11:20",
+    "Member Removed",
+    "Member Removed : CN=…"
+   ],
+   [
+    "Walter.White",
+    "16-01-2024 11:20",
+    "Member Removed",
+    "Member Removed : CN=…"
+   ],
+   [
+    "Ethan.Hunt",
+    "16-01-2024 11:15",
+    "Member Added",
+    "Member Added : CN=De…"
+   ],
+   [
+    "Roy.Petty",
+    "16-01-2024 11:13",
+    "Member Added",
+    "Member Added : CN=De…"
+   ]
+  ]
+ },
+ {
+  "file": "active-directory-security-tool-story-2.svg",
+  "source": "ad-dashboard.jpg",
+  "module": "grid",
+  "type": "board",
+  "crumb": [
+   "Home",
+   "Dashboards",
+   "Active Directory Dashboard"
+  ],
+  "title": "Active Directory Dashboard",
+  "desc": "Shows failed logons, users with admin privileges, group membership changes and risk assessment for Active Directory.",
+  "cols": 2,
+  "widgets": [
+   {
+    "kind": "line",
+    "title": "Failed Logons",
+    "labels": [
+     "Mar 5",
+     "Mar 6",
+     "Mar 7",
+     "Mar 8",
+     "Mar 9"
+    ],
+    "series": [
+     {
+      "name": "Failed Logons",
+      "values": [
+       25,
+       35,
+       35,
+       100,
+       25
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "line",
+    "title": "Users with admin privileges",
+    "labels": [
+     "Mar 5",
+     "Mar 6",
+     "Mar 7",
+     "Mar 8",
+     "Mar 9"
+    ],
+    "series": [
+     {
+      "name": "Users with admin privileges",
+      "values": [
+       20,
+       18,
+       23,
+       26,
+       40
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "line",
+    "title": "Group membership changes",
+    "labels": [
+     "Mar 5",
+     "Mar 6",
+     "Mar 7",
+     "Mar 8",
+     "Mar 9"
+    ],
+    "series": [
+     {
+      "name": "",
+      "values": [
+       15,
+       20,
+       16,
+       8,
+       52
+      ]
+     },
+     {
+      "name": "",
+      "values": [
+       32,
+       15,
+       44,
+       8,
+       22
+      ]
+     },
+     {
+      "name": "",
+      "values": [
+       7,
+       7,
+       11,
+       5,
+       10
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "area",
+    "title": "Risk assessment",
+    "labels": [
+     "Mar 5",
+     "Mar 6",
+     "Mar 7",
+     "Mar 8",
+     "Mar 9"
+    ],
+    "series": [
+     {
+      "name": "Risk",
+      "values": [
+       62,
+       75,
+       100,
+       95,
+       55
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "lepide-ai-1.svg",
+  "source": "lepide-ai-report.jpg",
+  "module": "ai",
+  "type": "board",
+  "crumb": [
+   "Home",
+   "Lepide AI"
+  ],
+  "title": "Lepide AI",
+  "desc": "Shows AI-generated alert and suggestion notifications with options to disable, view the report or tune the alert.",
+  "cols": 1,
+  "widgets": [
+   {
+    "kind": "feed",
+    "title": "Just a heads-up - I spotted some Suggestions and alerts while you were away. Thought you'd want to know!",
+    "items": [
+     [
+      "Quick heads-up",
+      "Steve attempted to log in but failed in DC01 on 22-09-2025 at 15:21 PM. Origin: WKS-Frontdesk. What's your next move? [Disable alert (don't tell me about this again)] [View Report] [Tune Alert Settings]",
+      "22-09-2025 15:21",
+      "hi"
+     ],
+     [
+      "FYI",
+      "Watson deleted an organizational unit (OU) in DC01 on 22-09-2025 at 15:21 PM. From system: WKS-Reception. How do you want to handle this? [Disable alert (don't tell me about this again)] [View Report] [Tune Alert Settings]",
+      "22-09-2025 15:21",
+      "hi"
+     ],
+     [
+      "Noticed something",
+      "Harry deleted a user in DC02 on 22-09-2025 at 15:21 PM. Triggered by: WKS-HR1. What would you like to do about it? [Disable alert (don't tell me about this again)] [View Report] [Tune Alert Settings]",
+      "22-09-2025 15:21",
+      ""
+     ],
+     [
+      "Heads up, by the way",
+      "Andrew disabled a user in DC02 on 22-09-2025 at 15:21 PM. Source: WKS-HR5. What action do you want to take? [Disable alert (don't tell me about this again)] [View Report] [Tune Alert Settings]",
+      "22-09-2025 15:21",
+      ""
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "file": "lepide-ai-2.svg",
+  "source": "lepide-ai-1.jpg",
+  "module": "ai",
+  "type": "dialog",
+  "crumb": [
+   "Home",
+   "Lepide AI"
+  ],
+  "title": "Hey Oliver",
+  "desc": "Shows the Lepide AI prompt screen with example reports, suggestions and alerts.",
+  "kick": "Lepide AI",
+  "blocks": [
+   {
+    "kind": "note",
+    "text": "Need something? You can search right here. Try typing: \"Show all file copy events from Finance\" or \"Who accessed HR files yesterday?\""
+   },
+   {
+    "kind": "fields",
+    "items": [
+     [
+      "Need help? Type it here and I'll sort it out.",
+      ""
+     ]
+    ]
+   },
+   {
+    "kind": "table",
+    "cols": [
+     "Reports",
+     "Suggestions",
+     "Alerts"
+    ],
+    "rows": [
+     [
+      "Show me the reports of File Server",
+      "How can I configure AD?",
+      "Dan configured alerts in Active Directory for privileged accounts"
+     ],
+     [
+      "How can I monitor AD security logs for unauthorized access?",
+      "How do I implement least privilege in AD for user accounts and groups?",
+      "Richard set up alerts to monitor and notify about unauthorized access attempts in SharePoint Server"
+     ]
+    ]
+   }
+  ]
+ }
+]

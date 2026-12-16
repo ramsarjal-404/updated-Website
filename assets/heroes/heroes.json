@@ -1,0 +1,1235 @@
+{
+ "active-directory-auditing.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "All changes",
+   "Failed logons",
+   "Account lockouts",
+   "Privileged users"
+  ]
+ },
+ "active-directory-change-reporting.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Logons",
+   "Account lockouts",
+   "Group changes",
+   "Risk score"
+  ]
+ },
+ "active-directory-change-tracking.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Logons",
+   "Account lockouts",
+   "Group changes",
+   "Risk score"
+  ]
+ },
+ "active-directory-cleanup.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Logons",
+   "Account lockouts",
+   "Group changes",
+   "Risk score"
+  ]
+ },
+ "active-directory-permission-auditing.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Excessive permissions",
+   "Direct grants",
+   "Open shares",
+   "Risk score"
+  ]
+ },
+ "active-directory-security-tool.html": {
+  "W": 790,
+  "H": 469,
+  "bw": 733.5,
+  "bh": 412.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "AD attack surface",
+   "Group change",
+   "Lee.Russell"
+  ]
+ },
+ "active-directory-self-service-multifactor-authentication.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Logons",
+   "Account lockouts",
+   "Group changes",
+   "Risk score"
+  ]
+ },
+ "active-directory-self-service-password-reset-and-account-unlock.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Logons",
+   "Account lockouts",
+   "Group changes",
+   "Risk score"
+  ]
+ },
+ "active-directory-self-service-reports.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Logons",
+   "Account lockouts",
+   "Group changes",
+   "Risk score"
+  ]
+ },
+ "active-directory-self-service.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Logons",
+   "Account lockouts",
+   "Group changes",
+   "Risk score"
+  ]
+ },
+ "ad-health-monitoring.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Server health",
+   "Replication",
+   "Changes rolled back",
+   "Risk score"
+  ]
+ },
+ "ad-monitoring.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Logons",
+   "Account lockouts",
+   "Group changes",
+   "Risk score"
+  ]
+ },
+ "ad-user-login-history.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Logons",
+   "Account lockouts",
+   "Group changes",
+   "Risk score"
+  ]
+ },
+ "aws-s3-auditing.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Sharing events",
+   "External shares",
+   "Sign-ins",
+   "Risk score"
+  ]
+ },
+ "cloud-data-security.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Sensitive files",
+   "PII found",
+   "Open access",
+   "Risk score"
+  ]
+ },
+ "compare.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": []
+ },
+ "data-access-governance.html": {
+  "W": 790,
+  "H": 469,
+  "bw": 733.5,
+  "bh": 412.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Access risk",
+   "Permission change",
+   "Paul.Allen"
+  ]
+ },
+ "data-breaches.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Sensitive files",
+   "PII found",
+   "Open access",
+   "Risk score"
+  ]
+ },
+ "data-classification.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Sensitive files",
+   "PII found",
+   "Open access",
+   "Risk score"
+  ]
+ },
+ "data-loss-prevention.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Sensitive files",
+   "PII found",
+   "Open access",
+   "Risk score"
+  ]
+ },
+ "data-protection.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Sensitive files",
+   "PII found",
+   "Open access",
+   "Risk score"
+  ]
+ },
+ "data-subject-access-request.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Sensitive files",
+   "PII found",
+   "Open access",
+   "Risk score"
+  ]
+ },
+ "dell-powerscale-auditing.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "All modifications",
+   "Files deleted",
+   "Files copied",
+   "Risk score"
+  ]
+ },
+ "detect-and-prevent-insider-threats.html": {
+  "W": 790,
+  "H": 469,
+  "bw": 733.5,
+  "bh": 412.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Insider risk",
+   "Unusual behavior",
+   "Lou.Bloom"
+  ]
+ },
+ "detect-compromised-users.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Anomalies",
+   "Threat models triggered",
+   "Responses run",
+   "Risk score"
+  ]
+ },
+ "detect-ransomware-spread.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Anomalies",
+   "Threat models triggered",
+   "Responses run",
+   "Risk score"
+  ]
+ },
+ "digital-transformation.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Anomalies",
+   "Threat models triggered",
+   "Responses run",
+   "Risk score"
+  ]
+ },
+ "dropbox-auditing.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Sharing events",
+   "External shares",
+   "Sign-ins",
+   "Risk score"
+  ]
+ },
+ "dspm.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Sensitive files",
+   "PII found",
+   "Open access",
+   "Risk score"
+  ]
+ },
+ "enterprise-scalability.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Anomalies",
+   "Threat models triggered",
+   "Responses run",
+   "Risk score"
+  ]
+ },
+ "entra-id-auditing.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "All changes",
+   "Failed sign-ins",
+   "Role assignments",
+   "Privileged groups"
+  ]
+ },
+ "exchange-auditing.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "All changes",
+   "Non-owner access",
+   "Permission changes",
+   "Sensitive emails"
+  ]
+ },
+ "exchange-monitoring-and-reporting.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Sharing events",
+   "External shares",
+   "Sign-ins",
+   "Risk score"
+  ]
+ },
+ "file-access-auditing-and-monitoring.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "All modifications",
+   "Files deleted",
+   "Files copied",
+   "Risk score"
+  ]
+ },
+ "file-activity-monitoring.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "All modifications",
+   "Files deleted",
+   "Files copied",
+   "Risk score"
+  ]
+ },
+ "file-copy-monitoring-software.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "All modifications",
+   "Files deleted",
+   "Files copied",
+   "Risk score"
+  ]
+ },
+ "file-server-auditing.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "File changes",
+   "Failed reads",
+   "Open shares",
+   "Sensitive data"
+  ]
+ },
+ "file-server-change-tracking.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "All modifications",
+   "Files deleted",
+   "Files copied",
+   "Risk score"
+  ]
+ },
+ "file-share-auditing.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "All modifications",
+   "Files deleted",
+   "Files copied",
+   "Risk score"
+  ]
+ },
+ "freeware-change-reporter-for-active-directory.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Logons",
+   "Account lockouts",
+   "Group changes",
+   "Risk score"
+  ]
+ },
+ "freeware-change-reporter-for-exchange-server.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Sharing events",
+   "External shares",
+   "Sign-ins",
+   "Risk score"
+  ]
+ },
+ "freeware-change-reporter-for-group-policy.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "GPO changes",
+   "Settings changed",
+   "Links changed",
+   "Risk score"
+  ]
+ },
+ "google-workspace-auditing.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Sharing events",
+   "External shares",
+   "Sign-ins",
+   "Risk score"
+  ]
+ },
+ "group-policy-auditing.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "GPO changes",
+   "Settings changed",
+   "Links changed",
+   "Risk score"
+  ]
+ },
+ "group-policy-change-reporting.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "GPO changes",
+   "Settings changed",
+   "Links changed",
+   "Risk score"
+  ]
+ },
+ "group-policy-change-tracking.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "GPO changes",
+   "Settings changed",
+   "Links changed",
+   "Risk score"
+  ]
+ },
+ "health-monitoring.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Server health",
+   "Replication",
+   "Changes rolled back",
+   "Risk score"
+  ]
+ },
+ "industry-technology.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Anomalies",
+   "Threat models triggered",
+   "Responses run",
+   "Risk score"
+  ]
+ },
+ "it-operations.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Server health",
+   "Replication",
+   "Changes rolled back",
+   "Risk score"
+  ]
+ },
+ "lepide-ai.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": []
+ },
+ "lepide-vs-bigid.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Anomalies",
+   "Threat models triggered",
+   "Responses run",
+   "Risk score"
+  ]
+ },
+ "lepide-vs-cayosoft.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Anomalies",
+   "Threat models triggered",
+   "Responses run",
+   "Risk score"
+  ]
+ },
+ "lepide-vs-cyera.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Anomalies",
+   "Threat models triggered",
+   "Responses run",
+   "Risk score"
+  ]
+ },
+ "lepide-vs-manageengine.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Anomalies",
+   "Threat models triggered",
+   "Responses run",
+   "Risk score"
+  ]
+ },
+ "lepide-vs-netwrix.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Anomalies",
+   "Threat models triggered",
+   "Responses run",
+   "Risk score"
+  ]
+ },
+ "lepide-vs-purview.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Anomalies",
+   "Threat models triggered",
+   "Responses run",
+   "Risk score"
+  ]
+ },
+ "lepide-vs-quest.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Anomalies",
+   "Threat models triggered",
+   "Responses run",
+   "Risk score"
+  ]
+ },
+ "lepide-vs-semperis.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Anomalies",
+   "Threat models triggered",
+   "Responses run",
+   "Risk score"
+  ]
+ },
+ "lepide-vs-solarwinds.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Anomalies",
+   "Threat models triggered",
+   "Responses run",
+   "Risk score"
+  ]
+ },
+ "lepide-vs-varonis.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Anomalies",
+   "Threat models triggered",
+   "Responses run",
+   "Risk score"
+  ]
+ },
+ "microsoft-365-auditing.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Sign-ins",
+   "Data access",
+   "Mailbox access",
+   "External sharing"
+  ]
+ },
+ "microsoft-365-copilot-security.html": {
+  "W": 790,
+  "H": 469,
+  "bw": 733.5,
+  "bh": 412.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Copilot readiness",
+   "High-risk prompt",
+   "Kelly.Maxwell"
+  ]
+ },
+ "microsoft-365-security.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Sharing events",
+   "External shares",
+   "Sign-ins",
+   "Risk score"
+  ]
+ },
+ "microsoft-office-365-reporting.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Anomalies",
+   "Threat models triggered",
+   "Responses run",
+   "Risk score"
+  ]
+ },
+ "mobile-app.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Anomalies",
+   "Threat models triggered",
+   "Responses run",
+   "Risk score"
+  ]
+ },
+ "monitor-microsoft-teams-user-activities.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Sharing events",
+   "External shares",
+   "Sign-ins",
+   "Risk score"
+  ]
+ },
+ "nasuni-auditing.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "All modifications",
+   "Files deleted",
+   "Files copied",
+   "Failed access"
+  ]
+ },
+ "netapp-filer-auditing.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "All modifications",
+   "Files deleted",
+   "Files copied",
+   "Risk score"
+  ]
+ },
+ "ntfs-permissions-reporting-tool.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Excessive permissions",
+   "Direct grants",
+   "Open shares",
+   "Risk score"
+  ]
+ },
+ "nutanix-auditing.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "All modifications",
+   "Permission changes",
+   "Deleted files",
+   "Sensitive file access"
+  ]
+ },
+ "onedrive-for-business-auditing.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Sharing events",
+   "External shares",
+   "Sign-ins",
+   "Risk score"
+  ]
+ },
+ "password-expiration-notification.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Logons",
+   "Account lockouts",
+   "Group changes",
+   "Risk score"
+  ]
+ },
+ "permission-change-analysis.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Excessive permissions",
+   "Direct grants",
+   "Open shares",
+   "Risk score"
+  ]
+ },
+ "privileged-access-management.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Excessive permissions",
+   "Direct grants",
+   "Open shares",
+   "Risk score"
+  ]
+ },
+ "ransomware-protection-solution.html": {
+  "W": 790,
+  "H": 469,
+  "bw": 733.5,
+  "bh": 412.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Ransomware exposure",
+   "Files renamed"
+  ]
+ },
+ "reduce-attack-surface.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Anomalies",
+   "Threat models triggered",
+   "Responses run",
+   "Risk score"
+  ]
+ },
+ "remote-worker-monitoring.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Sharing events",
+   "External shares",
+   "Sign-ins",
+   "Risk score"
+  ]
+ },
+ "restore-deleted-ad-objects.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Server health",
+   "Replication",
+   "Changes rolled back",
+   "Risk score"
+  ]
+ },
+ "rollback-active-directory-changes.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Server health",
+   "Replication",
+   "Changes rolled back",
+   "Risk score"
+  ]
+ },
+ "session-recording.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Server health",
+   "Replication",
+   "Changes rolled back",
+   "Risk score"
+  ]
+ },
+ "sharepoint-auditing.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "All changes",
+   "External sharing",
+   "File access",
+   "Excessive permissions"
+  ]
+ },
+ "siem-integrations.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Anomalies",
+   "Threat models triggered",
+   "Responses run",
+   "Risk score"
+  ]
+ },
+ "sql-server-auditing.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "All changes",
+   "Permission changes",
+   "Login changes",
+   "Changes per administrator"
+  ]
+ },
+ "what-is-new-in-22-1.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Anomalies",
+   "Threat models triggered",
+   "Responses run",
+   "Risk score"
+  ]
+ },
+ "what-is-new-in-lepide-data-security-platform-24-4.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Anomalies",
+   "Threat models triggered",
+   "Responses run",
+   "Risk score"
+  ]
+ },
+ "zero-trust.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "titles": [
+   "Excessive permissions",
+   "Direct grants",
+   "Open shares",
+   "Risk score"
+  ]
+ },
+ "lepide-auditor.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "animated": true
+ },
+ "lepide-detect.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "animated": true
+ },
+ "lepide-identify.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "animated": true
+ },
+ "lepide-protect.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "animated": true
+ },
+ "lepide-trust.html": {
+  "W": 790,
+  "H": 595,
+  "bw": 733.5,
+  "bh": 538.6,
+  "l": 28,
+  "t": 28,
+  "animated": true
+ }
+}

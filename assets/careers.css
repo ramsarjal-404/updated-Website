@@ -1,0 +1,119 @@
+/* Careers (tools/careers_layout.py + assets/careers.js): split view on careers.html, tabs and apply panel on job pages. */
+
+/* ---------- split view ---------- */
+.cj{display:grid; grid-template-columns:minmax(0,1fr); gap:24px; align-items:start}
+.cj.cj-js{grid-template-columns:minmax(300px,400px) minmax(0,1fr)}
+.cj-search{display:flex; align-items:center; gap:10px; height:52px; padding:0 16px; border-radius:16px; border:1px solid #D9E2EC; background:#fff; cursor:text}
+.cj-search:focus-within{border-color:#1C4599; box-shadow:0 0 0 4px rgba(28,69,153,.12)}
+.cj-search svg{flex:none; width:18px; height:18px; fill:none; stroke:#627188; stroke-width:2; stroke-linecap:round}
+.cj-search input{flex:1; min-width:0; height:100%; border:0; outline:0; background:none; font:400 15.5px var(--font); color:var(--ink)}
+.cj-chipbar{display:flex; flex-wrap:wrap; gap:6px; margin-top:12px}
+.cj-chipbar button{appearance:none; display:inline-flex; align-items:center; gap:6px; padding:7px 14px; border-radius:50px; border:1px solid #D9E2EC; background:#fff; font:700 13.5px var(--font); color:var(--ink); cursor:pointer}
+.cj-chipbar button small{font-size:11.5px; color:#627188}
+.cj-chipbar button[aria-pressed="true"]{background:#102447; border-color:#102447; color:#fff}
+.cj-chipbar button[aria-pressed="true"] small{color:#BFD0F0}
+.cj-chipbar button:focus-visible,.cj-i:focus-visible,.cj-tabs button:focus-visible,.cj-share:focus-visible{outline:2px solid #1C4599; outline-offset:2px}
+.cj-count{margin:14px 0 8px; font-size:13.5px; font-weight:700; color:#627188}
+.cj-count b{color:var(--ink)}
+.cj-list{list-style:none; margin:0; padding:0; display:grid; gap:10px}
+.cj-i{display:flex; align-items:flex-start; gap:14px; padding:16px; border-radius:18px; border:1px solid #D9E2EC; background:#fff; text-decoration:none; color:inherit;
+  transition:border-color var(--dur-fast) var(--ease-std), box-shadow var(--dur-fast) var(--ease-std), background var(--dur-fast) var(--ease-std)}
+.cj-i:hover{border-color:#BFD0F0; box-shadow:0 16px 30px -26px rgba(16,36,71,.6)}
+.cj-i[aria-current="true"]{border-color:#1C4599; background:#F3F7FE; box-shadow:0 0 0 3px rgba(28,69,153,.1)}
+.cj-logo{flex:none; display:grid; place-items:center; width:44px; height:44px; border-radius:12px; background:#1C4599}
+.cj-mark{width:24px; height:24px; color:#fff}
+.cj-t{flex:1; min-width:0; display:flex; flex-direction:column; gap:2px}
+.cj-t b{font:800 16.5px/1.25 var(--font); color:#1C4599}
+.cj-t span{font-size:14px; color:var(--fg)}
+.cj-t small{margin-top:4px; font-size:12.5px; font-weight:600; color:#627188}
+.cj-clock{flex:none; text-align:right; font-size:13px; font-weight:800; color:var(--ink); font-variant-numeric:tabular-nums}
+.cj-clock small{display:block; font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; color:#627188}
+.cj-empty{padding:20px 4px; color:var(--fg)}
+.cj-empty[hidden]{display:none}
+.cj-empty button{appearance:none; border:0; background:none; padding:0; font:700 15px var(--font); color:#1C4599; text-decoration:underline; cursor:pointer}
+.cj-d{display:none}
+.cj-js .cj-d{display:block; position:sticky; top:calc(var(--header-h) + 16px); max-height:calc(100vh - var(--header-h) - 32px); overflow-y:auto; overscroll-behavior:contain;
+  padding:28px 30px; border-radius:24px; border:1px solid #D9E2EC; background:#fff; box-shadow:0 30px 60px -50px rgba(16,36,71,.55); scrollbar-width:thin; outline:0}
+.cj-d.in{animation:cj-in .35s var(--ease-out)}
+@keyframes cj-in{from{opacity:0; transform:translateY(6px)}}
+.cj-js .cj-d{padding:0}
+.cj-top{position:sticky; top:0; z-index:2; padding:24px 26px 0; background:linear-gradient(#fff 85%,rgba(255,255,255,.92)); border-bottom:1px solid #EEF2F8}
+.cj-dh{display:grid; grid-template-columns:auto minmax(0,1fr) auto; gap:14px; align-items:center}
+.cj-dh h2{margin:0; font:800 clamp(1.3rem,1.05rem + .8vw,1.65rem)/1.15 var(--font); letter-spacing:-.02em; color:var(--ink)}
+.cj-dh p{margin:5px 0 0; font-size:13.5px; font-weight:600; color:#627188}
+.cj-dh p b{color:var(--ink); font-variant-numeric:tabular-nums}
+.cj-act{display:flex; align-items:center; gap:8px}
+.cj-act .btn{white-space:nowrap}
+.cj-open{display:grid; place-items:center; width:46px; height:46px; border-radius:50%; border:1px solid #D9E2EC; color:#1C4599; transition:border-color var(--dur-fast) var(--ease-std), background var(--dur-fast) var(--ease-std)}
+.cj-open:hover{border-color:#1C4599; background:#F3F7FE}
+.cj-open svg{width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
+.cj-jump{display:flex; gap:22px; margin-top:16px; overflow-x:auto; scrollbar-width:none}
+.cj-jump::-webkit-scrollbar{display:none}
+.cj-jump button{appearance:none; border:0; background:none; padding:10px 0 12px; font:700 14px var(--font); color:#627188; white-space:nowrap; cursor:pointer; box-shadow:inset 0 -2px 0 transparent; transition:color var(--dur-fast), box-shadow var(--dur-fast)}
+.cj-jump button:hover{color:#1C4599}
+.cj-jump button[aria-current="true"]{color:#1C4599; box-shadow:inset 0 -2px 0 #1C4599}
+.cj-jump button:focus-visible,.cj-open:focus-visible{outline:2px solid #1C4599; outline-offset:2px}
+.cj-body{padding:6px 26px 28px}
+.cj-sec{padding:26px 0; scroll-margin-top:150px}
+.cj-sec + .cj-sec{border-top:1px solid #EEF2F8}
+.cj-sh{display:flex; align-items:center; gap:12px; margin-bottom:14px}
+.cj-sh h3{margin:0; font:800 1.15rem/1.2 var(--font); letter-spacing:-.01em; color:var(--ink)}
+.cj-ico{flex:none; display:grid; place-items:center; width:38px; height:38px; border-radius:11px; background:#EEF5FC; color:#1C4599}
+.cj-ico svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:1.9; stroke-linecap:round; stroke-linejoin:round}
+.cj-sec h4{margin:20px 0 10px; font:800 11.5px/1.3 var(--font); letter-spacing:.12em; text-transform:uppercase; color:#627188}
+.cj-sh + h4{margin-top:4px}
+.cj-sec p{margin:0 0 12px; font-size:15px; line-height:1.7; color:var(--fg)}
+@media (max-width:900px){
+  .cj.cj-js{grid-template-columns:minmax(0,1fr)}
+  .cj-js .cj-d{display:none}
+}
+@media (max-width:520px){ .cj-clock{display:none} }
+@media (max-width:1180px){ .cj-dh{grid-template-columns:auto minmax(0,1fr)} .cj-act{grid-column:1 / -1} }
+
+/* ---------- shared: lead line, check lists, perk tiles (role panel and job pages) ---------- */
+.cj-lead{font-size:17px!important; line-height:1.6!important; color:var(--ink)!important; font-weight:600}
+.co-prose ul.cj-checks,.cj-sec ul.cj-checks{list-style:none; margin:0 0 16px; padding:0; display:grid; gap:10px}
+.co-prose ul.cj-checks li,.cj-sec ul.cj-checks li{position:relative; margin:0; padding-left:32px; font-size:15px; line-height:1.6; color:var(--fg)}
+.co-prose ul.cj-checks li::before,.cj-sec ul.cj-checks li::before{content:""; position:absolute; left:0; top:2px; width:22px; height:22px; border-radius:50%;
+  background:#EEF5FC url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231C4599' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat}
+.co-prose ul.cj-perks,.cj-sec ul.cj-perks{list-style:none; margin:4px 0 18px; padding:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:10px}
+.co-prose ul.cj-perks li,.cj-sec ul.cj-perks li{position:relative; margin:0; padding:14px 14px 14px 44px; border-radius:14px; background:#F3F7FE; font-size:14px; font-weight:600; line-height:1.45; color:var(--ink)}
+.co-prose ul.cj-perks li::before,.cj-sec ul.cj-perks li::before{content:""; position:absolute; left:14px; top:15px; width:18px; height:18px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%233987FF'%3E%3Cpath d='M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z'/%3E%3C/svg%3E") center/contain no-repeat}
+.co-prose ul.cj-checks li + li,.co-prose ul.cj-perks li + li{margin-top:0}
+.cj-panel h3{display:flex; align-items:center; gap:10px; margin:30px 0 14px; font:800 11.5px/1.3 var(--font)!important; letter-spacing:.12em; text-transform:uppercase; color:#627188!important}
+.cj-panel h3::after{content:""; flex:1; height:1px; background:#EEF2F8}
+.cj-tabbed .cj-panel > h3:first-of-type,.cj-tabbed .cj-ph + h3{margin-top:4px}
+
+/* ---------- job page: tabs ---------- */
+.cj-tabs{position:sticky; top:calc(var(--header-h) + 8px); z-index:2; display:flex; gap:4px; margin:0 0 22px; padding:6px; border-radius:50px; background:#fff; box-shadow:0 0 0 1px #D9E2EC, 0 14px 30px -26px rgba(16,36,71,.5); width:max-content; max-width:100%; overflow-x:auto; scrollbar-width:none}
+.cj-tabs::-webkit-scrollbar{display:none}
+.cj-tabs[hidden]{display:none}
+.cj-tabs button{appearance:none; border:0; background:none; padding:9px 18px; border-radius:50px; font:700 14.5px var(--font); color:#627188; cursor:pointer; white-space:nowrap}
+.cj-tabs button:hover{color:#1C4599}
+.cj-tabs button[aria-selected="true"]{background:#102447; color:#fff}
+.cj-panel{scroll-margin-top:calc(var(--header-h) + 80px)}
+.cj-panel + .cj-panel{margin-top:32px}
+.cj-ph{font:800 1.5rem/1.2 var(--font); color:var(--ink); margin:0 0 12px}
+.cj-tabbed .cj-ph{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap}
+.cj-tabbed .cj-panel + .cj-panel{margin-top:0; padding-top:0; border-top:0}
+.cj-tabbed .cj-panel[hidden]{display:none}
+.cj-tabbed .cj-panel{animation:cj-in .3s var(--ease-out)}
+.cj-panel h3{font:800 1.2rem/1.25 var(--font); color:var(--ink); margin:26px 0 10px}
+.cj-panel > h3:first-of-type{margin-top:0}
+.cj-tabbed .cj-panel > :first-child:not(.cj-ph), .cj-tabbed .cj-ph + *{margin-top:0}
+
+/* ---------- job page: apply panel ---------- */
+.dx-facts .cj-share{width:100%; justify-content:center; margin-top:10px}
+.cj-copied{min-height:1em; margin:8px 0 0; font-size:13px; font-weight:700; color:#2E7D32; text-align:center}
+.cj-copied:empty{margin:0; min-height:0}
+.cj-others{margin-top:20px; padding-top:16px; border-top:1px solid #EEF2F8}
+.cj-others h2{margin:0 0 8px; font-size:12px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:#627188}
+.cj-others ul{list-style:none; margin:0; padding:0; display:grid; gap:4px}
+.cj-others a{display:flex; flex-direction:column; padding:8px 10px; margin:0 -10px; border-radius:10px; text-decoration:none}
+.cj-others a:hover{background:#F3F7FE}
+.cj-others b{font-size:14px; font-weight:700; color:#1C4599; line-height:1.3}
+.cj-others span{font-size:12.5px; color:#627188}
+@media (max-width:900px){ .cj-tabs{top:calc(var(--header-h) + 4px)} }
+@media (max-width:520px){ .cj-tabs{width:100%; gap:2px} .cj-tabs button{flex:1; padding:9px 6px; font-size:13.5px} }
+@media (prefers-reduced-motion:reduce){ .cj-d.in,.cj-tabbed .cj-panel{animation:none} }

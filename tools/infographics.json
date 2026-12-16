@@ -1,0 +1,3933 @@
+{
+ "https://www.lepide.com/blog/wp-content/uploads/2025/05/10-vulnerabilities-in-windows-login-active-directory-ad-security.jpg": {
+  "layout": "grid",
+  "title": "10 Vulnerabilities in Windows Login Active Directory (AD) Security",
+  "ordered": true,
+  "alt": "Ten numbered vulnerabilities in Windows login Active Directory security, each with a short explanation.",
+  "items": [
+   {
+    "title": "No Multi-Factor Authentication",
+    "icon": "key",
+    "text": "One password should not be all it takes. Enable Multi Factor Authentication",
+    "tone": "risk"
+   },
+   {
+    "title": "SSO Without Security",
+    "icon": "lock",
+    "text": "SSO (Single Sign-On) seems to be powerful, but without MFA and session controls, it's dangerous.",
+    "tone": "risk"
+   },
+   {
+    "title": "No Group Restrictions",
+    "icon": "users",
+    "text": "Wide open attack surfaces are created by smooth AD structures.",
+    "tone": "risk"
+   },
+   {
+    "title": "Temporary Controls Remain Permanent",
+    "icon": "clock",
+    "text": "Temporary permissions tend to outlast their purpose — and your control.",
+    "tone": "risk"
+   },
+   {
+    "title": "No Forced Logoff",
+    "icon": "user-x",
+    "text": "Idle sessions are quiet security vulnerabilities. Let auto-log them off.",
+    "tone": "risk"
+   },
+   {
+    "title": "Ignoring the Initial Access Point",
+    "icon": "search",
+    "text": "If you don't know how they came in, you can't prevent them from coming in next time.",
+    "tone": "risk"
+   },
+   {
+    "title": "No Concurrent Login Control",
+    "icon": "user",
+    "text": "Multiple logins from a single account should raise a red flag.",
+    "tone": "risk"
+   },
+   {
+    "title": "Suspicious Credential Use",
+    "icon": "alert",
+    "text": "Privileged accounts behaving strangely? Don't dismiss the signals.",
+    "tone": "risk"
+   },
+   {
+    "title": "No Early Logon Alerts",
+    "icon": "bell",
+    "text": "Alert users of unusual logins before attackers settle in.",
+    "tone": "risk"
+   },
+   {
+    "title": "Zero Response to Security Events",
+    "icon": "report",
+    "text": "Gathering logs isn't sufficient. Take actions depending on what they are.",
+    "tone": "risk"
+   }
+  ],
+  "id": "001"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2025/07/infographic-ad-risks.jpg": {
+  "id": "002",
+  "layout": "grid",
+  "title": "Top 10 Warning Signs of Active Directory Risk",
+  "alt": "Ten numbered warning signs that Active Directory is at risk.",
+  "ordered": true,
+  "items": [
+   {
+    "title": "Permission Sprawl Going Unnoticed",
+    "icon": "layers",
+    "tone": "risk"
+   },
+   {
+    "title": "Inactive Users with Unmonitored Access",
+    "icon": "user-x",
+    "tone": "risk"
+   },
+   {
+    "title": "Unusual Login Activities After Business Hours",
+    "icon": "clock",
+    "tone": "risk"
+   },
+   {
+    "title": "Weak Password Rules Persist",
+    "icon": "key",
+    "tone": "risk"
+   },
+   {
+    "title": "Ignoring Failed Logons",
+    "icon": "alert",
+    "tone": "risk"
+   },
+   {
+    "title": "Too Many Generic User Accounts",
+    "icon": "users",
+    "tone": "risk"
+   },
+   {
+    "title": "Frequent Lockouts May Mask Attacks",
+    "icon": "lock",
+    "tone": "risk"
+   },
+   {
+    "title": "Excess Admin Rights Granted",
+    "icon": "admin",
+    "tone": "risk"
+   },
+   {
+    "title": "Hidden Permission Inheritance",
+    "icon": "hierarchy",
+    "tone": "risk"
+   },
+   {
+    "title": "Never-Expire Passwords Invite Long-Term Risks",
+    "icon": "calendar",
+    "tone": "risk"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2020/04/cjis-compliance-requirements.jpg": {
+  "layout": "hub",
+  "title": "CJIS Compliance Requirements",
+  "alt": "Hub diagram of the 13 CJIS compliance requirements arranged around a central CJIS Compliance Requirements circle.",
+  "center": {
+   "title": "CJIS Compliance Requirements",
+   "icon": "policy"
+  },
+  "ordered": true,
+  "items": [
+   {
+    "title": "Information Exchange Agreements",
+    "icon": "share"
+   },
+   {
+    "title": "Security Awareness Training",
+    "icon": "training"
+   },
+   {
+    "title": "Incident Response Plan",
+    "icon": "alert"
+   },
+   {
+    "title": "Auditing and Accountability",
+    "icon": "search"
+   },
+   {
+    "title": "Access Control",
+    "icon": "key"
+   },
+   {
+    "title": "Identification and Authentication",
+    "icon": "fingerprint"
+   },
+   {
+    "title": "Configuration Management",
+    "icon": "settings"
+   },
+   {
+    "title": "Media Protection",
+    "icon": "database"
+   },
+   {
+    "title": "Physical Protection",
+    "icon": "building"
+   },
+   {
+    "title": "System and Communications Protection and Information Security",
+    "icon": "network"
+   },
+   {
+    "title": "Formal Audits",
+    "icon": "checklist"
+   },
+   {
+    "title": "Personnel Security",
+    "icon": "users"
+   },
+   {
+    "title": "Mobile Devices",
+    "icon": "laptop"
+   }
+  ],
+  "id": "003"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2020/09/The-5-FSMO-Roles.jpg": {
+  "id": "005",
+  "layout": "grid",
+  "title": "The 5 FSMO Roles",
+  "ordered": true,
+  "alt": "Five numbered Active Directory FSMO roles with a one-line description of each.",
+  "items": [
+   {
+    "title": "Schema Master",
+    "text": "This DC holds a read-write copy of your AD schema.",
+    "icon": "database"
+   },
+   {
+    "title": "Infrastructure Master",
+    "text": "Updates object references at a local level and ensures it is up to date.",
+    "icon": "refresh"
+   },
+   {
+    "title": "Relative ID (RID) Master",
+    "text": "RID Master ensures that each Security ID is unique.",
+    "icon": "id-card"
+   },
+   {
+    "title": "PDC Emulator",
+    "text": "Primary Domain Controller Emulator responds to authentication requests.",
+    "icon": "server"
+   },
+   {
+    "title": "Domain Naming Master",
+    "text": "Ensures you cannot create a second domain in the same forest with the same name.",
+    "icon": "globe"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2020/09/active-sirectory-security-best-practices.jpg": {
+  "id": "013",
+  "layout": "grid",
+  "title": "Active Directory Security Best Practices",
+  "ordered": true,
+  "alt": "Eleven numbered Active Directory security best practices.",
+  "items": [
+   {
+    "title": "Limit Privileged Users and Apply Least Privilege",
+    "icon": "user-x"
+   },
+   {
+    "title": "Secure Administrator and Privileged Accounts",
+    "icon": "admin"
+   },
+   {
+    "title": "Use Strong and Modern Password Policies",
+    "icon": "key"
+   },
+   {
+    "title": "Keep the Active Directory Clean",
+    "icon": "refresh"
+   },
+   {
+    "title": "Conduct Regular Assessments",
+    "icon": "checklist"
+   },
+   {
+    "title": "Audit Active Directory Changes",
+    "icon": "search"
+   },
+   {
+    "title": "Monitor Active Directory for Signs of Compromise",
+    "icon": "eye"
+   },
+   {
+    "title": "Keep a Solid AD Backup and Recovery Plan Ready",
+    "icon": "backup"
+   },
+   {
+    "title": "Secure Domain Controllers",
+    "icon": "server"
+   },
+   {
+    "title": "Implement Multi-Factor Authentication (MFA)",
+    "icon": "fingerprint"
+   },
+   {
+    "title": "Secure Remote Desktop Protocol (RDP)",
+    "icon": "laptop"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/05/exessive-permissions-lepide.webp": {
+  "id": "026",
+  "layout": "table",
+  "title": "Excessive Permissions",
+  "alt": "Lepide Excessive Permissions report listing accounts, their effective permission and whether they have Read, Change or Full rights.",
+  "table": {
+   "window": "Excessive Permissions",
+   "product": "Lepide",
+   "columns": [
+    "Account",
+    "Effective permission",
+    "Read",
+    "Change",
+    "Full"
+   ],
+   "rows": [
+    [
+     "lpde4\\justin.hammer",
+     "Full Control",
+     {
+      "check": true,
+      "tone": "risk"
+     },
+     {
+      "check": true,
+      "tone": "risk"
+     },
+     {
+      "check": true,
+      "tone": "risk"
+     }
+    ],
+    [
+     "lpde4\\kelly.maxwell",
+     "Delete subfolders and files...",
+     {
+      "check": true
+     },
+     {
+      "check": true,
+      "tone": "risk"
+     },
+     ""
+    ],
+    [
+     "lpde4\\lilly.diana",
+     "Read permissions, Change...",
+     {
+      "check": true,
+      "tone": "risk"
+     },
+     {
+      "check": true,
+      "tone": "risk"
+     },
+     ""
+    ],
+    [
+     "lpde4\\john.smith",
+     "List folder / read data, Rea...",
+     {
+      "check": true
+     },
+     {
+      "check": true
+     },
+     ""
+    ]
+   ]
+  }
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/05/why-data-classification-projects-fail.webp": {
+  "layout": "grid",
+  "ordered": true,
+  "title": "Why Data Classification Projects Fail",
+  "alt": "Four numbered reasons data classification projects fail: massive data volumes, unstructured data, hybrid visibility gaps and no continuous classification.",
+  "items": [
+   {
+    "title": "Massive Data Volumes",
+    "text": "Large volumes of legacy data make discovery and classification slow.",
+    "icon": "database",
+    "tone": "risk"
+   },
+   {
+    "title": "Unstructured Data",
+    "text": "Sensitive data hidden in emails, PDFs, and file shares is difficult to classify.",
+    "icon": "file",
+    "tone": "risk"
+   },
+   {
+    "title": "Hybrid Visibility Gaps",
+    "text": "Organizations lack unified visibility across cloud, SaaS, and on-prem systems.",
+    "icon": "cloud",
+    "tone": "risk"
+   },
+   {
+    "title": "No Continuous Classification",
+    "text": "Data grows constantly, requiring real-time scanning and classification.",
+    "icon": "refresh",
+    "tone": "risk"
+   }
+  ],
+  "id": "032"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/10/two-step-labor-value-and-roi-infographic.webp": {
+  "id": "033",
+  "layout": "steps",
+  "title": "Calculating the ROI of CJIS Auditing Software",
+  "alt": "Two-step worked example: 20 hours x $60 x 12 months gives $14,400 labor value; minus $10,000 solution cost gives a 44% estimated annual ROI.",
+  "items": [
+   {
+    "title": "Calculate annual labor value",
+    "text": "20 hours saved/month × $60 hourly labor cost × 12 months/year = $14,400 annual labor value.",
+    "icon": "clock",
+    "value": "$14,400"
+   },
+   {
+    "title": "Calculate estimated ROI",
+    "text": "Annual labor value $14,400 − annualized solution cost $10,000. ROI = [(Benefits – Costs) ÷ Costs] × 100 = [$14,400 – $10,000] ÷ $10,000 × 100. Net annual benefit: $4,400.",
+    "icon": "chart",
+    "value": "44%",
+    "tone": "good"
+   }
+  ],
+  "footer": "Illustrative calculation. Assumes the $14,400 labor value is fully realizable and $10,000 represents all annualized solution costs, with no other benefits or costs."
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/09/disabling-a-compromised-account.webp": {
+  "id": "034",
+  "layout": "compare",
+  "title": "How Disabling a Compromised Account Helps Contain Ransomware",
+  "subtitle": "Stops further access to your data, even if the infected device still needs remediation.",
+  "alt": "Before and after containment: a compromised account drives ransomware activity across files, folders and users; once the account is disabled, further access is blocked, though the infected endpoint still needs remediation.",
+  "columns": [
+   {
+    "title": "Before Containment",
+    "tone": "risk",
+    "items": [
+     {
+      "title": "Compromised account",
+      "icon": "user-x"
+     },
+     {
+      "title": "Ransomware activity",
+      "text": "Reaches files, folders and users.",
+      "icon": "bug"
+     }
+    ]
+   },
+   {
+    "title": "After Containment",
+    "tone": "good",
+    "items": [
+     {
+      "title": "Account disabled",
+      "icon": "lock"
+     },
+     {
+      "title": "Further access blocked",
+      "icon": "shield"
+     },
+     {
+      "title": "Infected endpoint may still need remediation",
+      "icon": "alert"
+     }
+    ]
+   }
+  ],
+  "verdict": "Disabling the account contains the access. Endpoint cleanup is still required.",
+  "footer": "Disabling the account contains the access. Endpoint cleanup is still required."
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/09/increased-execssive-access.webp": {
+  "id": "035",
+  "layout": "compare",
+  "title": "Why Excessive Access Increases Ransomware Impact",
+  "subtitle": "The more access a compromised identity has, the greater the potential damage.",
+  "footer": "Reduce the risk by identifying and removing excessive permissions before an account is compromised.",
+  "alt": "Comparison of a compromised account with limited access reaching only department files versus excessive access reaching finance, HR, shared, sensitive and business-critical data.",
+  "columns": [
+   {
+    "title": "Limited Access (Lower Impact)",
+    "tone": "good",
+    "icon": "user",
+    "items": [
+     {
+      "title": "Compromised user account",
+      "icon": "user-x"
+     },
+     {
+      "title": "Department files",
+      "text": "(e.g. project or team data)",
+      "icon": "folder"
+     }
+    ]
+   },
+   {
+    "title": "Excessive Access (Higher Impact)",
+    "tone": "risk",
+    "icon": "alert",
+    "items": [
+     {
+      "title": "Compromised user account",
+      "icon": "user-x"
+     },
+     {
+      "title": "Finance data",
+      "icon": "folder"
+     },
+     {
+      "title": "HR data",
+      "icon": "folder"
+     },
+     {
+      "title": "Shared repositories",
+      "icon": "folder"
+     },
+     {
+      "title": "Sensitive data",
+      "icon": "file"
+     },
+     {
+      "title": "Business-critical data",
+      "icon": "users"
+     },
+     {
+      "title": "Greater potential for wider damage",
+      "icon": "alert"
+     }
+    ]
+   }
+  ],
+  "verdict": "Reduce the risk by identifying and removing excessive permissions before an account is compromised."
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/08/infographic-five-pillarsof-cjis-compliance.webp": {
+  "layout": "grid",
+  "ordered": true,
+  "title": "Five Pillars of CJIS Compliance",
+  "subtitle": "Core requirements to protect Criminal Justice Information (CJI) and maintain audit readiness.",
+  "footer": "These five pillars help organizations safeguard CJI, meet CJIS Security Policy requirements, and stay audit ready.",
+  "alt": "Five pillars of CJIS compliance, each with three requirements.",
+  "items": [
+   {
+    "title": "Access Control & Least Privilege",
+    "icon": "user",
+    "text": "Authorized access; Privileged access oversight; Regular access reviews"
+   },
+   {
+    "title": "Identity & Authentication",
+    "icon": "id-card",
+    "text": "Unique identification; Multi-Factor Authentication; Account lifecycle management"
+   },
+   {
+    "title": "Audit & Accountability",
+    "icon": "chart",
+    "text": "Activity monitoring; Audit trails; Protect & review audit evidence"
+   },
+   {
+    "title": "Protecting CJI",
+    "icon": "lock",
+    "text": "Encryption; Secure storage; Secure transmission"
+   },
+   {
+    "title": "System, Personnel & Incident Security",
+    "icon": "settings",
+    "text": "Secure configurations; Personnel screening & training; Incident response"
+   }
+  ],
+  "id": "036"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/09/cjis-v-6-1-readiness-roadmap.webp": {
+  "id": "037",
+  "layout": "steps",
+  "eyebrow": "Roadmap",
+  "title": "CJIS v6.1 Readiness Roadmap",
+  "subtitle": "A practical, step-by-step approach to prepare for CJIS Security Policy v6.1",
+  "footer": "Be prepared. Reduce risk. Stay audit ready. Turn CJIS v6.1 changes into stronger security and compliance.",
+  "alt": "Seven-step roadmap for preparing for CJIS Security Policy v6.1.",
+  "ordered": true,
+  "items": [
+   {
+    "title": "Compare v6.0 to v6.1",
+    "text": "Identify the applicable changes for your organization.",
+    "icon": "search"
+   },
+   {
+    "title": "Identify Affected Systems and CJI",
+    "text": "Map the changes to your environment (systems, data and processes).",
+    "icon": "server"
+   },
+   {
+    "title": "Review Identity and Access",
+    "text": "Assess accounts, privileges and permissions to ensure they meet v6.1 requirements.",
+    "icon": "users"
+   },
+   {
+    "title": "Validate Monitoring",
+    "text": "Confirm you have visibility into relevant activity across all environments.",
+    "icon": "chart"
+   },
+   {
+    "title": "Update Policies and Procedures",
+    "text": "Align your documentation with v6.1 requirements.",
+    "icon": "policy"
+   },
+   {
+    "title": "Remediate and Document Gaps",
+    "text": "Assign owners, take action and document changes with evidence.",
+    "icon": "wrench"
+   },
+   {
+    "title": "Validate Before Audit",
+    "text": "Test the control implementation and ensure evidence is ready for review.",
+    "icon": "checklist"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2024/11/infographic-common-data-governance-mistakes-to-avoid-2.jpg": {
+  "layout": "grid",
+  "ordered": false,
+  "title": "Common Data Governance Mistakes to Avoid",
+  "alt": "Six common data governance mistakes to avoid.",
+  "items": [
+   {
+    "title": "Lack of a Clear Strategy",
+    "icon": "target",
+    "tone": "risk"
+   },
+   {
+    "title": "No Defined Roles and Responsibilities",
+    "icon": "checklist",
+    "tone": "risk"
+   },
+   {
+    "title": "Neglecting Change Management",
+    "icon": "users",
+    "tone": "risk"
+   },
+   {
+    "title": "Underestimating Data Security",
+    "icon": "shield",
+    "tone": "risk"
+   },
+   {
+    "title": "Lack of a Structured Training Program",
+    "icon": "training",
+    "tone": "risk"
+   },
+   {
+    "title": "Ignoring Data Privacy and Compliance",
+    "icon": "policy",
+    "tone": "risk"
+   }
+  ],
+  "id": "039"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2023/06/common-ransomware-encryption-tech.jpg": {
+  "id": "040",
+  "layout": "grid",
+  "title": "Common Ransomware Encryption Techniques",
+  "ordered": false,
+  "alt": "Four common ransomware encryption techniques: symmetric, client asymmetric, server asymmetric, and combined asymmetric plus symmetric.",
+  "items": [
+   {
+    "title": "Symmetric encryption",
+    "icon": "key",
+    "tone": "risk"
+   },
+   {
+    "title": "Client asymmetric encryption",
+    "icon": "network",
+    "tone": "risk"
+   },
+   {
+    "title": "Server asymmetric encryption",
+    "icon": "server",
+    "tone": "risk"
+   },
+   {
+    "title": "Server and client asymmetric encryption + symmetric encryption",
+    "icon": "lock",
+    "tone": "risk"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2024/07/best-practices-data-governance.jpg": {
+  "id": "041",
+  "layout": "hub",
+  "title": "Data Governance Best Practices",
+  "center": {
+   "title": "Data Governance Best Practices",
+   "icon": "policy"
+  },
+  "ordered": false,
+  "alt": "Six data governance best practices arranged around a central hub.",
+  "items": [
+   {
+    "title": "Develop and Communicate Your Data Governance Program",
+    "icon": "flag"
+   },
+   {
+    "title": "Develop, Review and Update Data Governance Policies",
+    "icon": "policy"
+   },
+   {
+    "title": "Conduct Regular Data Governance Training",
+    "icon": "training"
+   },
+   {
+    "title": "Gain Executive Buy-In Across the Organization",
+    "icon": "users"
+   },
+   {
+    "title": "Adhere to The Five Stages of Data Quality Management",
+    "icon": "layers"
+   },
+   {
+    "title": "Use the Latest and Greatest Data Governance Tools",
+    "icon": "settings"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2024/12/key-roles-and-their-responsibilities-in-data-governance2.jpg": {
+  "id": "042",
+  "layout": "grid",
+  "ordered": false,
+  "title": "Key Roles and Their Responsibilities in Data Governance",
+  "alt": "Seven data governance roles and what each is responsible for.",
+  "items": [
+   {
+    "title": "Data Governance Council",
+    "text": "Defines the vision, approves policies, monitors governance progress, and allocates resources.",
+    "icon": "policy"
+   },
+   {
+    "title": "Chief Data Officer (CDO)",
+    "text": "Leads governance strategy, promotes responsible data use, mitigates risks, and reports progress.",
+    "icon": "user"
+   },
+   {
+    "title": "Data Owners",
+    "text": "Control data access, ensure data accuracy, maintain compliance, and manage data lifecycle.",
+    "icon": "key"
+   },
+   {
+    "title": "Data Stewards",
+    "text": "Enforce governance policies, resolve data issues, mediate between IT and business, and educate teams.",
+    "icon": "checklist"
+   },
+   {
+    "title": "Data Custodians",
+    "text": "Maintain systems, ensure data security, implement recovery strategies, and optimize infrastructure.",
+    "icon": "settings"
+   },
+   {
+    "title": "Compliance Officers",
+    "text": "Audit data practices, assess risks, report violations, and train teams on legal standards.",
+    "icon": "file-check"
+   },
+   {
+    "title": "Data Users",
+    "text": "Follow governance policies, report inconsistencies, and use data responsibly.",
+    "icon": "users"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2020/10/ransomware-common-warnings.jpg": {
+  "layout": "grid",
+  "ordered": false,
+  "title": "Common Warning Signs of a Ransomware Attack",
+  "alt": "Ten common warning signs of a ransomware attack.",
+  "items": [
+   {
+    "title": "Suspicious Emails",
+    "icon": "mail",
+    "tone": "warn"
+   },
+   {
+    "title": "Unusual File Extensions",
+    "icon": "file",
+    "tone": "warn"
+   },
+   {
+    "title": "Unsolicited Network Scanners",
+    "icon": "search",
+    "tone": "warn"
+   },
+   {
+    "title": "Unusual Network Activity",
+    "icon": "network",
+    "tone": "warn"
+   },
+   {
+    "title": "Unauthorized Access to Active Directory",
+    "icon": "hierarchy",
+    "tone": "warn"
+   },
+   {
+    "title": "MimiKatz and Microsoft Process Explorer",
+    "icon": "terminal",
+    "tone": "warn"
+   },
+   {
+    "title": "Locked Files and Unauthorized Changes",
+    "icon": "lock",
+    "tone": "warn"
+   },
+   {
+    "title": "Software Removal Programs",
+    "icon": "trash",
+    "tone": "warn"
+   },
+   {
+    "title": "Slow Network Performance",
+    "icon": "gauge",
+    "tone": "warn"
+   },
+   {
+    "title": "Reconnaissance Activities & Simulations",
+    "icon": "eye",
+    "tone": "warn"
+   }
+  ],
+  "id": "043"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2024/07/group-policy-settings.jpg": {
+  "id": "054",
+  "layout": "grid",
+  "title": "Group Policy Best Practices",
+  "alt": "Nine numbered Group Policy best practices.",
+  "ordered": true,
+  "items": [
+   {
+    "title": "Clear Naming Policy",
+    "icon": "file"
+   },
+   {
+    "title": "Maintain Separate Organizational Units (OUs)",
+    "icon": "hierarchy"
+   },
+   {
+    "title": "Setting GPOs at the OU Level",
+    "icon": "settings"
+   },
+   {
+    "title": "'Deny' Permission to be avoided",
+    "icon": "x"
+   },
+   {
+    "title": "Knowledge of GPO precedence",
+    "icon": "layers"
+   },
+   {
+    "title": "Monitor and Auditing Group Policy changes",
+    "icon": "eye"
+   },
+   {
+    "title": "Avoid WMI Filters",
+    "icon": "filter"
+   },
+   {
+    "title": "Loopback Processing to be used specifically",
+    "icon": "refresh"
+   },
+   {
+    "title": "Utilizing Advanced Group Policy Management",
+    "icon": "policy"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/08/infographic-how-to-reduce-insider-risk.webp": {
+  "layout": "steps",
+  "title": "How to Reduce Insider Risks Around Sensitive Files",
+  "footer": "Less insider risk. More visibility. Stronger protection for your sensitive data.",
+  "alt": "Five numbered steps for reducing insider risk around sensitive files.",
+  "items": [
+   {
+    "title": "Identify Sensitive Files and Access",
+    "text": "Know what's sensitive and who can access it.",
+    "icon": "search"
+   },
+   {
+    "title": "Enforce Least-Privilege Access",
+    "text": "Give access only to what users need to do their job.",
+    "icon": "lock"
+   },
+   {
+    "title": "Monitor Access to Sensitive Files",
+    "text": "Continuously track file activity and permission changes.",
+    "icon": "eye"
+   },
+   {
+    "title": "Detect Suspicious File Activity",
+    "text": "Spot unusual behavior and potential insider threats early.",
+    "icon": "alert"
+   },
+   {
+    "title": "Investigate and Respond Quickly",
+    "text": "Investigate alerts and take action to minimize risk.",
+    "icon": "checklist"
+   }
+  ],
+  "id": "059"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2023/03/ransomware-infiltrates.jpg": {
+  "id": "061",
+  "layout": "grid",
+  "title": "Top 10 Sneaky Ways Ransomware Infiltrates Your System",
+  "ordered": false,
+  "alt": "Ten ways ransomware spreads, each with a short description.",
+  "items": [
+   {
+    "title": "Phishing",
+    "text": "Tricking users via malicious links/files.",
+    "icon": "mail"
+   },
+   {
+    "title": "Malvertising",
+    "text": "Infected ads deliver ransomware.",
+    "icon": "bug"
+   },
+   {
+    "title": "Fileless Attacks",
+    "text": "Malicious scripts bypass antivirus detection.",
+    "icon": "terminal"
+   },
+   {
+    "title": "Remote Desktop Protocol (RDP)",
+    "text": "Exploiting RDP flaws to deploy ransomware.",
+    "icon": "laptop"
+   },
+   {
+    "title": "Pirated Software",
+    "text": "Ransomware hidden in pirated software.",
+    "icon": "download"
+   },
+   {
+    "title": "Malware Obfuscation",
+    "text": "Hiding ransomware in legitimate software.",
+    "icon": "eye"
+   },
+   {
+    "title": "Ransomware-as-a-Service (RaaS)",
+    "text": "Renting ransomware lowers attack skill barrier.",
+    "icon": "money"
+   },
+   {
+    "title": "Unpatched Vulnerabilities",
+    "text": "Exploiting unpatched flaws for infection.",
+    "icon": "alert"
+   },
+   {
+    "title": "Public Wi-Fi Hotspots",
+    "text": "Hackers target users on unsecured Wi-Fi.",
+    "icon": "wifi"
+   },
+   {
+    "title": "Network Propagation",
+    "text": "Ransomware spreads across connected devices.",
+    "icon": "network"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2024/12/building-a-strong-data-governance-framework1.jpg": {
+  "id": "063",
+  "layout": "steps",
+  "title": "Steps to Create an Enterprise Data Governance Framework",
+  "ordered": true,
+  "alt": "Six steps to create an enterprise data governance framework.",
+  "items": [
+   {
+    "title": "Define Goals",
+    "icon": "target"
+   },
+   {
+    "title": "Assemble Team",
+    "icon": "users"
+   },
+   {
+    "title": "Establish Policies",
+    "icon": "policy"
+   },
+   {
+    "title": "Implement Tools",
+    "icon": "settings"
+   },
+   {
+    "title": "Document Processes",
+    "icon": "file"
+   },
+   {
+    "title": "Monitor and Improve",
+    "icon": "refresh"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2024/10/elements-of-a-data-protection-strategy.jpg": {
+  "id": "066",
+  "layout": "hub",
+  "ordered": false,
+  "title": "Elements of a Data Protection Strategy",
+  "center": {
+   "title": "Data Protection",
+   "icon": "shield"
+  },
+  "alt": "Data protection at the centre surrounded by eight strategy elements.",
+  "items": [
+   {
+    "title": "Data Classification",
+    "icon": "filter"
+   },
+   {
+    "title": "Encryption",
+    "icon": "lock"
+   },
+   {
+    "title": "Access Controls",
+    "icon": "key"
+   },
+   {
+    "title": "Backup and Disaster Recovery",
+    "icon": "backup"
+   },
+   {
+    "title": "Monitoring and Auditing",
+    "icon": "eye"
+   },
+   {
+    "title": "Data concealing and obscuring",
+    "icon": "layers"
+   },
+   {
+    "title": "Incident Response Planning",
+    "icon": "alert"
+   },
+   {
+    "title": "Employee Training and Awareness",
+    "icon": "training"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/07/exessive-permissions.webp": {
+  "layout": "table",
+  "title": "Excessive Permissions",
+  "alt": "Excessive Permissions report listing accounts, effective permissions and Read, Change, Full flags.",
+  "table": {
+   "window": "Excessive Permissions",
+   "product": "Lepide",
+   "columns": [
+    "Account",
+    "Effective permission",
+    "Read",
+    "Change",
+    "Full"
+   ],
+   "rows": [
+    [
+     "lpde4\\justin.hammer",
+     "Full Control",
+     {
+      "check": true,
+      "tone": "risk"
+     },
+     {
+      "check": true,
+      "tone": "risk"
+     },
+     {
+      "check": true,
+      "tone": "risk"
+     }
+    ],
+    [
+     "lpde4\\kelly.maxwell",
+     "Delete subfolders and file...",
+     {
+      "check": true
+     },
+     {
+      "check": true,
+      "tone": "risk"
+     },
+     ""
+    ],
+    [
+     "lpde4\\lilly.diana",
+     "Read permissions, Chang...",
+     {
+      "check": true,
+      "tone": "risk"
+     },
+     {
+      "check": true,
+      "tone": "risk"
+     },
+     ""
+    ],
+    [
+     "lpde4\\john.smith",
+     "List folder / read data, Rea...",
+     {
+      "check": true
+     },
+     {
+      "check": true
+     },
+     ""
+    ]
+   ]
+  },
+  "id": "067"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/07/file-permission-changes.webp": {
+  "id": "068",
+  "layout": "table",
+  "title": "File Permission Changes",
+  "alt": "Report of five file permission changes made by lpde4\\marty.byrde on 05-02-2025.",
+  "table": {
+   "window": "File Permission Changes",
+   "product": "Lepide",
+   "columns": [
+    "When",
+    "Who",
+    "Object name",
+    "Operation"
+   ],
+   "rows": [
+    [
+     "05-02-2025 10:07:07",
+     "lpde4\\marty.byrde",
+     "hardware.pdf",
+     "File Security Change"
+    ],
+    [
+     "05-02-2025 10:08:24",
+     "lpde4\\marty.byrde",
+     "confidential.txt",
+     "File Security Change"
+    ],
+    [
+     "05-02-2025 10:09:42",
+     "lpde4\\marty.byrde",
+     "contact.xlsx",
+     "File Security Change"
+    ],
+    [
+     "05-02-2025 10:09:11",
+     "lpde4\\marty.byrde",
+     "addsess.txt",
+     "File Security Change"
+    ],
+    [
+     "05-02-2025 10:09:09",
+     "lpde4\\marty.byrde",
+     "budget87.pdf",
+     "File Security Change"
+    ]
+   ]
+  }
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/03/exessive-permissions-lepide.webp": {
+  "layout": "table",
+  "title": "Excessive Permissions",
+  "alt": "Excessive Permissions report listing four accounts with their effective permission and Read, Change and Full flags.",
+  "table": {
+   "window": "Excessive Permissions",
+   "columns": [
+    "Account",
+    "Effective permission",
+    "Read",
+    "Change",
+    "Full"
+   ],
+   "rows": [
+    [
+     "lpde4\\justin.hammer",
+     "Full Control",
+     {
+      "check": true,
+      "tone": "risk"
+     },
+     {
+      "check": true,
+      "tone": "risk"
+     },
+     {
+      "check": true,
+      "tone": "risk"
+     }
+    ],
+    [
+     "lpde4\\kelly.maxwell",
+     "Delete subfolders and file...",
+     {
+      "check": true
+     },
+     {
+      "check": true,
+      "tone": "risk"
+     },
+     ""
+    ],
+    [
+     "lpde4\\lilly.diana",
+     "Read permissions, Chang...",
+     {
+      "check": true,
+      "tone": "risk"
+     },
+     {
+      "check": true,
+      "tone": "risk"
+     },
+     ""
+    ],
+    [
+     "lpde4\\john.smith",
+     "List folder / read data, Rea...",
+     {
+      "check": true
+     },
+     {
+      "check": true
+     },
+     ""
+    ]
+   ]
+  },
+  "id": "070"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/03/policy-management-lepide.webp": {
+  "id": "071",
+  "layout": "table",
+  "title": "Policy Management",
+  "alt": "Lepide Protect policy management table showing four active policies, all updated 13/06/2025, with restoration progress.",
+  "table": {
+   "window": "Policy Management",
+   "product": "Lepide Protect",
+   "columns": [
+    "Policy Name",
+    "Active",
+    "Updated",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Remove Inactive User…",
+     {
+      "toggle": true
+     },
+     "13/06/2025",
+     {
+      "progress": 75,
+      "label": "Restoration In Progress"
+     }
+    ],
+    [
+     "Least privilege - finan…",
+     {
+      "toggle": true
+     },
+     "13/06/2025",
+     {
+      "progress": 100,
+      "label": "Restoration Completed"
+     }
+    ],
+    [
+     "Least privilege - techn…",
+     {
+      "toggle": true
+     },
+     "13/06/2025",
+     {
+      "progress": 92,
+      "label": "Restoration In Progress"
+     }
+    ],
+    [
+     "Least privilege - mark…",
+     {
+      "toggle": true
+     },
+     "13/06/2025",
+     {
+      "progress": 100,
+      "label": "Restoration Completed"
+     }
+    ]
+   ]
+  }
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/03/team-management-lepide.webp": {
+  "id": "072",
+  "layout": "table",
+  "title": "Team Management",
+  "alt": "Lepide Protect Team Management screen listing marketing staff with an action dropdown for each.",
+  "table": {
+   "window": "Team Management",
+   "product": "Lepide Protect",
+   "columns": [
+    "Name",
+    "Department",
+    "Title",
+    "Action"
+   ],
+   "rows": [
+    [
+     "Philip Robinson",
+     "Marketing",
+     "Chief Marketing...",
+     {
+      "select": "Apply Least Privilege"
+     }
+    ],
+    [
+     "Justin Hammer",
+     "Marketing",
+     "Head of Market...",
+     {
+      "select": "Apply Least Privilege"
+     }
+    ],
+    [
+     "Kelly Maxwell",
+     "Marketing",
+     "Marketing Exec...",
+     {
+      "select": "Select Action"
+     }
+    ],
+    [
+     "Albert Flores",
+     "Marketing",
+     "Marketing Exec...",
+     {
+      "select": "Select Action"
+     }
+    ]
+   ],
+   "highlight_col": 3
+  }
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/09/infographic-find-excessive-access-to-sensitive-data-copy.webp": {
+  "id": "074",
+  "layout": "steps",
+  "title": "How to Identify Excessive Access to Sensitive Data",
+  "subtitle": "A simple 5-step process to find, analyze, and reduce unnecessary access.",
+  "alt": "Five steps from finding sensitive data to identifying excessive access, with the goal of least privilege access.",
+  "footer": "The goal: Least privilege access. Ensure the right users have the right access for the right reason, and nothing more. Sensitive Data, Users, Effective Access, Appropriate Access.",
+  "items": [
+   {
+    "title": "Find Sensitive Data",
+    "text": "Discover and classify sensitive data across your environment.",
+    "icon": "folder"
+   },
+   {
+    "title": "Determine Who Has Access",
+    "text": "Identify all the ways access is granted, including users, groups, inheritance, and sharing.",
+    "icon": "users"
+   },
+   {
+    "title": "Resolve Access to Users",
+    "text": "Translate group and inherited permissions to the individual users who receive access.",
+    "icon": "user-check"
+   },
+   {
+    "title": "Determine Effective Access",
+    "text": "Understand what each user can actually do with the sensitive data.",
+    "icon": "key"
+   },
+   {
+    "title": "Identify Excessive Access",
+    "text": "Compare effective access with business need and flag excessive access.",
+    "icon": "shield",
+    "tone": "warn"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/10/how-sensitive-data-becomes-discoverable-through-copilot.webp": {
+  "layout": "steps",
+  "title": "How Sensitive Data Becomes Discoverable Through Copilot",
+  "footer": "Key Message: Copilot respects existing permissions; it does not grant new access.",
+  "alt": "Three steps: sensitive data in SharePoint/OneDrive, existing access by users and groups, Copilot may surface content.",
+  "items": [
+   {
+    "title": "Sensitive Data",
+    "icon": "database",
+    "text": "SharePoint / OneDrive"
+   },
+   {
+    "title": "Existing Access",
+    "icon": "users",
+    "text": "Users and groups"
+   },
+   {
+    "title": "Copilot",
+    "icon": "ai",
+    "text": "May surface content"
+   }
+  ],
+  "id": "075"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2024/11/implementing-zero-trust-in-active-directory.jpg": {
+  "id": "076",
+  "layout": "steps",
+  "title": "Implementing Zero Trust in Active Directory",
+  "alt": "Nine-step plan for implementing Zero Trust in Active Directory.",
+  "ordered": true,
+  "items": [
+   {
+    "title": "Map Assets",
+    "text": "Identify critical resources, user roles, and AD dependencies.",
+    "icon": "search"
+   },
+   {
+    "title": "Strengthen Authentication",
+    "text": "Enable MFA, conditional access, and passwordless options.",
+    "icon": "fingerprint"
+   },
+   {
+    "title": "Enforce Least Privilege",
+    "text": "Limit access to only what's necessary; review regularly.",
+    "icon": "lock"
+   },
+   {
+    "title": "Segment Network",
+    "text": "Isolate user accounts, admin accounts, and sensitive resources.",
+    "icon": "network"
+   },
+   {
+    "title": "Monitor Continuously",
+    "text": "Track logins, privilege changes, and anomalies in real time.",
+    "icon": "eye"
+   },
+   {
+    "title": "Secure Privileged Accounts",
+    "text": "Use admin-only workstations, rotate credentials, and monitor access.",
+    "icon": "admin"
+   },
+   {
+    "title": "Use Modern Tools",
+    "text": "Adopt IAM, PAM, and EDR for enhanced protection.",
+    "icon": "wrench"
+   },
+   {
+    "title": "Train Teams",
+    "text": "Educate employees on Zero Trust principles and threats.",
+    "icon": "training"
+   },
+   {
+    "title": "Review Regularly",
+    "text": "Update policies and tools to counter evolving threats.",
+    "icon": "refresh"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2025/10/the-prevent-framework.jpg": {
+  "layout": "grid",
+  "ordered": true,
+  "title": "The P.R.E.V.E.N.T Framework",
+  "alt": "The seven letters of the P.R.E.V.E.N.T framework for preventing insider threat data breaches.",
+  "items": [
+   {
+    "value": "P",
+    "title": "Prioritize",
+    "text": "Identify and classify your crucial data",
+    "icon": "checklist"
+   },
+   {
+    "value": "R",
+    "title": "Restrict",
+    "text": "Access by enforcing least privilege and RBAC",
+    "icon": "lock"
+   },
+   {
+    "value": "E",
+    "title": "Enable",
+    "text": "Continuous monitoring in file systems, AD, cloud apps",
+    "icon": "chart"
+   },
+   {
+    "value": "V",
+    "title": "Verify",
+    "text": "Via automated access reviews, policy enforcement",
+    "icon": "check"
+   },
+   {
+    "value": "E",
+    "title": "Educate",
+    "text": "Users via continuous training and phishing simulations",
+    "icon": "training"
+   },
+   {
+    "value": "N",
+    "title": "Notify & respond",
+    "text": "Using real-time alerts + playbooks for containment",
+    "icon": "bell"
+   },
+   {
+    "value": "T",
+    "title": "Test & research",
+    "text": "Running experiments, red-teams, and build evidence",
+    "icon": "lightbulb"
+   }
+  ],
+  "id": "078"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/08/infographic-how-to-produce-audit-ready-gdpr-reports.webp": {
+  "id": "079",
+  "layout": "steps",
+  "title": "From GDPR Activity to Audit-Ready Evidence",
+  "subtitle": "A complete process to collect, organize and report audit data for GDPR compliance",
+  "alt": "Five-step process from identifying data sources to generating an audit-ready GDPR report, with a key takeaway equation.",
+  "items": [
+   {
+    "title": "Identify data sources",
+    "text": "Find systems that store, process or provide access to personal data. Active Directory; Microsoft 365; File Servers; Databases; Business Applications.",
+    "icon": "database"
+   },
+   {
+    "title": "Capture relevant activity",
+    "text": "Collect audit events that matter for GDPR accountability: User activity (who accessed data); File / data access (access, create, modify, delete); Permission & group changes (rights and access changes); Authentication events (success & failed logins); Privileged user activity (admin and high impact actions).",
+    "icon": "eye"
+   },
+   {
+    "title": "Add context & correlate",
+    "text": "Turn raw logs into meaningful information by connecting the dots: Who (user identity), Did What (activity type), To What (resource), When (timestamp), From Where (source / location). Correlate events across systems to reveal the full story.",
+    "icon": "link"
+   },
+   {
+    "title": "Protect & organize evidence",
+    "text": "Centralize and secure audit data so it is accurate, complete and available when needed. Centralize: collect logs in a single, central repository. Secure: protect data integrity and prevent tampering. Retain: keep logs for the required retention period. Make Searchable: index and organize for fast search and investigation.",
+    "icon": "shield"
+   },
+   {
+    "title": "Generate audit-ready GDPR report",
+    "text": "Produce clear, contextual reports that answer the key questions. GDPR Audit Report: who accessed the data and when; what changes were made; permission & account changes; authentication and security events; suspicious or unauthorized activity. Clear, accurate and complete evidence for compliance reviews, audits and investigations.",
+    "icon": "report",
+    "tone": "good"
+   }
+  ],
+  "footer": "Key takeaway: Raw Audit Logs ≠ Relevant Activity + Context & Correlation + Protected & Organized Evidence = Audit-Ready Evidence for GDPR Compliance. Relevant activity + context + correlation + clear reporting = audit-ready evidence."
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2022/06/backups.jpg": {
+  "id": "080",
+  "layout": "steps",
+  "title": "Maintaining Regular Backups",
+  "ordered": true,
+  "alt": "Backup rule: three copies of data, on local storage and cloud, one stored offsite.",
+  "items": [
+   {
+    "title": "copies of data",
+    "value": "3",
+    "icon": "file"
+   },
+   {
+    "title": "local storage and cloud",
+    "value": "2",
+    "icon": "server"
+   },
+   {
+    "title": "stored offsite",
+    "value": "1",
+    "icon": "cloud"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2022/06/10-Steps-to-Recover-from-a-Ransomware-Attack.jpg": {
+  "id": "081",
+  "layout": "steps",
+  "title": "10 Steps to Recover from a Ransomware Attack",
+  "alt": "Ten ordered steps for recovering from a ransomware attack, from not paying the ransom to restoring from a backup.",
+  "items": [
+   {
+    "title": "Don't pay the ransom",
+    "icon": "money"
+   },
+   {
+    "title": "Find the source",
+    "icon": "database"
+   },
+   {
+    "title": "Identify the ransomware strain",
+    "icon": "search"
+   },
+   {
+    "title": "Record the details of the attack",
+    "icon": "report"
+   },
+   {
+    "title": "Disconnect external storage devices",
+    "icon": "usb"
+   },
+   {
+    "title": "Turn all the devices off and disconnect them from the network",
+    "icon": "zap"
+   },
+   {
+    "title": "Disable maintenance tasks",
+    "icon": "x"
+   },
+   {
+    "title": "Alert all your users",
+    "icon": "bell"
+   },
+   {
+    "title": "Reimage infected endpoints, servers, and virtual machines",
+    "icon": "settings"
+   },
+   {
+    "title": "Restore from a backup to a clean device",
+    "icon": "restore"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/09/infographic-how-sensitive-data-becomes-exposed-through-copilot.webp": {
+  "layout": "steps",
+  "title": "How Sensitive Data Becomes Exposed Through Microsoft Copilot",
+  "subtitle": "Copilot uses the content users already have access to. When permissions are too broad, sensitive information can be found, summarized and used much more easily.",
+  "footer": "Existing permissions determine the risk. The more access users have, the easier it becomes for Copilot to surface sensitive information.",
+  "alt": "Four stages from sensitive data in Microsoft 365, through access paths and common access issues, to Copilot finding and summarizing it.",
+  "items": [
+   {
+    "title": "Sensitive Data in Microsoft 365",
+    "icon": "database",
+    "text": "Important information across your organization. Emails and chats; Documents and files; Meetings and recordings; Business data; Customer data and credentials"
+   },
+   {
+    "title": "Access Paths Make It Available",
+    "icon": "hierarchy",
+    "text": "Users can access data through multiple paths. Direct permissions; Group memberships; Inherited permissions; Sharing links; Guest access"
+   },
+   {
+    "title": "Common Access Issues Increase Exposure",
+    "icon": "alert",
+    "text": "Everyday permission challenges can give users broader access than needed. Oversharing of files; Stale access; Broad group memberships; Excessive permissions",
+    "tone": "warn"
+   },
+   {
+    "title": "Microsoft 365 Copilot",
+    "icon": "ai",
+    "text": "Finds, summarizes and uses relevant information from the content users can access. Sensitive information becomes easier to find, summarize and use.",
+    "tone": "risk"
+   }
+  ],
+  "id": "082"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2024/07/How-To-Protect-Your-Sensitive-Data-1.jpg": {
+  "id": "083",
+  "layout": "grid",
+  "title": "6 Ways to Protect Your Sensitive Data",
+  "alt": "Six numbered ways to protect sensitive data.",
+  "ordered": true,
+  "items": [
+   {
+    "title": "Data Masking & Encryption",
+    "icon": "lock"
+   },
+   {
+    "title": "Access Control",
+    "icon": "key"
+   },
+   {
+    "title": "Network and Data Storage Security",
+    "icon": "server"
+   },
+   {
+    "title": "Real-Time Change Auditing",
+    "icon": "eye"
+   },
+   {
+    "title": "Staff Education and Training",
+    "icon": "training"
+   },
+   {
+    "title": "Regular Reviews and Improvement",
+    "icon": "refresh"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2025/09/inactive-users.webp": {
+  "layout": "table",
+  "title": "Inactive Users in Active Directory",
+  "alt": "Inactive Users report from Active Directory with the Inactive column highlighted.",
+  "table": {
+   "window": "Inactive Users - Active Directory",
+   "columns": [
+    "Object Path",
+    "SAM name",
+    "Last logon",
+    "Inactive"
+   ],
+   "highlight_col": 3,
+   "rows": [
+    [
+     "\\local\\lpde4\\Users\\Exchange Online-Ap...",
+     "$A51000-C70NF2LB8OEB",
+     "Never",
+     "N/A"
+    ],
+    [
+     "\\local\\lpde4\\AUS Office\\Users\\Ash.Wil...",
+     "Ash.Williams",
+     "19-04-2023 02:03:31",
+     "442 Day(s) 19 Hour(s)"
+    ],
+    [
+     "\\local\\lpde4\\US Office\\Users\\Lou.Bl...",
+     "Lou.Bloom",
+     "15-05-2023 12:17:01",
+     "416 Day(s) 21 Hour(s)"
+    ],
+    [
+     "\\local\\lpde4\\Asia Office\\Users\\Paul.Al...",
+     "Paul.Allen",
+     "27-09-2023 08:19:51",
+     "282 Day(s) 1 Hour(s)"
+    ],
+    [
+     "\\local\\lpde4\\UK Office\\Users\\Rick.De...",
+     "Rick.Deckard",
+     "20-11-2023 08:30:51",
+     "227 Day(s) 13 Hour(s)"
+    ]
+   ]
+  },
+  "id": "084"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2025/09/ad-permissions-changes.jpg": {
+  "id": "085",
+  "layout": "table",
+  "title": "Permission Changes",
+  "alt": "Lepide Permission Changes report listing five permission modifications by GALEAD\\sross on DM-DC78.",
+  "table": {
+   "window": "Permission Changes",
+   "columns": [
+    "Who Modified",
+    "When",
+    "What",
+    "Where"
+   ],
+   "rows": [
+    [
+     "GALEAD\\sross",
+     "27-09-2023 08:19:51",
+     "Permission Modified :…",
+     "DM-DC78.lpde79.loc…"
+    ],
+    [
+     "GALEAD\\sross",
+     "19-04-2023 02:03:31",
+     "Permission Modified :…",
+     "DM-DC78.lpde79.loc…"
+    ],
+    [
+     "GALEAD\\sross",
+     "15-05-2023 12:17:01",
+     "Permission Modified :…",
+     "DM-DC78.lpde79.loc…"
+    ],
+    [
+     "GALEAD\\sross",
+     "27-09-2023 08:19:51",
+     "Permission Modified :…",
+     "DM-DC78.lpde79.loc…"
+    ],
+    [
+     "GALEAD\\sross",
+     "20-11-2023 08:30:51",
+     "Permission Modified :…",
+     "DM-DC78.lpde79.loc…"
+    ]
+   ]
+  }
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2025/09/gp-membership-changes.jpg": {
+  "id": "086",
+  "layout": "table",
+  "title": "All Group Changes",
+  "alt": "Lepide report listing recent group membership changes with who, when, operation and where.",
+  "table": {
+   "window": "All Group Changes",
+   "columns": [
+    "Group Path",
+    "Who Modified",
+    "When",
+    "Operation",
+    "Where"
+   ],
+   "rows": [
+    [
+     "\\local\\lpde4\\...",
+     "Marty.Byrde",
+     "18/03/2025 11:51",
+     "Member Removed",
+     "dcd01.lpde4.local"
+    ],
+    [
+     "\\local\\lpde4\\...",
+     "Neal.Gamby",
+     "18/03/2025 11:48",
+     "Member Removed",
+     "dcd01.lpde4.local"
+    ],
+    [
+     "\\local\\lpde4\\...",
+     "Neal.Gamby",
+     "18/03/2025 11:44",
+     "Member Added",
+     "dcd01.lpde4.local"
+    ],
+    [
+     "\\local\\lpde4\\...",
+     "Lee.Russell",
+     "18/03/2025 11:43",
+     "Member Added",
+     "dcd01.lpde4.local"
+    ],
+    [
+     "\\local\\lpde4\\...",
+     "Developer...",
+     "18/03/2025 10:52",
+     "Member Added",
+     "dcd01.lpde4.local"
+    ]
+   ],
+   "highlight_col": 3
+  }
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2025/09/gp-audit-report.webp": {
+  "id": "087",
+  "layout": "table",
+  "title": "All Group Policy Changes",
+  "alt": "Lepide All Group Policy Changes report showing GPO settings added by cod\\Administrator.",
+  "table": {
+   "window": "All Group Policy Changes",
+   "product": "Lepide",
+   "columns": [
+    "When",
+    "Operation",
+    "GPO Setting",
+    "Where"
+   ],
+   "rows": [
+    [
+     "GPO Name: Auditing User Account Management",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Gpo Setting Path: Computer Configuration (Enabled)\\Policies\\Windows Settings\\Sec..",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Who: cod\\Administrator",
+     "",
+     "",
+     ""
+    ],
+    [
+     "11/14/2017 11...",
+     {
+      "badge": "Setting Added",
+      "tone": "good"
+     },
+     "Audit User Account Management",
+     "SPEX10.www.cod.com"
+    ],
+    [
+     "Gpo Setting Path: Computer Configuration (Enabled)\\Policies\\Windows Settings\\Sec..",
+     "",
+     "",
+     ""
+    ],
+    [
+     "Who: cod\\Administrator",
+     "",
+     "",
+     ""
+    ],
+    [
+     "11/22/2017 2...",
+     {
+      "badge": "Setting Added",
+      "tone": "good"
+     },
+     "Audit System Event",
+     "SPEX10.www.cod.com"
+    ],
+    [
+     "11/22/2017 2...",
+     {
+      "badge": "Setting Added",
+      "tone": "good"
+     },
+     "Audit privilege use",
+     "SPEX10.www.cod.com"
+    ],
+    [
+     "11/22/2017 2...",
+     {
+      "badge": "Setting Added",
+      "tone": "good"
+     },
+     "Audit process tracking",
+     "SPEX10.www.cod.com"
+    ],
+    [
+     "11/22/2017 2...",
+     {
+      "badge": "Setting Added",
+      "tone": "good"
+     },
+     "Audit object access",
+     "SPEX10.www.cod.com"
+    ]
+   ]
+  }
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2025/09/failed-logons-ad.webp": {
+  "layout": "table",
+  "title": "Failed Logons",
+  "subtitle": "Active Directory",
+  "alt": "Failed Logons report for Active Directory with the Reason column highlighted.",
+  "table": {
+   "window": "Failed Logons",
+   "product": "Lepide",
+   "columns": [
+    "Who",
+    "When",
+    "Where",
+    "Reason"
+   ],
+   "highlight_col": 3,
+   "rows": [
+    [
+     "Kelly.maxwell@lpde4.local",
+     "16-04-2024 22:20",
+     "DMD01",
+     "User name does not exist"
+    ],
+    [
+     "neal.gamby@lpde4.local",
+     "19-04-2024 6:10",
+     "DMD01",
+     "Bad password"
+    ],
+    [
+     "neal.gamby@lpde4.local",
+     "19-04-2024 22:20",
+     "DMD01",
+     "Bad password"
+    ],
+    [
+     "neal.gamby@lpde4.local",
+     "19-04-2024 22:20",
+     "DMD01",
+     "Bad password"
+    ],
+    [
+     "neal.gamby@lpde4.local",
+     "19-04-2024 22:20",
+     "DMD01",
+     "Expired password"
+    ]
+   ]
+  },
+  "id": "088"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/10/intended-vs-effective-access.webp": {
+  "id": "089",
+  "layout": "compare",
+  "title": "Intended Access vs Effective Access",
+  "subtitle": "A user's intended and effective access both feed Microsoft Copilot.",
+  "footer": "Lepide POV: For Copilot readiness, effective access is what matters.",
+  "alt": "A user has intended access (what they are supposed to access) and effective access (what they can actually access); Microsoft Copilot uses the effective access.",
+  "columns": [
+   {
+    "title": "Intended Access",
+    "subtitle": "What the user is supposed to access based on their role and responsibilities.",
+    "tone": "good",
+    "icon": "check",
+    "items": [
+     {
+      "title": "Team sites and documents",
+      "icon": "folder"
+     },
+     {
+      "title": "Teams content",
+      "icon": "users"
+     },
+     {
+      "title": "Work emails",
+      "icon": "mail"
+     }
+    ]
+   },
+   {
+    "title": "Effective Access",
+    "subtitle": "What the user can actually access based on all applicable permissions, groups, inheritance, sharing and access controls.",
+    "tone": "risk",
+    "icon": "alert",
+    "items": [
+     {
+      "title": "Group membership",
+      "icon": "users"
+     },
+     {
+      "title": "Inherited permissions",
+      "icon": "hierarchy"
+     },
+     {
+      "title": "Sharing links and direct sharing",
+      "icon": "share"
+     },
+     {
+      "title": "Teams membership",
+      "icon": "users"
+     },
+     {
+      "title": "External and guest access",
+      "icon": "user-plus"
+     },
+     {
+      "title": "Past roles and projects",
+      "icon": "folder"
+     }
+    ]
+   }
+  ],
+  "verdict": "Microsoft Copilot: Uses the user's effective access to find, summarize and generate content across Microsoft 365."
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/10/what-makes-a-permission-high-risk.webp": {
+  "layout": "compare",
+  "title": "What Makes a Permission High Risk?",
+  "footer": "Lepide POV: Not every excessive permission has the same risk. Focus on permissions that expose sensitive data to a broad audience.",
+  "alt": "Three factors, excessive access, sensitive data and broad exposure, combine to make a permission a higher priority for remediation.",
+  "columns": [
+   {
+    "title": "Excessive Access",
+    "tone": "warn",
+    "icon": "users",
+    "subtitle": "Users have more access than they need for their role.",
+    "items": [
+     {
+      "title": "Over-permissioned users and groups",
+      "icon": "user-plus"
+     },
+     {
+      "title": "Broad group membership",
+      "icon": "users"
+     },
+     {
+      "title": "Unnecessary or stale permissions",
+      "icon": "settings"
+     }
+    ]
+   },
+   {
+    "title": "Sensitive Data",
+    "tone": "risk",
+    "icon": "file",
+    "subtitle": "Access to personal, financial, regulated or confidential information increases the impact.",
+    "items": [
+     {
+      "title": "Personal and employee data",
+      "icon": "file"
+     },
+     {
+      "title": "Financial records and contracts",
+      "icon": "database"
+     },
+     {
+      "title": "Regulated and confidential information",
+      "icon": "shield"
+     }
+    ]
+   },
+   {
+    "title": "Broad Exposure",
+    "tone": "warn",
+    "icon": "globe",
+    "subtitle": "More people can access the data than intended.",
+    "items": [
+     {
+      "title": "Large groups and organization-wide access",
+      "icon": "users"
+     },
+     {
+      "title": "Sharing links and external access",
+      "icon": "share"
+     },
+     {
+      "title": "Access through Teams, SharePoint and OneDrive",
+      "icon": "building"
+     }
+    ]
+   }
+  ],
+  "verdict": "Higher Priority for Remediation",
+  "id": "090"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/10/copilot-permission-governance-lifecycle.webp": {
+  "id": "091",
+  "layout": "steps",
+  "title": "How to Reduce Over-Permissioned Access Before Enabling Copilot",
+  "subtitle": "Review who has access, identify unnecessary permissions, and take action to reduce risk before Copilot makes existing data easier to find and use.",
+  "alt": "Four-step process: assess current access, identify over-permissioned access, take action, enable Copilot with greater confidence.",
+  "items": [
+   {
+    "title": "Assess Current Access",
+    "text": "Find out what users and groups can access across Microsoft 365: SharePoint sites; Teams and channels; OneDrive files; Exchange mailboxes.",
+    "icon": "search"
+   },
+   {
+    "title": "Identify Over-Permissioned Access",
+    "text": "Highlight users and groups with unnecessary or excessive access: Full Control; Broad Access; Unused Access; Inherited Access.",
+    "icon": "alert",
+    "tone": "warn"
+   },
+   {
+    "title": "Take Action",
+    "text": "Remove unnecessary access, review group memberships and clean up stale permissions: remove unused users and groups; review inherited permissions; remove excessive access; implement ongoing review and governance.",
+    "icon": "wrench"
+   },
+   {
+    "title": "Enable Copilot with Greater Confidence",
+    "text": "With cleaner permissions, Copilot can provide relevant results while reducing the risk of unintentional data exposure.",
+    "icon": "ai",
+    "tone": "good"
+   }
+  ],
+  "footer": "Lepide POV: Clean up over-permissioned access now to make Copilot safer and more valuable. Review, reduce and govern access so users can get relevant AI-powered insights without exposing sensitive data."
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2025/06/infographic-hidden-access-rights-in-m365.jpg": {
+  "id": "092",
+  "layout": "hub",
+  "title": "How to Uncover Hidden Permissions in Microsoft 365",
+  "center": {
+   "title": "How to Uncover Hidden Permissions in Microsoft 365",
+   "icon": "eye"
+  },
+  "ordered": false,
+  "alt": "Four ways to uncover hidden permissions in Microsoft 365.",
+  "items": [
+   {
+    "title": "Audit Access",
+    "text": "Check links, guests, outdated roles",
+    "icon": "search"
+   },
+   {
+    "title": "Trace Access Paths",
+    "text": "Map direct & inherited access",
+    "icon": "hierarchy"
+   },
+   {
+    "title": "Use Tools",
+    "text": "Automate reviews (e.g. Purview)",
+    "icon": "settings"
+   },
+   {
+    "title": "Monitor Access Flows",
+    "text": "Track how permissions spread and persist",
+    "icon": "chart"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2019/04/permission-by-user.webp": {
+  "id": "105",
+  "layout": "table",
+  "title": "Permissions by User",
+  "alt": "Lepide Permissions by User report showing a folder and its files with owner, content type, compliance and effective permissions.",
+  "table": {
+   "window": "Permissions by User",
+   "product": "Lepide",
+   "columns": [
+    "Object Name",
+    "Path",
+    "Owner",
+    "Content Type",
+    "Compliance",
+    "Effective Permissions"
+   ],
+   "rows": [
+    [
+     "2024",
+     "C:\\Budget...",
+     "lpde4\\lilly.diana",
+     "",
+     "",
+     "Full Control"
+    ],
+    [
+     "Forcast",
+     "",
+     "",
+     "No Sensitive Co...",
+     "N/A",
+     "Full Control"
+    ],
+    [
+     "Temp...",
+     "",
+     "",
+     "No Sensitive Co...",
+     "N/A",
+     "Full Control"
+    ]
+   ]
+  }
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2019/04/apply-least-privilege.webp": {
+  "layout": "table",
+  "title": "Policy Management",
+  "subtitle": "Lepide Protect",
+  "alt": "Policy Management table showing Apply Least Privilege policies with status, last scan and restoration progress.",
+  "table": {
+   "window": "Policy Management",
+   "product": "Lepide Protect",
+   "columns": [
+    "Policy Name",
+    "Status",
+    "Last Scan",
+    "Policy Status"
+   ],
+   "rows": [
+    [
+     "Apply Least Privilege",
+     {
+      "toggle": true
+     },
+     "13/06/2025",
+     {
+      "progress": 75,
+      "label": "Restoration In Progress"
+     }
+    ],
+    [
+     "Apply Least Privilege",
+     {
+      "toggle": true
+     },
+     "13/06/2025",
+     {
+      "progress": 100,
+      "label": "Restoration Completed"
+     }
+    ],
+    [
+     "Apply Least Privilege",
+     {
+      "toggle": true
+     },
+     "13/06/2025",
+     {
+      "progress": 92,
+      "label": "Restoration In Progress"
+     }
+    ],
+    [
+     "Apply Least Privilege - Cris",
+     {
+      "toggle": true
+     },
+     "13/06/2025",
+     {
+      "progress": 100,
+      "label": "Restoration Completed"
+     }
+    ]
+   ]
+  },
+  "id": "106"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2019/04/permissions-by-object.webp": {
+  "id": "107",
+  "layout": "table",
+  "title": "Permissions by Object",
+  "alt": "File server report of five users, their permissions, how applied and what they apply to.",
+  "table": {
+   "window": "Permissions by Object",
+   "product": "Lepide",
+   "columns": [
+    "User",
+    "Permission",
+    "Method",
+    "Applied To"
+   ],
+   "rows": [
+    [
+     "lpde4\\Catherine",
+     "Created files / write...",
+     "Directly Applied",
+     "This folder, subfolder..."
+    ],
+    [
+     "lpde4\\Finance Team",
+     "Created files / write...",
+     "Indirect through...",
+     "N/A"
+    ],
+    [
+     "lpde4\\Rick.Deckard",
+     "Full Control",
+     "Inherited",
+     "This Object Only"
+    ],
+    [
+     "lpde4\\James.Howard",
+     "Created files / write...",
+     "Inherited",
+     "This folder, subfolder..."
+    ],
+    [
+     "lpde4\\Justin.Hammer",
+     "Full Control",
+     "Inherited",
+     "This Object Only"
+    ]
+   ]
+  }
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2019/04/effective-permissions.webp": {
+  "layout": "table",
+  "title": "Effective Permissions Grid View",
+  "alt": "Grid View showing five permissions, each effective under share, NTFS and combined effective permissions.",
+  "table": {
+   "window": "Grid View",
+   "columns": [
+    "Permissions",
+    "Effective Share Permissions",
+    "Effective NTFS Permissions",
+    "Effective Permissions"
+   ],
+   "rows": [
+    [
+     "List folder / read data",
+     "Yes",
+     "Yes",
+     "Yes"
+    ],
+    [
+     "Create files / write data",
+     "Yes",
+     "Yes",
+     "Yes"
+    ],
+    [
+     "Create folders / append data",
+     "Yes",
+     "Yes",
+     "Yes"
+    ],
+    [
+     "Read extended attributes",
+     "Yes",
+     "Yes",
+     "Yes"
+    ],
+    [
+     "Write extended attributes",
+     "Yes",
+     "Yes",
+     "Yes"
+    ]
+   ]
+  },
+  "id": "108"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2021/10/12-pci-dss-requirements.jpg": {
+  "id": "121",
+  "layout": "hub",
+  "title": "12 PCI DSS Requirements",
+  "center": {
+   "title": "12 PCI DSS Requirements",
+   "icon": "shield"
+  },
+  "ordered": false,
+  "alt": "Twelve PCI DSS requirements arranged around a central hexagon.",
+  "items": [
+   {
+    "title": "Implement strong firewalls.",
+    "icon": "shield"
+   },
+   {
+    "title": "Enforce strong password policies.",
+    "icon": "lock"
+   },
+   {
+    "title": "Encrypt data and limit storage.",
+    "icon": "folder"
+   },
+   {
+    "title": "Use HTTPS and VPNs for secure data transmission.",
+    "icon": "globe"
+   },
+   {
+    "title": "Keep antivirus software up-to-date.",
+    "icon": "bug"
+   },
+   {
+    "title": "Regularly patch and update systems.",
+    "icon": "refresh"
+   },
+   {
+    "title": "Implement role-based access controls.",
+    "icon": "key"
+   },
+   {
+    "title": "Assign unique IDs to each user.",
+    "icon": "id-card"
+   },
+   {
+    "title": "Protect physical access to data centers.",
+    "icon": "building"
+   },
+   {
+    "title": "Monitor and log network activity.",
+    "icon": "chart"
+   },
+   {
+    "title": "Conduct regular vulnerability assessments.",
+    "icon": "search"
+   },
+   {
+    "title": "Maintain a comprehensive security policy.",
+    "icon": "policy"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/10/permissions-accumulation-compact.webp": {
+  "id": "122",
+  "layout": "steps",
+  "title": "How Excessive Access Develops",
+  "ordered": true,
+  "alt": "A user joins Finance, moves to IT, and an access review finds old access remains.",
+  "footer": "Old permissions remain unless reviewed and removed.",
+  "items": [
+   {
+    "title": "Joins Finance",
+    "text": "Finance access",
+    "icon": "user-plus"
+   },
+   {
+    "title": "Moves to IT",
+    "text": "IT access added",
+    "icon": "users"
+   },
+   {
+    "title": "Access review",
+    "text": "Old access found",
+    "icon": "search",
+    "tone": "good"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2019/12/SOC-Audit-Infographic.png": {
+  "id": "127",
+  "layout": "grid",
+  "ordered": true,
+  "title": "What is a SOC Audit?",
+  "alt": "Four types of SOC report: SOC 1, SOC 2, SOC 3 and SOC for Cybersecurity.",
+  "items": [
+   {
+    "title": "SOC 1: ICFR",
+    "text": "Internal Control over Financial Reporting. Essentially anything related to a user entity's financial reports.",
+    "icon": "money"
+   },
+   {
+    "title": "SOC 2: Trust Services Criteria",
+    "text": "Provides assurance to clients, management and others about the security, availability, integrity, confidentiality and privacy of systems and data.",
+    "icon": "shield"
+   },
+   {
+    "title": "SOC 3: General Report",
+    "text": "Intended for user entities who want clarification about specific elements of SOC 2 without needing the total report.",
+    "icon": "report"
+   },
+   {
+    "title": "SOC for Cybersecurity",
+    "text": "Provides an understanding of whether an organization's policies, procedures, controls and solutions are ensuring the adequate protection of sensitive data.",
+    "icon": "lock"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/08/infographic-stay-with-varonis-or-evaluate-alternative-v1.webp": {
+  "layout": "flow",
+  "title": "Should You Stay with Varonis or Evaluate an Alternative?",
+  "subtitle": "The below decision tree can help you find the right path.",
+  "footer": "Don't let the deadline decide for you. Evaluate your requirements, compare your options, and choose the platform that ensures security, compliance, and control—on your terms.",
+  "alt": "Decision tree for Varonis Self-Hosted customers before its end-of-life date, leading to evaluating alternatives, comparing options, or moving to Varonis SaaS.",
+  "nodes": [
+   {
+    "kind": "start",
+    "title": "You are currently using Varonis Self-Hosted",
+    "text": "EOL Date: December 31, 2026",
+    "icon": "server"
+   },
+   {
+    "kind": "decision",
+    "title": "Do you require the security platform to be self-hosted?",
+    "text": "(due to regulatory, infrastructure, data residency, or operational requirements)",
+    "icon": "lock",
+    "side": {
+     "label": "Yes",
+     "title": "Evaluate Alternatives",
+     "tone": "risk"
+    }
+   },
+   {
+    "kind": "decision",
+    "title": "Is a vendor-hosted SaaS platform acceptable for your organization?",
+    "icon": "cloud",
+    "side": {
+     "label": "No",
+     "title": "Evaluate Alternatives: Varonis is moving its platform strategy to SaaS.",
+     "tone": "risk"
+    }
+   },
+   {
+    "kind": "decision",
+    "title": "Do you have concerns about cost, total cost of ownership or operational complexity with Varonis?",
+    "icon": "money",
+    "side": {
+     "label": "Yes",
+     "title": "Compare Alternatives: Explore options that may offer better value, simplicity and flexibility.",
+     "tone": "risk"
+    }
+   },
+   {
+    "kind": "decision",
+    "title": "Are you heavily invested in the Varonis ecosystem (integrations, trained team, workflows)?",
+    "icon": "users",
+    "side": {
+     "label": "No",
+     "title": "Compare Both Options: Evaluate Varonis SaaS against strong alternatives and choose what fits your long-term goals.",
+     "tone": "risk"
+    }
+   },
+   {
+    "kind": "end",
+    "title": "Varonis SaaS May Make Sense",
+    "text": "Transitioning to Varonis SaaS could be the right path forward.",
+    "icon": "check"
+   }
+  ],
+  "id": "128"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/05/data-centric-security.webp": {
+  "id": "129",
+  "layout": "hub",
+  "title": "The industry has gone all in on data-centric security",
+  "alt": "Data-centric security approaches: data access governance, data loss prevention, data security posture management, data discovery and classification, data detection and response.",
+  "center": {
+   "title": "Data-centric security",
+   "icon": "shield"
+  },
+  "ordered": false,
+  "items": [
+   {
+    "title": "Data access governance",
+    "icon": "key"
+   },
+   {
+    "title": "Data loss prevention",
+    "icon": "shield"
+   },
+   {
+    "title": "Data security posture management",
+    "icon": "gauge"
+   },
+   {
+    "title": "Data discovery and classification",
+    "icon": "search"
+   },
+   {
+    "title": "Data detection and response",
+    "icon": "alert"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/05/identity-data-disconnect.webp": {
+  "layout": "compare",
+  "title": "The Identity-Data Disconnect",
+  "alt": "Two separate blocks, Identity (Active Directory / Entra ID) and Data (files and folders), divided by a gap.",
+  "columns": [
+   {
+    "title": "Identity",
+    "tone": "brand",
+    "icon": "id-card",
+    "subtitle": "Active Directory / Entra ID",
+    "items": []
+   },
+   {
+    "title": "Data",
+    "tone": "brand",
+    "icon": "folder",
+    "subtitle": "Files and folders",
+    "items": []
+   }
+  ],
+  "id": "130"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/05/invisible-risk.webp": {
+  "id": "131",
+  "layout": "grid",
+  "title": "If identity and data are disconnected, risk is invisible.",
+  "ordered": false,
+  "alt": "Four risks that become invisible when identity and data are disconnected.",
+  "items": [
+   {
+    "title": "Privileged account misuse",
+    "icon": "admin",
+    "tone": "risk"
+   },
+   {
+    "title": "Orphaned or inactive accounts",
+    "icon": "user-x",
+    "tone": "risk"
+   },
+   {
+    "title": "Unmonitored data access",
+    "icon": "eye",
+    "tone": "risk"
+   },
+   {
+    "title": "Sensitive data exposure",
+    "icon": "folder",
+    "tone": "risk"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/05/bridge-identity-data-disconnect.webp": {
+  "id": "132",
+  "layout": "hub",
+  "title": "Bridging the Identity-Data Disconnect",
+  "center": {
+   "title": "Lepide",
+   "icon": "link"
+  },
+  "ordered": false,
+  "alt": "Lepide connects identity (Active Directory / Entra ID) and data (files and folders) through five capabilities.",
+  "items": [
+   {
+    "title": "Identity",
+    "text": "Active Directory / Entra ID",
+    "icon": "id-card"
+   },
+   {
+    "title": "Data",
+    "text": "Files and folders",
+    "icon": "folder"
+   },
+   {
+    "title": "Visualize identity risk",
+    "text": "Your identity threat surface.",
+    "icon": "chart"
+   },
+   {
+    "title": "Spot access exposure",
+    "text": "Who has access to what?",
+    "icon": "eye"
+   },
+   {
+    "title": "Connect identity + data",
+    "text": "Complete contextual data visibility.",
+    "icon": "link"
+   },
+   {
+    "title": "Monitor behavior",
+    "text": "How access is actually being used.",
+    "icon": "bell"
+   },
+   {
+    "title": "Take action",
+    "text": "Detect and respond to threats in real time.",
+    "icon": "zap"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2022/11/Top-10-Active-Directory-Attack-Methods.jpg": {
+  "id": "133",
+  "layout": "grid",
+  "ordered": true,
+  "title": "Top 10 Active Directory Attack Methods",
+  "alt": "Ten numbered Active Directory attack methods.",
+  "items": [
+   {
+    "title": "Kerberoasting",
+    "icon": "key",
+    "tone": "risk"
+   },
+   {
+    "title": "Password Spraying",
+    "icon": "lock",
+    "tone": "risk"
+   },
+   {
+    "title": "Local Loop Multicast Name Resolution (LLMNR)",
+    "icon": "network",
+    "tone": "risk"
+   },
+   {
+    "title": "Pass-the-hash with Mimikatz",
+    "icon": "fingerprint",
+    "tone": "risk"
+   },
+   {
+    "title": "Default Credentials",
+    "icon": "id-card",
+    "tone": "risk"
+   },
+   {
+    "title": "Hard-coded Credentials",
+    "icon": "file",
+    "tone": "risk"
+   },
+   {
+    "title": "Privilege Escalation",
+    "icon": "admin",
+    "tone": "risk"
+   },
+   {
+    "title": "LDAP Reconnaissance",
+    "icon": "search",
+    "tone": "risk"
+   },
+   {
+    "title": "BloodHound Reconnaissance",
+    "icon": "eye",
+    "tone": "risk"
+   },
+   {
+    "title": "NTDS.dit Extraction",
+    "icon": "database",
+    "tone": "risk"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2025/03/top-10-ad-audit-reports-infographic.jpg": {
+  "layout": "grid",
+  "ordered": true,
+  "title": "Top 10 Active Directory Audit Reports",
+  "alt": "Ten numbered Active Directory audit reports.",
+  "items": [
+   {
+    "title": "Audit Group Membership Changes",
+    "icon": "users"
+   },
+   {
+    "title": "Find Users with Admin/Privileged Rights",
+    "icon": "admin"
+   },
+   {
+    "title": "Finding Inactive Users Accounts",
+    "icon": "user-x"
+   },
+   {
+    "title": "Track Users Whose Passwords Never Expire",
+    "icon": "key"
+   },
+   {
+    "title": "Track Failed Logons Attempts",
+    "icon": "alert"
+   },
+   {
+    "title": "Track Account Lockouts, their Sources, and Causes",
+    "icon": "lock"
+   },
+   {
+    "title": "Track Admin Group / Security Group Changes",
+    "icon": "hierarchy"
+   },
+   {
+    "title": "Track Password Policy Changes",
+    "icon": "policy"
+   },
+   {
+    "title": "Audit Activities Outside of Business Hours",
+    "icon": "clock"
+   },
+   {
+    "title": "Track User/Computer Status Changes",
+    "icon": "refresh"
+   }
+  ],
+  "id": "134"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2017/10/ad-security-risks.jpg": {
+  "id": "155",
+  "layout": "grid",
+  "title": "Top 10 Risks to Active Directory Security",
+  "alt": "Ten numbered risks to Active Directory security.",
+  "ordered": true,
+  "items": [
+   {
+    "title": "Too Many Administrators",
+    "icon": "admin",
+    "tone": "risk"
+   },
+   {
+    "title": "Delegating Too Many Tasks in Active Directory",
+    "icon": "checklist",
+    "tone": "risk"
+   },
+   {
+    "title": "Short and Simple Passwords",
+    "icon": "lock",
+    "tone": "risk"
+   },
+   {
+    "title": "Leaving Inactive Accounts",
+    "icon": "user-x",
+    "tone": "risk"
+   },
+   {
+    "title": "Increasing Open Access",
+    "icon": "unlock",
+    "tone": "risk"
+   },
+   {
+    "title": "Not Knowing Who's Logging",
+    "icon": "eye",
+    "tone": "risk"
+   },
+   {
+    "title": "Relaxed Password Policies",
+    "icon": "policy",
+    "tone": "risk"
+   },
+   {
+    "title": "Not Knowing the Members of Security Groups",
+    "icon": "users",
+    "tone": "risk"
+   },
+   {
+    "title": "Unaware of Permission Inheritance",
+    "icon": "hierarchy",
+    "tone": "risk"
+   },
+   {
+    "title": "Not Implementing Least Privilege Policy",
+    "icon": "x",
+    "tone": "risk"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2022/10/top-ten-security-measures.jpg": {
+  "layout": "grid",
+  "ordered": true,
+  "title": "Top 10 Security Measures Every Organization Should Have",
+  "alt": "Ten numbered security measures every organization should have.",
+  "items": [
+   {
+    "title": "Data Classification",
+    "icon": "layers"
+   },
+   {
+    "title": "Strict Access Controls",
+    "icon": "fingerprint"
+   },
+   {
+    "title": "Monitoring Privileged Account Access",
+    "icon": "chart"
+   },
+   {
+    "title": "Encrypting Sensitive Data",
+    "icon": "lock"
+   },
+   {
+    "title": "Security Awareness Training",
+    "icon": "training"
+   },
+   {
+    "title": "Network Segregation and Segmentation",
+    "icon": "network"
+   },
+   {
+    "title": "Cloud Security",
+    "icon": "cloud"
+   },
+   {
+    "title": "Application Security",
+    "icon": "terminal"
+   },
+   {
+    "title": "Patch Management",
+    "icon": "wrench"
+   },
+   {
+    "title": "Physical Security",
+    "icon": "id-card"
+   }
+  ],
+  "id": "157"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2017/09/traditional-vs-effective-audit.webp": {
+  "id": "158",
+  "layout": "compare",
+  "title": "Traditional Auditing vs. Effective Auditing",
+  "subtitle": "Visibility without context creates the Audit Illusion.",
+  "alt": "Four-row comparison of traditional auditing and effective auditing.",
+  "columns": [
+   {
+    "title": "Traditional Auditing",
+    "tone": "risk",
+    "items": [
+     {
+      "title": "Collects logs",
+      "text": "Focuses on gathering as much data as possible.",
+      "icon": "database"
+     },
+     {
+      "title": "Shows events",
+      "text": "Presents raw events with limited context.",
+      "icon": "file"
+     },
+     {
+      "title": "Requires manual investigation",
+      "text": "Security teams spend hours correlating and analyzing logs.",
+      "icon": "user"
+     },
+     {
+      "title": "Generates alert fatigue",
+      "text": "High volume of alerts creates noise and slows response.",
+      "icon": "alert"
+     }
+    ]
+   },
+   {
+    "title": "Effective Auditing",
+    "tone": "good",
+    "items": [
+     {
+      "title": "Identifies risk",
+      "text": "Focuses on what matters and highlights potential threats.",
+      "icon": "target"
+     },
+     {
+      "title": "Shows who, what, when, and why",
+      "text": "Adds context to every event for clearer understanding.",
+      "icon": "user-check"
+     },
+     {
+      "title": "Provides context automatically",
+      "text": "Correlates events and reveals the full picture instantly.",
+      "icon": "search"
+     },
+     {
+      "title": "Prioritizes critical changes",
+      "text": "Reduces noise and highlights events that truly need attention.",
+      "icon": "bell"
+     }
+    ]
+   }
+  ],
+  "verdict": "Lepide POV: Real auditing is not about collecting more data. It's about turning audit data into actionable security intelligence. Answer audit questions in seconds. Strengthen security with confidence."
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2020/01/How-Open-Shares-Escalate.png": {
+  "id": "159",
+  "layout": "grid",
+  "title": "How Open Shares Can Escalate",
+  "ordered": false,
+  "alt": "Four ways open shares escalate.",
+  "items": [
+   {
+    "title": "Admins Often Forget to Change Default Access Permissions",
+    "text": "For example, any authenticated AWS user can access the data stored in a newly created bucket",
+    "icon": "unlock",
+    "tone": "risk"
+   },
+   {
+    "title": "Admins Often Don't Know Who Should Have Access to What",
+    "text": "For example, a product design team might need access to marketing data, unbeknownst to the admins.",
+    "icon": "users",
+    "tone": "warn"
+   },
+   {
+    "title": "Users Are Often Given the Power to Grant Access to Shares",
+    "text": "If the default permissions are set to \"everyone\", it's unlikely that a regular employee will bother to review them.",
+    "icon": "key",
+    "tone": "risk"
+   },
+   {
+    "title": "Admins Sometimes Copy and Paste Large Amounts of Data",
+    "text": "Transferring large amounts of sensitive data to a poorly configured Amazon S3 bucket could be a very costly mistake.",
+    "icon": "cloud",
+    "tone": "risk"
+   }
+  ]
+ },
+ "https://www.lepide.com/imagesrd/updated-screenshots/account-lockout.webp": {
+  "id": "160",
+  "layout": "table",
+  "title": "Account Lockouts",
+  "alt": "Active Directory account lockouts report listing username, time, source machine and a link to investigate.",
+  "table": {
+   "window": "Account Lockouts Active Directory",
+   "product": "Lepide",
+   "columns": [
+    "Username",
+    "When",
+    "From",
+    "Why"
+   ],
+   "rows": [
+    [
+     "Marty.Byrde",
+     "23-11-2023 02:36:56",
+     "ROGSTRIX-SCAR",
+     {
+      "link": "Click to investigate"
+     }
+    ],
+    [
+     "Ash.Williams",
+     "23-11-2023 02:33:16",
+     "ROGSTRIX-SCAR",
+     {
+      "link": "Click to investigate"
+     }
+    ],
+    [
+     "Lou.Bloom",
+     "23-11-2023 02:30:12",
+     "ROGSTRIX-SCAR",
+     {
+      "link": "Click to investigate"
+     }
+    ],
+    [
+     "Paul.Allen",
+     "23-11-2023 02:30:02",
+     "ROGSTRIX-SCAR",
+     {
+      "link": "Click to investigate"
+     }
+    ],
+    [
+     "Rick.Deckard",
+     "27-09-2023 09:18:47",
+     "ROGSTRIX-SCAR",
+     {
+      "link": "Click to investigate"
+     }
+    ]
+   ]
+  }
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2022/11/Ways-to-Mitigate-a-DDoS-Attack.jpg": {
+  "layout": "grid",
+  "ordered": false,
+  "title": "Ways to Mitigate a DDoS Attack",
+  "alt": "Four ways to mitigate a DDoS attack.",
+  "items": [
+   {
+    "title": "Blackhole routing",
+    "icon": "target",
+    "tone": "good"
+   },
+   {
+    "title": "Rate limiting",
+    "icon": "filter",
+    "tone": "good"
+   },
+   {
+    "title": "Web application firewall",
+    "icon": "shield",
+    "tone": "good"
+   },
+   {
+    "title": "Anycast network diffusion",
+    "icon": "globe",
+    "tone": "good"
+   }
+  ],
+  "id": "161"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2025/04/domain-controller.jpg": {
+  "id": "162",
+  "layout": "tree",
+  "title": "Domain Controller (With AD DS Installed)",
+  "alt": "Computers and users send authentication requests to a domain controller running AD DS.",
+  "tree": {
+   "title": "Domain Controller",
+   "icon": "server",
+   "text": "With AD DS installed",
+   "children": [
+    {
+     "title": "Computer",
+     "icon": "laptop",
+     "text": "Authentication Request"
+    },
+    {
+     "title": "User",
+     "icon": "user",
+     "text": "Authentication Request"
+    },
+    {
+     "title": "User",
+     "icon": "user",
+     "text": "Authentication Request"
+    },
+    {
+     "title": "Computer",
+     "icon": "laptop",
+     "text": "Authentication Request"
+    },
+    {
+     "title": "Computer",
+     "icon": "laptop",
+     "text": "Authentication Request"
+    }
+   ]
+  }
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2020/10/ad-forest-structure.jpg": {
+  "layout": "tree",
+  "title": "Active Directory Forest Structure",
+  "alt": "A forest containing two trees; each tree contains three domains, and each domain contains one or more organizational units.",
+  "tree": {
+   "title": "Forest",
+   "icon": "hierarchy",
+   "children": [
+    {
+     "title": "Tree",
+     "icon": "hierarchy",
+     "children": [
+      {
+       "title": "Domain",
+       "icon": "building",
+       "children": [
+        {
+         "title": "Organizational Unit",
+         "icon": "layers"
+        }
+       ]
+      },
+      {
+       "title": "Domain",
+       "icon": "building",
+       "children": [
+        {
+         "title": "Organizational Unit",
+         "icon": "layers"
+        }
+       ]
+      },
+      {
+       "title": "Domain",
+       "icon": "building",
+       "children": [
+        {
+         "title": "Organizational Unit",
+         "icon": "layers"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Tree",
+     "icon": "hierarchy",
+     "children": [
+      {
+       "title": "Domain",
+       "icon": "building",
+       "children": [
+        {
+         "title": "Organizational Unit",
+         "icon": "layers"
+        },
+        {
+         "title": "Organizational Unit",
+         "icon": "layers"
+        },
+        {
+         "title": "Organizational Unit",
+         "icon": "layers"
+        }
+       ]
+      },
+      {
+       "title": "Domain",
+       "icon": "building",
+       "children": [
+        {
+         "title": "Organizational Unit",
+         "icon": "layers"
+        }
+       ]
+      },
+      {
+       "title": "Domain",
+       "icon": "building",
+       "children": [
+        {
+         "title": "Organizational Unit",
+         "icon": "layers"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "legend": [
+   {
+    "title": "Tree",
+    "icon": "hierarchy"
+   },
+   {
+    "title": "Domain",
+    "icon": "building"
+   },
+   {
+    "title": "Organizational Unit",
+    "icon": "layers"
+   }
+  ],
+  "id": "163"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2024/10/steps-to-implement-compliance-management-program-1.jpg": {
+  "id": "168",
+  "layout": "steps",
+  "title": "6 Steps to Implement Compliance Management Program",
+  "alt": "Six numbered steps for implementing a compliance management program.",
+  "items": [
+   {
+    "title": "Identify the applicable laws and regulations",
+    "icon": "scale"
+   },
+   {
+    "title": "Assess risk areas",
+    "icon": "alert"
+   },
+   {
+    "title": "Establish explicit Policies",
+    "icon": "policy"
+   },
+   {
+    "title": "Training and Communication",
+    "icon": "training"
+   },
+   {
+    "title": "Monitoring and Auditing",
+    "icon": "eye"
+   },
+   {
+    "title": "Adapt to Changes",
+    "icon": "refresh"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2024/11/steps-to-perform-data-risk-assessment.jpg": {
+  "id": "169",
+  "layout": "steps",
+  "title": "Steps to Perform Data Risk Assessment",
+  "ordered": true,
+  "alt": "Seven steps to perform a data risk assessment.",
+  "items": [
+   {
+    "title": "Set Objectives",
+    "text": "Define goals for assessing data risks.",
+    "icon": "target"
+   },
+   {
+    "title": "Inventory Data",
+    "text": "Identify where data is and who accesses it.",
+    "icon": "checklist"
+   },
+   {
+    "title": "Spot Risks",
+    "text": "Pinpoint internal and external threats.",
+    "icon": "alert"
+   },
+   {
+    "title": "Prioritize Risks",
+    "text": "Rank risks by impact and likelihood.",
+    "icon": "hierarchy"
+   },
+   {
+    "title": "Mitigate Risks",
+    "text": "Encryption and access limits.",
+    "icon": "shield"
+   },
+   {
+    "title": "Take Action",
+    "text": "Execute risk reduction plans.",
+    "icon": "settings"
+   },
+   {
+    "title": "Monitor Continuously",
+    "text": "Regularly review and update strategies.",
+    "icon": "gauge"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2022/11/Common-Threats-to-Database-Security.jpg": {
+  "id": "170",
+  "layout": "grid",
+  "ordered": false,
+  "title": "Common Threats to Database Security",
+  "alt": "Five common threats to database security.",
+  "items": [
+   {
+    "title": "Insider Threats",
+    "icon": "user-x",
+    "tone": "risk"
+   },
+   {
+    "title": "Database Software Vulnerabilities",
+    "icon": "bug",
+    "tone": "risk"
+   },
+   {
+    "title": "SQL Injection Attacks",
+    "icon": "terminal",
+    "tone": "risk"
+   },
+   {
+    "title": "Buffer Overflow Attacks",
+    "icon": "layers",
+    "tone": "risk"
+   },
+   {
+    "title": "Denial of Service (DoS/DDoS) Attacks",
+    "icon": "zap",
+    "tone": "risk"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2022/04/how-edr-works-a-3-step-defense-strategy.jpg": {
+  "layout": "steps",
+  "title": "How EDR Works: A 3-Step Defense Strategy",
+  "alt": "Three steps of EDR: continuous monitoring, threat detection and analysis, automated response.",
+  "items": [
+   {
+    "title": "Continuous Monitoring & Data Collection",
+    "icon": "eye",
+    "text": "EDR continuously monitors endpoint activity, gathering data on behavior, files, and network traffic. It flags anomalies to identify potential threats early."
+   },
+   {
+    "title": "Threat Detection & Analysis",
+    "icon": "bell",
+    "text": "EDR analyzes data using advanced algorithms and threat intelligence to detect suspicious activity, including malware, unauthorized access, and insider threats."
+   },
+   {
+    "title": "Automated Response & Mitigation",
+    "icon": "shield",
+    "text": "Once a threat is detected, EDR automatically isolates or quarantines the affected endpoint, neutralizing the attack before it spreads or causes harm."
+   }
+  ],
+  "id": "171"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2022/04/the-core-capabilities-of-edr.jpg": {
+  "id": "172",
+  "layout": "grid",
+  "title": "The Core Capabilities of EDR",
+  "alt": "Four core capabilities of endpoint detection and response.",
+  "ordered": false,
+  "items": [
+   {
+    "title": "Detection",
+    "text": "Uncover threats early using behavioral analysis to stop cyber attacks.",
+    "icon": "search"
+   },
+   {
+    "title": "Containment",
+    "text": "Isolate threats instantly to prevent them from spreading across your network.",
+    "icon": "shield"
+   },
+   {
+    "title": "Investigation",
+    "text": "Dive deep into forensic data to understand attack origins and mitigate vulnerabilities.",
+    "icon": "report"
+   },
+   {
+    "title": "Elimination",
+    "text": "Eradicate malicious files and processes while restoring systems to their original state.",
+    "icon": "x"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2025/04/Common-Types-of-GPOs.jpg": {
+  "layout": "grid",
+  "ordered": true,
+  "title": "Common Types of GPOs",
+  "alt": "Three common types of Group Policy Objects: local, non-local and starter GPOs.",
+  "items": [
+   {
+    "title": "Local Group Policy Objects",
+    "text": "Local Group Policy Objects allow direct configuration and storage on individual computers to control device operations.",
+    "icon": "users"
+   },
+   {
+    "title": "Non-Local GPOs",
+    "text": "Non-local GPOs or Domain Group Policies exist as centrally managed configurations on domain controllers operating under Active Directory environments.",
+    "icon": "server"
+   },
+   {
+    "title": "Starter GPOs",
+    "text": "Starter GPOs establish basic templates to assist administrators in creating new group policies. These templates include predefined settings functioning as a foundation for administrators to modify them as needed.",
+    "icon": "terminal"
+   }
+  ],
+  "id": "178"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2020/01/how-iam-works.jpg": {
+  "id": "187",
+  "layout": "grid",
+  "title": "How IAM Works",
+  "ordered": false,
+  "alt": "Three components of IAM: identity management, authentication and authorization.",
+  "items": [
+   {
+    "title": "Identity Management",
+    "text": "Create, update, and remove user access.",
+    "icon": "user-plus"
+   },
+   {
+    "title": "Authentication",
+    "text": "Verify users via passwords, biometrics, or MFA.",
+    "icon": "fingerprint"
+   },
+   {
+    "title": "Authorization",
+    "text": "Allow access based on assigned permissions.",
+    "icon": "check"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2022/10/on-time-access2.jpg": {
+  "id": "188",
+  "layout": "grid",
+  "title": "Types of Just-In-Time Access",
+  "eyebrow": "What is Just-In-Time Access?",
+  "subtitle": "Just-in-time (JIT) is an advanced real-time access control method that allows organizations to elevate privileges to critical systems and applications on a time-limited basis.",
+  "ordered": false,
+  "alt": "Definition of just-in-time access and its three types.",
+  "items": [
+   {
+    "title": "Temporary elevation",
+    "icon": "clock"
+   },
+   {
+    "title": "Broker and remove access",
+    "icon": "unlock"
+   },
+   {
+    "title": "Zero standing privilege (ZSP)",
+    "icon": "fingerprint"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2025/06/how-to-respond-to-unauthorized-access.png": {
+  "id": "192",
+  "layout": "hub",
+  "ordered": true,
+  "title": "How to Respond to Unauthorized Access",
+  "center": {
+   "title": "How to Respond to Unauthorized Access",
+   "icon": "shield"
+  },
+  "alt": "Six numbered measures for responding to unauthorized access.",
+  "items": [
+   {
+    "title": "Principle of Least Privilege",
+    "text": "Limit Access Rights to only what's required.",
+    "icon": "key"
+   },
+   {
+    "title": "Strong Password Policy",
+    "text": "Enforce Long, Unique Passwords",
+    "icon": "lock"
+   },
+   {
+    "title": "Multi-Factor Authentication",
+    "text": "Require at least Two Authentication Factors.",
+    "icon": "fingerprint"
+   },
+   {
+    "title": "Secured IT Infrastructure",
+    "text": "Harden Systems, Networks, and Endpoints.",
+    "icon": "server"
+   },
+   {
+    "title": "Security Awareness Training",
+    "text": "Educate Employees on Recognizing Threats.",
+    "icon": "training"
+   },
+   {
+    "title": "Physical Security",
+    "text": "Protect Physical Access to Systems.",
+    "icon": "building"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2025/05/Active-Directory-is-a-Prime-Target.jpg": {
+  "layout": "grid",
+  "ordered": true,
+  "title": "Why Active Directory is Prime Target for Attackers",
+  "alt": "Six reasons Active Directory is a prime target for attackers.",
+  "items": [
+   {
+    "title": "Privileged Accounts",
+    "icon": "admin",
+    "text": "Disclosing high-level accounts like domain administrators provides attackers with broad access to systems and data.",
+    "tone": "risk"
+   },
+   {
+    "title": "Outdated Security Protocols",
+    "icon": "bug",
+    "text": "AD legacy protocols have not undergone updates to combat contemporary threats, and systems remain vulnerable to attacks such as privilege escalation and lateral movement.",
+    "tone": "risk"
+   },
+   {
+    "title": "Ineffective Multi-layered Security",
+    "icon": "layers",
+    "text": "Using single-layer protections in the absence of additional controls such as multi-factor authentication (MFA) or behavior monitoring increases vulnerability.",
+    "tone": "risk"
+   },
+   {
+    "title": "Cloud and Hybrid Security Risks",
+    "icon": "cloud",
+    "text": "Merging on-premises AD with cloud-based services like Microsoft Entra ID creates synchronization risks that can be attacked.",
+    "tone": "risk"
+   },
+   {
+    "title": "Risks of Default Password Policies",
+    "icon": "key",
+    "text": "Poor default password policies enable unauthorized access via simple credentials.",
+    "tone": "risk"
+   },
+   {
+    "title": "Ineffective Administration and Control",
+    "icon": "settings",
+    "text": "Ineffective maintenance enables attackers to go unnoticed, allowing extended exploitation of AD environments.",
+    "tone": "risk"
+   }
+  ],
+  "id": "193"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2025/06/stale-ad-small.jpg": {
+  "id": "194",
+  "layout": "people",
+  "title": "",
+  "alt": "Grid of user account icons shown plain, with a lock, with a check mark and with a cross.",
+  "rows": [
+   [
+    "",
+    "lock",
+    "",
+    "lock"
+   ],
+   [
+    "",
+    "check",
+    "check",
+    ""
+   ],
+   [
+    "x",
+    "",
+    "x",
+    "x"
+   ]
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2026/11/files-folders-renamed-renamed.svg": {
+  "layout": "table",
+  "title": "Files and Folders Renamed",
+  "alt": "Files and Folders Renamed report listing six rename events with time, object, paths and operation.",
+  "table": {
+   "window": "Files and Folders Renamed",
+   "columns": [
+    "When",
+    "Object Name",
+    "Object Path",
+    "Rename Path",
+    "Operation"
+   ],
+   "rows": [
+    [
+     "06/03/2025 12:27",
+     "Contact.docx",
+     "C:\\Company Share\\Employee Reco...",
+     "C:\\Company Share\\Employee Records\\Pas...",
+     "File Renamed"
+    ],
+    [
+     "18/07/2024 09:07",
+     "Spreadsheets.docx",
+     "C:\\Company Share\\Employee Reco...",
+     "C:\\Company Share\\Employee Records\\Pas...",
+     "File Renamed"
+    ],
+    [
+     "11/07/2024 12:04",
+     "Policies.pptx",
+     "C:\\Company Share\\Employee Reco...",
+     "C:\\Company Share\\Employee Records\\Pas...",
+     "File Renamed"
+    ],
+    [
+     "11/07/2024 11:46",
+     "Existing Patients",
+     "C:\\Company Share\\Employee Reco...",
+     "C:\\Company Share\\Employee Records\\Pas...",
+     "Folder Renamed"
+    ],
+    [
+     "16/04/2024 00:01",
+     "Old Patients",
+     "C:\\Company Share\\Employee Reco...",
+     "C:\\Company Share\\Employee Records\\Pas...",
+     "Folder Renamed"
+    ],
+    [
+     "15/04/2024 23:49",
+     "Major",
+     "C:\\Company Share\\Employee Reco...",
+     "C:\\Company Share\\Employee Records\\Pas...",
+     "Folder Renamed"
+    ]
+   ]
+  },
+  "id": "195"
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2025/10/password-creation-flowchart.jpg": {
+  "id": "197",
+  "layout": "flow",
+  "title": "Password Creation",
+  "alt": "Flowchart: a submitted password is checked against leaked databases, common passwords and personal info, and rejected at each failed check.",
+  "nodes": [
+   {
+    "title": "User submits password",
+    "kind": "start",
+    "icon": "user"
+   },
+   {
+    "title": "Check leaked database",
+    "kind": "decision",
+    "icon": "database",
+    "side": {
+     "label": "Reject",
+     "title": "Password found in leaked database",
+     "tone": "risk"
+    }
+   },
+   {
+    "title": "Check common passwords",
+    "kind": "decision",
+    "icon": "key",
+    "side": {
+     "label": "Reject",
+     "title": "Password is too common",
+     "tone": "risk"
+    }
+   },
+   {
+    "title": "Check personal info",
+    "kind": "decision",
+    "icon": "id-card",
+    "side": {
+     "label": "Reject",
+     "title": "Password contains personal info",
+     "tone": "risk"
+    }
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2024/03/understanding-4768.jpg": {
+  "id": "200",
+  "layout": "flow",
+  "title": "Understanding Event ID 4768",
+  "alt": "Flowchart of Kerberos TGT request: credentials verified by KDC, TGT issued and Event ID 4768 logged, or access denied.",
+  "nodes": [
+   {
+    "title": "User logs in",
+    "kind": "start"
+   },
+   {
+    "title": "User's credentials are sent to the Key Distribution Center (KDC)",
+    "kind": "step"
+   },
+   {
+    "title": "KDC verifies user's credentials",
+    "kind": "decision",
+    "side": {
+     "label": "If credentials are not valid",
+     "title": "Access Denied",
+     "tone": "risk"
+    }
+   },
+   {
+    "title": "KDC issues a Ticket Granting Ticket (TGT)",
+    "kind": "step"
+   },
+   {
+    "title": "Event ID 4768 is logged for the issuance of TGT",
+    "kind": "step"
+   },
+   {
+    "title": "Exit",
+    "kind": "end"
+   }
+  ]
+ },
+ "https://www.lepide.com/blog/wp-content/uploads/2024/03/understanding-4769.jpg": {
+  "id": "202",
+  "layout": "flow",
+  "title": "Event ID 4769 Processing",
+  "alt": "Flowchart: Event ID 4769 triggered, then account, service, network and additional information, then exit.",
+  "nodes": [
+   {
+    "title": "Event ID 4769 Triggered",
+    "kind": "start",
+    "icon": "bell"
+   },
+   {
+    "title": "Account Information",
+    "kind": "step",
+    "icon": "user"
+   },
+   {
+    "title": "Service Information",
+    "kind": "step",
+    "icon": "server"
+   },
+   {
+    "title": "Network Information",
+    "kind": "step",
+    "icon": "network"
+   },
+   {
+    "title": "Additional Information",
+    "kind": "step",
+    "icon": "file"
+   },
+   {
+    "title": "Exit",
+    "kind": "end",
+    "icon": "check"
+   }
+  ]
+ },
+ "https://www.lepide.com/cyber-learning/wp-content/uploads/2024/09/ransomware-works1.jpg": {
+  "layout": "steps",
+  "title": "How Does Ransomware Work",
+  "alt": "Seven stages of a ransomware attack from getting in to pay or recover.",
+  "items": [
+   {
+    "title": "Getting In",
+    "icon": "link",
+    "text": "You accidentally click a bad link or open a dangerous email attachment."
+   },
+   {
+    "title": "Hiding Inside",
+    "icon": "eye",
+    "text": "The ransomware sneaks in and makes sure it can't be easily removed."
+   },
+   {
+    "title": "Contacting Hackers",
+    "icon": "server",
+    "text": "It connects to the hacker's server to get the tools needed to lock your files."
+   },
+   {
+    "title": "Locking Files",
+    "icon": "lock",
+    "text": "The ransomware scans and encrypts important files, locking them away."
+   },
+   {
+    "title": "Demanding Payment",
+    "icon": "money",
+    "text": "You see a message demanding payment in exchange for unlocking your files."
+   },
+   {
+    "title": "Stealing Data",
+    "icon": "database",
+    "text": "It might also steal sensitive data for extra leverage."
+   },
+   {
+    "title": "Pay or Recover",
+    "icon": "restore",
+    "text": "Pay the ransom and hope they unlock your files, or try to restore from backups."
+   }
+  ],
+  "id": "206"
+ },
+ "https://www.lepide.com/policytemplates/state-of-identity-data-security-2026/images/identity-lifecycle-management.jpg": {
+  "id": "207",
+  "layout": "stats",
+  "finding": "Finding 1",
+  "title": "Identity Lifecycle Management Remains One of the Weakest Areas",
+  "footer": "Discover. Govern. Protect.",
+  "alt": "Two donut charts: 90% of organizations assessed have inactive user accounts and 90% have password never expires accounts; 10% do not.",
+  "stats": [
+   {
+    "value": "90%",
+    "label": "of organizations assessed have inactive user accounts (90% Yes, 10% No)",
+    "chart": "donut",
+    "pct": 90,
+    "tone": "risk"
+   },
+   {
+    "value": "90%",
+    "label": "of organizations assessed have password never expires accounts (90% Yes, 10% No)",
+    "chart": "donut",
+    "pct": 90,
+    "tone": "risk"
+   }
+  ]
+ },
+ "https://www.lepide.com/policytemplates/state-of-identity-data-security-2026/images/administrative-access.jpg": {
+  "layout": "stats",
+  "finding": "Finding 2",
+  "title": "Administrative Access Is Broader Than Organizations Realize",
+  "alt": "83% of privileged accounts in one organization inherited administrative access through nested group memberships rather than receiving it directly.",
+  "stats": [
+   {
+    "value": "83%",
+    "label": "of privileged accounts in one organization inherited administrative access rather than receiving it directly.",
+    "chart": "donut",
+    "pct": 83,
+    "tone": "warn"
+   }
+  ],
+  "items": [
+   {
+    "title": "Inherited through group memberships",
+    "text": "Administrative privileges are often inherited through group memberships, creating hidden and unintended access paths.",
+    "icon": "shield"
+   },
+   {
+    "title": "Domain Admins Group",
+    "text": "Has administrative rights. Direct Administrative Access: accounts added directly to high-privilege groups.",
+    "icon": "users",
+    "tone": "brand"
+   },
+   {
+    "title": "Nested Group A",
+    "text": "Member of Domain Admins",
+    "icon": "users",
+    "tone": "warn"
+   },
+   {
+    "title": "Nested Group B",
+    "text": "Member of Nested Group A",
+    "icon": "users",
+    "tone": "warn"
+   },
+   {
+    "title": "User Account",
+    "text": "Member of Nested Group B. Inherited Administrative Access: privileges inherited through nested group memberships.",
+    "icon": "user",
+    "tone": "warn"
+   }
+  ],
+  "footer": "Many administrative accounts gain access through multiple layers of group membership.",
+  "id": "208"
+ },
+ "https://www.lepide.com/policytemplates/state-of-identity-data-security-2026/images/authentication-noice.jpg": {
+  "id": "209",
+  "layout": "stats",
+  "finding": "Finding 4",
+  "title": "Authentication Noise Is Making Genuine Threats Harder to Detect",
+  "alt": "139 million failed logons; 99.9% routine operational noise versus 0.1% potential attack.",
+  "stats": [
+   {
+    "value": "139 million",
+    "label": "failed logon events observed across the organizations assessed",
+    "chart": "none"
+   },
+   {
+    "value": "99.9%",
+    "label": "Routine Activity (Noise)",
+    "chart": "bar",
+    "pct": 99.9,
+    "tone": "brand"
+   },
+   {
+    "value": "0.1%",
+    "label": "Potential Attack (Signal)",
+    "chart": "bar",
+    "pct": 0.1,
+    "tone": "risk"
+   }
+  ],
+  "items": [
+   {
+    "title": "Routine activity (operational noise)",
+    "text": "Service accounts; Scheduled tasks; Legacy applications; Vulnerability scanners; Cached credentials; Expired passwords",
+    "icon": "users"
+   },
+   {
+    "title": "Potential attack (genuine threats)",
+    "text": "Password spraying; Brute force; Credential stuffing; Compromised account",
+    "icon": "target",
+    "tone": "risk"
+   }
+  ],
+  "footer": "The vast majority of failed logons are operational noise. Security teams need better monitoring and investigation capabilities to uncover the few events that truly matter."
+ },
+ "https://www.lepide.com/policytemplates/state-of-identity-data-security-2026/images/ai-exposing.jpg": {
+  "id": "210",
+  "layout": "flow",
+  "title": "AI Is Exposing Existing Governance Weaknesses, Not Creating New Ones",
+  "alt": "Six-step flow from identity to AI returning data the user can already access, with a before/with AI/result comparison.",
+  "footer": "AI doesn't create access. It exposes what users are already allowed to see. Strong permissions governance is the foundation of secure AI adoption.",
+  "nodes": [
+   {
+    "title": "1. Identity",
+    "text": "Users, groups, and service accounts exist within the organization.",
+    "icon": "user",
+    "kind": "start"
+   },
+   {
+    "title": "2. Permissions",
+    "text": "Permissions are granted directly, inherited, or through legacy access paths.",
+    "icon": "lock",
+    "kind": "step"
+   },
+   {
+    "title": "3. Sensitive Data",
+    "text": "Sensitive HR, Finance, Payroll, Legal, and other data is stored across the organization.",
+    "icon": "file",
+    "kind": "step"
+   },
+   {
+    "title": "4. Microsoft Copilot",
+    "text": "AI-powered search has visibility into data based on existing permissions.",
+    "icon": "ai",
+    "kind": "step"
+   },
+   {
+    "title": "5. User Asks a Question",
+    "text": "\"Show me the Q4 payroll report\" for all employees.",
+    "icon": "search",
+    "kind": "step"
+   },
+   {
+    "title": "6. AI Returns Accessible Data",
+    "text": "Copilot returns information the user already has permission to access.",
+    "icon": "file-check",
+    "kind": "end"
+   }
+  ]
+ }
+}

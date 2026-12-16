@@ -1,0 +1,39 @@
+/* Portal sign-in pages (tools/build_auth.py): a Lepide-blue panel beside the form card */
+.au-sec{min-height:100vh; min-height:100svh; display:flex; align-items:center; padding-block:calc(var(--header-h) + clamp(28px,5vh,56px)) clamp(64px,10vh,104px)}
+.au-sec > .au-wrap{width:100%}
+.au-wrap{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.9fr); gap:0; align-items:stretch; border-radius:28px; overflow:hidden;
+  box-shadow:0 0 0 1px rgba(28,69,153,.1), 0 50px 90px -60px rgba(16,36,71,.6); padding:0!important; max-width:1120px}
+.au-side{position:relative; isolation:isolate; padding:clamp(28px,4vw,56px); color:#DCE7F5;
+  background:radial-gradient(rgba(220,231,245,.14) 1px,transparent 1.3px) 0 0/16px 16px, linear-gradient(150deg,#2050AE 0%,#1C4599 40%,#102447 100%)}
+.au-side::after{content:""; position:absolute; right:-80px; bottom:-80px; width:300px; height:300px; border-radius:50%; background:radial-gradient(closest-side,rgba(46,152,212,.4),transparent); z-index:-1}
+.au-crumb,.au-crumb a,.au-crumb span{color:#AFC4EC!important}
+.au-crumb a:hover{color:#fff!important}
+.au-k{display:inline-flex; align-items:center; gap:8px; margin:26px 0 0; font-size:12px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:#A6D9F5}
+.au-k svg{width:16px; height:16px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round}
+.au-side h1{margin:10px 0 14px; font-size:var(--fs-h1); line-height:var(--lh-h1); letter-spacing:-.03em; font-weight:800; color:#fff}
+.au-p{margin:0 0 24px; max-width:34em; font-size:16px; line-height:1.6; color:#DCE7F5}
+.au-list{list-style:none; margin:0; padding:0; display:grid; gap:12px}
+.au-list li{display:flex; gap:10px; align-items:flex-start; font-size:15px; line-height:1.5; color:#E4ECFB}
+.au-list svg{flex:none; width:20px; height:20px; margin-top:1px; fill:none; stroke:#A6D9F5; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round}
+.au-card{border-radius:0!important; box-shadow:none!important; margin:0!important; max-width:none!important; padding:clamp(24px,3.5vw,48px)!important; display:flex; flex-direction:column; justify-content:center}
+.au-form h2{margin:0 0 18px}
+.au-row{display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin:4px 0 6px; font-size:14px}
+.au-row a,.au-alt a,.au-help a{color:var(--brand); font-weight:700}
+.au-check{display:inline-flex; align-items:center; gap:8px; color:#334155; cursor:pointer}
+.au-check input{width:18px; height:18px; accent-color:#1C4599}
+.au-alt{margin:16px 0 0; text-align:center; font-size:14.5px; color:#627188}
+.au-help{margin:-6px 0 2px; font-size:13px; line-height:1.5; color:#627188}
+.au-pw{position:relative}
+.au-pw input{padding-right:72px!important}
+.au-eye{position:absolute; right:10px; top:9px; height:34px; padding:0 12px; border:0; border-radius:50px; background:#EEF2FA; font:700 13px var(--font); color:#1C4599; cursor:pointer}
+.au-eye:hover{background:#E1E9F8}
+.au-eye:focus-visible{outline:2px solid #1C4599; outline-offset:2px}
+.au-done{text-align:center}
+.au-done .co-linkbtn{appearance:none; border:0; background:none; padding:0; font:700 13px var(--font); color:#1C4599; text-decoration:underline; cursor:pointer}
+@media (max-width:900px){
+  .au-wrap{grid-template-columns:minmax(0,1fr); border-radius:22px; margin-inline:var(--gutter)}
+  .au-side{padding:24px 22px 26px}
+  .au-side .au-list{display:none}   /* phones: straight to the form */
+  .au-side h1{font-size:clamp(1.8rem,1.4rem + 2vw,2.2rem)}
+  .au-p{margin-bottom:0}
+}

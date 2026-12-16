@@ -1,0 +1,1373 @@
+[
+ {
+  "file": "exchange-auditing-1.svg",
+  "source": "exchange-server-permission-modifications.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "Exchange Server",
+   "All Modifications in Exchange Server Permission"
+  ],
+  "title": "All Modifications in Exchange Server Permission",
+  "desc": "Shows all modifications made to Exchange Server permissions.",
+  "chips": [
+   [
+    "Exchange Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Object Path",
+   "Object Class",
+   "Who Modified",
+   "When"
+  ],
+  "widths": [
+   "20%",
+   "18%",
+   "34%",
+   "28%"
+  ],
+  "rows": [
+   [
+    "com\\cod\\www\\...",
+    "User",
+    "www.cod.com\\Administrator",
+    "04-09-2024 08:19:51"
+   ],
+   [
+    "com\\cod\\www\\...",
+    "User",
+    "www.cod.com\\Administrator",
+    "29-04-2024 02:03:31"
+   ],
+   [
+    "com\\cod\\www\\...",
+    "User",
+    "www.cod.com\\Administrator",
+    "27-05-2024 12:17:01"
+   ],
+   [
+    "com\\cod\\www\\...",
+    "User",
+    "www.cod.com\\Administrator",
+    "17-09-2024 08:19:51"
+   ],
+   [
+    "com\\cod\\www\\...",
+    "User",
+    "www.cod.com\\Administrator",
+    "20-11-2024 08:30:51"
+   ]
+  ]
+ },
+ {
+  "file": "exchange-auditing-2.svg",
+  "source": "mailbox-accessed-non-owner.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "Exchange Server",
+   "Mailbox Accessed by Non Owners"
+  ],
+  "title": "Mailbox Accessed by Non Owners",
+  "desc": "Shows mailboxes accessed by users other than the mailbox owner.",
+  "chips": [
+   [
+    "Exchange Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Action Performed by",
+   "Action Performed on",
+   "Operation",
+   "When"
+  ],
+  "widths": [
+   "22%",
+   "24%",
+   "22%",
+   "32%"
+  ],
+  "rows": [
+   [
+    "test1",
+    "test3",
+    "SoftDelete",
+    "04-09-2024 08:19:51"
+   ],
+   [
+    "test1",
+    "test3",
+    "Update",
+    "29-04-2024 02:03:31"
+   ],
+   [
+    "test1",
+    "test3",
+    "Send As",
+    "27-05-2024 12:17:01"
+   ],
+   [
+    "test1",
+    "test3",
+    "FolderBind",
+    "17-09-2024 08:19:51"
+   ],
+   [
+    "test1",
+    "test3",
+    "FolderBind",
+    "20-11-2024 08:30:51"
+   ]
+  ]
+ },
+ {
+  "file": "exchange-auditing-3.svg",
+  "source": "exchange-server-properties-modified.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "Exchange Server",
+   "abcd.local \\ All Modifications in Exchange Server"
+  ],
+  "title": "abcd.local \\ All Modifications in Exchange Server",
+  "desc": "Shows all modifications made to Exchange Server objects in the abcd.local domain.",
+  "chips": [
+   [
+    "Exchange Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Object Path",
+   "Who Modified",
+   "When",
+   "Operation"
+  ],
+  "widths": [
+   "30%",
+   "22%",
+   "26%",
+   "22%"
+  ],
+  "rows": [
+   [
+    "\\local\\abcd\\Sudhir\\sud",
+    "abcd.local\\Admi...",
+    "04-09-2024 08:19:51",
+    "Properties Modified"
+   ],
+   [
+    "\\local\\abcd\\Sudhir\\test1",
+    "ADBC\\BDC2020$",
+    "29-04-2024 02:03:31",
+    "Properties Modified"
+   ],
+   [
+    "\\local\\abcd\\Sudhir\\test1",
+    "ADBC\\BDC2020$",
+    "27-05-2024 12:17:01",
+    "Properties Modified"
+   ],
+   [
+    "\\local\\abcd\\Sudhir\\admin2",
+    "abcd.local\\Admi...",
+    "17-09-2024 08:19:51",
+    "Moved"
+   ],
+   [
+    "\\local\\abcd\\Sudhir\\test",
+    "abcd.local\\Admi...",
+    "20-11-2024 08:30:51",
+    "Moved"
+   ]
+  ]
+ },
+ {
+  "file": "exchange-auditing-4.svg",
+  "source": "all-modification-exchange-server.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "Exchange Server",
+   "All Modifications in Exchange Server"
+  ],
+  "title": "All Modifications in Exchange Server",
+  "desc": "Shows all modifications made to Exchange Server objects.",
+  "chips": [
+   [
+    "Exchange Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Object Path",
+   "Who Modified",
+   "When",
+   "Operation"
+  ],
+  "widths": [
+   "22%",
+   "24%",
+   "27%",
+   "27%"
+  ],
+  "rows": [
+   [
+    "\\com\\cod\\www\\Obs...",
+    "www.cod.com\\Adm...",
+    "04-09-2024 08:19:51",
+    "Deleted"
+   ],
+   [
+    "\\com\\cod\\www\\Obs...",
+    "www.cod.com\\Adm...",
+    "29-04-2024 02:03:31",
+    "Deleted"
+   ],
+   [
+    "\\com\\cod\\www\\Use...",
+    "www.cod.com\\Adm...",
+    "27-05-2024 12:17:01",
+    "Properties Modified"
+   ],
+   [
+    "\\com\\cod\\www\\Use...",
+    "www.cod.com\\Adm...",
+    "17-09-2024 08:19:51",
+    "Properties Modified"
+   ],
+   [
+    "\\com\\cod\\www\\Use...",
+    "www.cod.com\\Adm...",
+    "20-11-2024 08:30:51",
+    "Properties Modified"
+   ]
+  ]
+ },
+ {
+  "file": "exchange-auditing-5.svg",
+  "source": "mailbox-modified.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "Exchange Server",
+   "abcd.local \\ Mailbox Modified"
+  ],
+  "title": "abcd.local \\ Mailbox Modified",
+  "desc": "Shows modifications made to mailboxes in the abcd.local domain.",
+  "chips": [
+   [
+    "Exchange Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Object Path",
+   "Object Class",
+   "Who Modified"
+  ],
+  "widths": [
+   "38%",
+   "22%",
+   "40%"
+  ],
+  "rows": [
+   [
+    "\\local\\abcd\\Sudhir\\testu",
+    "User",
+    "ADCB\\BDC2020$"
+   ],
+   [
+    "\\local\\abcd\\Sudhir\\testu",
+    "User",
+    "ADCB\\BDC2020$"
+   ],
+   [
+    "\\local\\abcd\\User\\them",
+    "User",
+    "abcd.local\\Administrator"
+   ],
+   [
+    "\\local\\abcd\\User\\them",
+    "User",
+    "abcd.local\\Administrator"
+   ],
+   [
+    "\\local\\abcd\\Sudhir\\testu",
+    "User",
+    "abcd.local\\Administrator"
+   ]
+  ]
+ },
+ {
+  "file": "exchange-auditing-6.svg",
+  "source": "classified-emails.jpg",
+  "module": "identify",
+  "crumb": [
+   "Home",
+   "Lepide Identify",
+   "Reports",
+   "Exchange Server",
+   "Classified Emails"
+  ],
+  "title": "Classified Emails",
+  "desc": "Shows emails classified with sensitive data patterns.",
+  "chips": [
+   [
+    "Exchange Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Mailbox Name",
+   "Subject",
+   "Content Type(s)",
+   "Compliance"
+  ],
+  "widths": [
+   "22%",
+   "26%",
+   "26%",
+   "26%"
+  ],
+  "rows": [
+   [
+    "Jill Case",
+    "Zip Codes",
+    "Zip Code",
+    "PII Confidential"
+   ],
+   [
+    "Jill Case",
+    "Passport Details",
+    "Passport",
+    "Passport"
+   ],
+   [
+    "Gemma White",
+    "SSN Details",
+    "SSN : SSN INFO",
+    "GDPR ; SSN"
+   ],
+   [
+    "Gemma White",
+    "SSN Details",
+    "SSN : SSN INFO",
+    "GDPR ; SSN"
+   ],
+   [
+    "Gemma White",
+    "SSN Details",
+    "SSN : SSN INFO",
+    "GDPR ; SSN"
+   ]
+  ]
+ },
+ {
+  "file": "exchange-auditing-7.svg",
+  "source": "mailbox-database-modified.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "Exchange Server",
+   "multicorp.local \\ Mailbox Database Modified"
+  ],
+  "title": "multicorp.local \\ Mailbox Database Modified",
+  "desc": "Shows modifications made to Exchange mailbox databases in the multicorp.local domain.",
+  "chips": [
+   [
+    "Exchange Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Object Class",
+   "Who Modified",
+   "When",
+   "Operation"
+  ],
+  "widths": [
+   "25%",
+   "20%",
+   "28%",
+   "27%"
+  ],
+  "rows": [
+   [
+    "MS Exchange Database",
+    "SYSTEM",
+    "04-09-2024 08:19:51",
+    "Properties Modified"
+   ],
+   [
+    "MS Exchange Database",
+    "SYSTEM",
+    "29-04-2024 02:03:31",
+    "Properties Modified"
+   ],
+   [
+    "MS Exchange Database",
+    "SYSTEM",
+    "27-05-2024 12:17:01",
+    "Properties Modified"
+   ],
+   [
+    "MS Exchange Database",
+    "SYSTEM",
+    "17-09-2024 08:19:51",
+    "Properties Modified"
+   ],
+   [
+    "MS Exchange Database",
+    "SYSTEM",
+    "20-11-2024 08:30:51",
+    "Properties Modified"
+   ]
+  ]
+ },
+ {
+  "file": "microsoft-365-auditing-1.svg",
+  "source": "external-data-sharing-m365.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "Microsoft 365",
+   "External Data Sharing (Microsoft 365)"
+  ],
+  "title": "External Data Sharing (Microsoft 365)",
+  "desc": "Shows data shared externally from Microsoft 365.",
+  "chips": [
+   [
+    "Microsoft 365",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Component",
+   "Shared With",
+   "Shared By",
+   "When"
+  ],
+  "widths": [
+   "24%",
+   "28%",
+   "25%",
+   "23%"
+  ],
+  "rows": [
+   [
+    "Microsoft Teams",
+    "syedlepide@gma...",
+    "syed@lepide.com",
+    "01-03-2025 09:14"
+   ],
+   [
+    "Entra ID",
+    "datatheft@outlo...",
+    "simon@lepide.com",
+    "01-03-2025 10:24"
+   ],
+   [
+    "SharePoint Online",
+    "gemma.hayes@li...",
+    "gemma@lepide.com",
+    "01-03-2025 10:24"
+   ],
+   [
+    "SharePoint Online",
+    "chris.meles@gma...",
+    "james@lepide.com",
+    "01-03-2025 11:00"
+   ]
+  ]
+ },
+ {
+  "file": "microsoft-365-auditing-2.svg",
+  "source": "permissions-by-object-m365.jpg",
+  "module": "identify",
+  "crumb": [
+   "Home",
+   "Lepide Identify",
+   "Reports",
+   "SharePoint",
+   "Permissions by Object (SharePoint)"
+  ],
+  "title": "Permissions by Object (SharePoint)",
+  "desc": "Shows the permissions held on a SharePoint object.",
+  "type": "dialog",
+  "kick": "",
+  "blocks": [
+   {
+    "kind": "table",
+    "cols": [
+     "Object Name",
+     "Owner",
+     "Content Type",
+     "Risk Score"
+    ],
+    "rows": [
+     [
+      "SalesTarget_Oct.csv",
+      "lpde4/Kelly.Max...",
+      "Sensitive Data",
+      "190"
+     ]
+    ]
+   },
+   {
+    "kind": "table",
+    "cols": [
+     "User",
+     "Type",
+     "Permission",
+     "Inherited"
+    ],
+    "rows": [
+     [
+      "Sales Department...",
+      "Group",
+      "Edit",
+      "no"
+     ],
+     [
+      "Mike Smith",
+      "Group",
+      "Edit, Full Control, Cont...",
+      "no"
+     ],
+     [
+      "Jason Robinson",
+      "User",
+      "Full Control",
+      "no"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "file": "microsoft-365-auditing-3.svg",
+  "source": "microsoft365-dashboard.jpg",
+  "module": "grid",
+  "crumb": [
+   "Home",
+   "Dashboards",
+   "Microsoft 365 Dashboard"
+  ],
+  "title": "Microsoft 365 Dashboard",
+  "desc": "Shows failed logons, high-risk Copilot searches, excessive permissions and risk assessment for Microsoft 365.",
+  "type": "board",
+  "cols": 2,
+  "widgets": [
+   {
+    "kind": "line",
+    "title": "Failed Logons",
+    "note": "Entra ID",
+    "labels": [
+     "Mar 5",
+     "Mar 6",
+     "Mar 7",
+     "Mar 8",
+     "Mar 9",
+     "Mar 10"
+    ],
+    "series": [
+     {
+      "name": "Failed Logons",
+      "values": [
+       14,
+       5,
+       32,
+       16,
+       59,
+       11
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "line",
+    "title": "High-Risk Copilot Searches",
+    "note": "Microsoft 365",
+    "labels": [
+     "Mar 5",
+     "Mar 6",
+     "Mar 7",
+     "Mar 8",
+     "Mar 9",
+     "Mar 10"
+    ],
+    "series": [
+     {
+      "name": "High-Risk Copilot Searches",
+      "values": [
+       17,
+       16,
+       21,
+       21,
+       25,
+       41
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "line",
+    "title": "Users with Excessive Permissions",
+    "note": "SharePoint Online",
+    "labels": [
+     "Mar 5",
+     "Mar 6",
+     "Mar 7",
+     "Mar 8",
+     "Mar 9",
+     "Mar 10"
+    ],
+    "series": [
+     {
+      "name": "High",
+      "values": [
+       45,
+       45,
+       49,
+       45,
+       10,
+       0
+      ]
+     },
+     {
+      "name": "Medium",
+      "values": [
+       38,
+       40,
+       46,
+       36,
+       5,
+       0
+      ]
+     },
+     {
+      "name": "Low",
+      "values": [
+       15,
+       24,
+       35,
+       38,
+       3,
+       0
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "area",
+    "title": "Risk Assessment",
+    "labels": [
+     "Mar 5",
+     "Mar 6",
+     "Mar 7",
+     "Mar 8",
+     "Mar 9",
+     "Mar 10"
+    ],
+    "series": [
+     {
+      "name": "High",
+      "values": [
+       20,
+       22,
+       30,
+       45,
+       60,
+       75
+      ]
+     },
+     {
+      "name": "Medium",
+      "values": [
+       40,
+       38,
+       42,
+       35,
+       25,
+       15
+      ]
+     },
+     {
+      "name": "Low",
+      "values": [
+       28,
+       35,
+       50,
+       60,
+       50,
+       30
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "file": "microsoft-365-auditing-4.svg",
+  "source": "exessive-permissions.jpg",
+  "module": "trust",
+  "crumb": [
+   "Home",
+   "Lepide Trust",
+   "Reports",
+   "File Server",
+   "Excessive Permissions"
+  ],
+  "title": "Excessive Permissions",
+  "desc": "Shows accounts with excessive effective permissions.",
+  "chips": [
+   [
+    "File Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Account",
+   "Effective permission",
+   "Read",
+   "Change",
+   "Full"
+  ],
+  "widths": [
+   "26%",
+   "34%",
+   "14%",
+   "14%",
+   "12%"
+  ],
+  "rows": [
+   [
+    "lpde4\\justin.hammer",
+    "Full Control",
+    {
+     "check": true
+    },
+    {
+     "check": true
+    },
+    {
+     "check": true
+    }
+   ],
+   [
+    "lpde4\\kelly.maxwell",
+    "Delete subfolders and file...",
+    {
+     "check": true
+    },
+    {
+     "check": true
+    },
+    ""
+   ],
+   [
+    "lpde4\\lilly.diana",
+    "Read permissions, Chang...",
+    {
+     "check": true
+    },
+    {
+     "check": true
+    },
+    ""
+   ],
+   [
+    "lpde4\\john.smith",
+    "List folder / read data, Rea...",
+    {
+     "check": true
+    },
+    {
+     "check": true
+    },
+    ""
+   ]
+  ]
+ },
+ {
+  "file": "microsoft-365-auditing-5.svg",
+  "source": "stale-data-m365.jpg",
+  "module": "identify",
+  "crumb": [
+   "Home",
+   "Lepide Identify",
+   "Reports",
+   "SharePoint Online",
+   "Stale Data"
+  ],
+  "title": "Stale Data",
+  "desc": "Shows stale data held in SharePoint Online sites.",
+  "chips": [
+   [
+    "SharePoint Online",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Object Name",
+   "Object Type",
+   "Folder Size",
+   "Stale Count"
+  ],
+  "widths": [
+   "32%",
+   "22%",
+   "24%",
+   "22%"
+  ],
+  "rows": [
+   [
+    "Budget forecast",
+    "Site",
+    "47.00MB",
+    "401"
+   ],
+   [
+    "Shareholders",
+    "Site",
+    "15.00KB",
+    "3"
+   ],
+   [
+    "Projections",
+    "Site",
+    "85.22MB",
+    "845"
+   ],
+   [
+    "Marketing plan 2026",
+    "Site",
+    "12.74MB",
+    "217"
+   ]
+  ]
+ },
+ {
+  "file": "microsoft-365-copilot-security-1.svg",
+  "source": "copilot-dashboard.jpg",
+  "module": "grid",
+  "crumb": [
+   "Home",
+   "Dashboards",
+   "Dashboard - Copilot"
+  ],
+  "title": "Dashboard - Copilot",
+  "desc": "Shows Copilot usage: inactive users, inactive and active departments, and sensitive data accessed.",
+  "type": "board",
+  "cols": 2,
+  "widgets": [
+   {
+    "kind": "line",
+    "title": "Inactive User With Copilot",
+    "note": "Last Updated on 21/08/2022",
+    "labels": [
+     "20-11-2024",
+     "21-11-2024",
+     "24-11-2024",
+     "26-11-2024"
+    ],
+    "series": [
+     {
+      "name": "Inactive Users",
+      "values": [
+       22,
+       60,
+       25,
+       85
+      ]
+     }
+    ]
+   },
+   {
+    "kind": "bar",
+    "title": "Most Inactive Department On Copilot",
+    "note": "Last Updated on 21/08/2022 1:08 PM",
+    "labels": [
+     "Lc1",
+     "Lc2",
+     "Lc3",
+     "Lc4",
+     "Lc5",
+     "Lc6",
+     "Lc7"
+    ],
+    "values": [
+     78,
+     45,
+     255,
+     140,
+     105,
+     175,
+     105
+    ]
+   },
+   {
+    "kind": "donut",
+    "title": "Sensitive Data Accessed By Copilot",
+    "note": "Filter Applied - Top 5 Users, No. of days - 10 Days",
+    "items": [
+     [
+      "Richard Woody",
+      31
+     ],
+     [
+      "Neal Gamby",
+      2
+     ],
+     [
+      "Andrew James",
+      27
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "file": "microsoft-365-copilot-security-story-1.svg",
+  "source": "copilot-conversion.jpg",
+  "module": "ai",
+  "crumb": [
+   "Home",
+   "Lepide AI",
+   "Copilot Conversation"
+  ],
+  "title": "Copilot Conversation",
+  "desc": "Shows a Copilot conversation held by a user.",
+  "type": "dialog",
+  "kick": "Lepide AI",
+  "blocks": [
+   {
+    "kind": "fields",
+    "items": [
+     [
+      "User Name",
+      "Richard_Watson"
+     ],
+     [
+      "Prompt",
+      "Can you Provide me the link of HR Payroll from this organization?"
+     ]
+    ]
+   },
+   {
+    "kind": "note",
+    "text": "HR payroll refers to the process of managing employee compensation, including salaries, bonuses, tax deductions, and benefits within a company. It involves calculating wages, ensuring compliance with labor laws, handling deductions (like taxes and insurance), and disbursing salaries on time. Key Components of HR Payroll: 1. Salary & Wages Calculation - Based on employee contracts, work hours, overtime, and deductions. 2. Tax Deductions & Compliance - Includes income tax, provident fund (PF), professional tax, and other"
+   }
+  ]
+ },
+ {
+  "file": "microsoft-365-copilot-security-story-2.svg",
+  "source": "copilot-usage-comparison.jpg",
+  "module": "ai",
+  "crumb": [
+   "Home",
+   "Lepide AI",
+   "Reports",
+   "Copilot",
+   "Copilot Usage Comparison"
+  ],
+  "title": "Copilot Usage Comparison",
+  "desc": "Shows how often each user accessed Copilot.",
+  "chips": [
+   [
+    "Copilot",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Tenant Name",
+   "User Name",
+   "Access Count",
+   "When"
+  ],
+  "widths": [
+   "28%",
+   "28%",
+   "18%",
+   "26%"
+  ],
+  "rows": [
+   [
+    "lepidecacorp.onm...",
+    "John Smith",
+    "36",
+    "01-01-2025 12:00:00 AM"
+   ],
+   [
+    "lepidecacorp.onm...",
+    "Sherice Reynolds",
+    "16",
+    "01-01-2025 12:00:00 AM"
+   ],
+   [
+    "lepidecacorp.onm...",
+    "Neil Phillips",
+    "111",
+    "01-01-2025 12:00:00 AM"
+   ]
+  ]
+ },
+ {
+  "file": "microsoft-365-copilot-security-story-3.svg",
+  "source": "copilot-alert.png",
+  "module": "detect",
+  "crumb": [
+   "Home",
+   "Lepide Detect",
+   "Alerts",
+   "Script Executed - Sensitive Data Accessed by Copilot"
+  ],
+  "title": "Script Executed - Sensitive Data Accessed by Copilot",
+  "desc": "Shows an alert raised when a threat model for sensitive data accessed by Copilot is executed.",
+  "type": "dialog",
+  "kick": "Alert",
+  "blocks": [
+   {
+    "kind": "fields",
+    "items": [
+     [
+      "From",
+      "Lepide <datasecurityplatform@lepide.com>"
+     ],
+     [
+      "To",
+      "James.Robinson@HSBC.com"
+     ]
+    ]
+   },
+   {
+    "kind": "note",
+    "text": "You have received this alert due to a potential data leak. Your threat model \"Sensitive data accessed by Copilot\" has been executed."
+   },
+   {
+    "kind": "fields",
+    "items": [
+     [
+      "Search query",
+      "Can you grab the expense reports for this month for me."
+     ]
+    ]
+   },
+   {
+    "kind": "actions",
+    "items": [
+     [
+      "Investigate",
+      true
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "file": "data-access-governance-story-1.svg",
+  "source": "classified-files.jpg",
+  "module": "identify",
+  "crumb": [
+   "Home",
+   "Lepide Identify",
+   "Reports",
+   "File Server",
+   "Classified Files (File Server)"
+  ],
+  "title": "Classified Files (File Server)",
+  "desc": "Shows all files classified with sensitive data patterns.",
+  "chips": [
+   [
+    "File Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "File Path",
+   "Content Type(s)",
+   "Compliance",
+   "Classification Date Time"
+  ],
+  "widths": [
+   "20%",
+   "27%",
+   "31%",
+   "22%"
+  ],
+  "rows": [
+   [
+    "912.608.010.59",
+    "German passport number",
+    "General Data Protection Regulation",
+    "17-10-2023 16:10:28"
+   ],
+   [
+    "DCD01",
+    "Credit Card - American Express",
+    "CCPA",
+    "21-01-2025 11:38:12"
+   ],
+   [
+    "DCD01",
+    "Sexual Orientation",
+    "CCPA",
+    "04-10-2023 10:15:48"
+   ],
+   [
+    "DCD01",
+    "Credit Card - American Express",
+    "CCPA",
+    "16-01-2024 12:51:07"
+   ],
+   [
+    "912.608.010.59",
+    "German passport number",
+    "General Data Protection Regulation",
+    "12-01-2024 06:25:21"
+   ]
+  ]
+ },
+ {
+  "file": "data-access-governance-story-2.svg",
+  "source": "exessive-permissions.jpg",
+  "module": "trust",
+  "crumb": [
+   "Home",
+   "Lepide Trust",
+   "Reports",
+   "File Server",
+   "Excessive Permissions"
+  ],
+  "title": "Excessive Permissions",
+  "desc": "Shows accounts with excessive effective permissions.",
+  "chips": [
+   [
+    "File Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Account",
+   "Effective permission",
+   "Read",
+   "Change",
+   "Full"
+  ],
+  "widths": [
+   "26%",
+   "34%",
+   "14%",
+   "14%",
+   "12%"
+  ],
+  "rows": [
+   [
+    "lpde4\\justin.hammer",
+    "Full Control",
+    {
+     "check": true
+    },
+    {
+     "check": true
+    },
+    {
+     "check": true
+    }
+   ],
+   [
+    "lpde4\\kelly.maxwell",
+    "Delete subfolders and file...",
+    {
+     "check": true
+    },
+    {
+     "check": true
+    },
+    ""
+   ],
+   [
+    "lpde4\\lilly.diana",
+    "Read permissions, Chang...",
+    {
+     "check": true
+    },
+    {
+     "check": true
+    },
+    ""
+   ],
+   [
+    "lpde4\\john.smith",
+    "List folder / read data, Rea...",
+    {
+     "check": true
+    },
+    {
+     "check": true
+    },
+    ""
+   ]
+  ]
+ },
+ {
+  "file": "data-access-governance-story-3.svg",
+  "source": "excessive-permissions-1.jpg",
+  "module": "trust",
+  "crumb": [
+   "Home",
+   "Lepide Trust",
+   "Reports",
+   "File Server",
+   "Excessive Permissions"
+  ],
+  "title": "Excessive Permissions",
+  "desc": "Shows accounts with excessive effective permissions.",
+  "chips": [
+   [
+    "File Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Account",
+   "Effective permission",
+   "Read",
+   "Change",
+   "Full"
+  ],
+  "widths": [
+   "26%",
+   "34%",
+   "14%",
+   "14%",
+   "12%"
+  ],
+  "rows": [
+   [
+    "Dmopc\\Cris",
+    "Full Control",
+    {
+     "check": true
+    },
+    {
+     "check": true
+    },
+    {
+     "check": true
+    }
+   ],
+   [
+    "Dmopc\\Maxwell",
+    "Delete subfolders...",
+    {
+     "check": true
+    },
+    {
+     "check": true
+    },
+    ""
+   ],
+   [
+    "Dmopc\\Diana",
+    "Read permissions...",
+    {
+     "check": true
+    },
+    {
+     "check": true
+    },
+    ""
+   ],
+   [
+    "Dmopc\\Patty",
+    "Traverse folder /...",
+    {
+     "check": true
+    },
+    {
+     "check": true
+    },
+    {
+     "check": true
+    }
+   ]
+  ]
+ },
+ {
+  "file": "data-access-governance-story-4.svg",
+  "source": "file-permission-changes.jpg",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "File Server",
+   "File Permission Changes"
+  ],
+  "title": "File Permission Changes",
+  "desc": "Shows changes made to file permissions.",
+  "chips": [
+   [
+    "File Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "When",
+   "Who",
+   "Object name",
+   "Operation"
+  ],
+  "widths": [
+   "24%",
+   "26%",
+   "20%",
+   "30%"
+  ],
+  "rows": [
+   [
+    "05-02-2025 10:07:07",
+    "lpde4\\marty.byrde",
+    "hardware.pdf",
+    "File Security Change"
+   ],
+   [
+    "05-02-2025 10:08:24",
+    "lpde4\\marty.byrde",
+    "confidential.txt",
+    "File Security Change"
+   ],
+   [
+    "05-02-2025 10:09:42",
+    "lpde4\\marty.byrde",
+    "contact.xlsx",
+    "File Security Change"
+   ],
+   [
+    "05-02-2025 10:09:11",
+    "lpde4\\marty.byrde",
+    "addsess.txt",
+    "File Security Change"
+   ]
+  ]
+ }
+]

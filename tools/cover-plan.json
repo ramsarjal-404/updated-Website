@@ -1,0 +1,836 @@
+{
+ "blog-why-security-visibility-is-still-hard-to-use.html": {
+  "scene": "db",
+  "v": 0,
+  "m": 0,
+  "title": "Why Security Visibility Is Still Hard to Use"
+ },
+ "blog-active-directory-threat-detection-native-vs-advanced-tools.html": {
+  "scene": "scope",
+  "v": 0,
+  "m": 0,
+  "title": "Active Directory Threat Detection: Native vs Advanced Tools"
+ },
+ "blog-how-does-ransomware-spread.html": {
+  "scene": "spread",
+  "v": 0,
+  "m": 0,
+  "title": "How Does Ransomware Spread? 10 Common Methods"
+ },
+ "blog-how-to-detect-orphaned-and-risky-permissions-in-hybrid-environments.html": {
+  "scene": "scope",
+  "v": 1,
+  "m": 0,
+  "title": "How to Detect Orphaned and Risky Permissions in Hybrid Environments"
+ },
+ "blog-how-to-reduce-false-positives-during-data-classification.html": {
+  "scene": "scope",
+  "v": 2,
+  "m": 0,
+  "title": "How to Reduce False Positives During Data Classification"
+ },
+ "blog-ransomware-should-you-pay-the-ransom.html": {
+  "scene": "spread",
+  "v": 1,
+  "m": 0,
+  "title": "Ransomware: Should you Pay the Ransom?"
+ },
+ "blog-six-common-causes-of-data-breaches.html": {
+  "scene": "exfil",
+  "v": 0,
+  "m": 0,
+  "title": "Six Common Causes of Data Breaches"
+ },
+ "blog-stay-with-varonis-or-switch.html": {
+  "scene": "hub",
+  "v": 0,
+  "m": 0,
+  "title": "Should You Consider Varonis or Move to Another Platform?"
+ },
+ "blog-the-devastating-after-effects-of-a-data-breach.html": {
+  "scene": "exfil",
+  "v": 1,
+  "m": 0,
+  "title": "The Devastating After-Effects of a Data Breach"
+ },
+ "blog-the-hidden-access-risk-in-law-firms.html": {
+  "scene": "hub",
+  "v": 1,
+  "m": 0,
+  "title": "The Hidden Access Risk in Law Firms: When You Can’t Clearly Explain Who Had Access"
+ },
+ "blog-what-is-a-data-breach.html": {
+  "scene": "exfil",
+  "v": 2,
+  "m": 0,
+  "title": "What is a Data Breach and How to Protect Against It?"
+ },
+ "blog-what-is-a-ddos-attack.html": {
+  "scene": "ddos",
+  "v": 0,
+  "m": 0,
+  "title": "What is a DDoS Attack? The Complete Guide"
+ },
+ "blog-what-is-shadow-ai.html": {
+  "scene": "eye",
+  "v": 0,
+  "m": 0,
+  "title": "What Is Shadow AI? Risks, Examples, and How to Manage It"
+ },
+ "blog-why-80-percent-of-active-directory-environments-fail-penetration-tests.html": {
+  "scene": "hive",
+  "v": 0,
+  "m": 0,
+  "title": "Why 80% of Active Directory Environments Fail Penetration Tests"
+ },
+ "blog-why-legacy-security-tools-arent-built-for-todays-threats.html": {
+  "scene": "globe",
+  "v": 0,
+  "m": 0,
+  "title": "Why Legacy Security Tools Aren’t Built for Today’s Threats"
+ },
+ "blog-why-open-file-shares-are-a-major-security-risk.html": {
+  "scene": "folders",
+  "v": 0,
+  "m": 0,
+  "title": "Why Open File Shares Are a Major Security Risk"
+ },
+ "blog-windows-event-id-4660-an-object-was-deleted.html": {
+  "scene": "ticket",
+  "v": 0,
+  "m": 0,
+  "title": "Windows Event ID 4660 – An Object Was Deleted"
+ },
+ "blog-windows-event-id-4769.html": {
+  "scene": "ticket",
+  "v": 1,
+  "m": 0,
+  "title": "Event ID 4769 – A Kerberos Service Ticket was Requested"
+ },
+ "blog-windows-event-id-4773-a-kerberos-service-ticket-request-failed.html": {
+  "scene": "ticket",
+  "v": 2,
+  "m": 0,
+  "title": "Event ID 4773 – A Kerberos Service Ticket Request Failed"
+ },
+ "cyber-learning-red-team-vs-blue-team-the-key-difference.html": {
+  "scene": "hive",
+  "v": 1,
+  "m": 0,
+  "title": "Red Team vs Blue Team: The Key Difference"
+ },
+ "cyber-learning-what-is-a-computer-worm.html": {
+  "scene": "spread",
+  "v": 2,
+  "m": 0,
+  "title": "What is a Computer Worm?"
+ },
+ "cyber-learning-what-is-a-dcsync-attack.html": {
+  "scene": "hive",
+  "v": 2,
+  "m": 0,
+  "title": "What is a DCSync Attack?"
+ },
+ "cyber-learning-what-is-a-keylogger.html": {
+  "scene": "terminal",
+  "v": 0,
+  "m": 0,
+  "title": "What is a Keylogger?"
+ },
+ "cyber-learning-what-is-a-trojan-horse.html": {
+  "scene": "pulse",
+  "v": 0,
+  "m": 0,
+  "title": "What is a Trojan Horse?"
+ },
+ "cyber-learning-what-is-a-zero-day-attack.html": {
+  "scene": "target",
+  "v": 0,
+  "m": 0,
+  "title": "What is a Zero-Day Attack?"
+ },
+ "cyber-learning-what-is-logging-as-a-service-laas.html": {
+  "scene": "magnify",
+  "v": 0,
+  "m": 0,
+  "title": "What is Logging as a Service (LaaS)?"
+ },
+ "cyber-learning-what-is-mdr-managed-detection-and-response.html": {
+  "scene": "pulse",
+  "v": 1,
+  "m": 0,
+  "title": "What is MDR (Managed Detection and Response)?"
+ },
+ "cyber-learning-what-is-ransomware.html": {
+  "scene": "spread",
+  "v": 0,
+  "m": 1,
+  "title": "What is Ransomware and How Does it Work"
+ },
+ "cyber-learning-what-is-the-cyber-kill-chain.html": {
+  "scene": "chain",
+  "v": 0,
+  "m": 0,
+  "title": "What is the Cyber Kill Chain?"
+ },
+ "cyber-learning-what-is-the-mitre-attack-framework.html": {
+  "scene": "chain",
+  "v": 1,
+  "m": 0,
+  "title": "What is the MITRE ATT&CK Framework?"
+ },
+ "cyber-learning-what-is-user-and-entity-behavior-analytics-ueba.html": {
+  "scene": "pulse",
+  "v": 2,
+  "m": 0,
+  "title": "What is User and Entity Behavior Analytics (UEBA)?"
+ },
+ "news-lepide-launches-free-active-directory-risk-assessment-tool.html": {
+  "scene": "eye",
+  "v": 1,
+  "m": 0,
+  "title": "Lepide Launches Free Active Directory Risk Assessment Tool to Help Organizations Combat Identity-Based Attacks"
+ },
+ "blog-10-best-practices-for-data-breach-prevention.html": {
+  "scene": "terminal",
+  "v": 1,
+  "m": 0,
+  "title": "How to Prevent Data Breaches: 10 Best Practices for Prevention"
+ },
+ "blog-10-ways-to-prevent-phishing-attacks.html": {
+  "scene": "phish",
+  "v": 0,
+  "m": 0,
+  "title": "How to Prevent Phishing Attacks: 10 Ways to Avoid Them"
+ },
+ "blog-5-forgotten-cybersecurity-best-practices.html": {
+  "scene": "numeral",
+  "v": 0,
+  "m": 0,
+  "title": "5 Forgotten Cybersecurity Best Practices"
+ },
+ "blog-7-affordable-alternatives-to-varonis.html": {
+  "scene": "scale",
+  "v": 0,
+  "m": 0,
+  "title": "7 Affordable Alternatives to Varonis for 2026"
+ },
+ "blog-account-lockout-event-id.html": {
+  "scene": "idcard",
+  "v": 0,
+  "m": 0,
+  "title": "Account Lockout Event ID 4740 – View Locked Account Details"
+ },
+ "blog-best-8-sensitive-data-access-monitoring-platforms-compared.html": {
+  "scene": "target",
+  "v": 1,
+  "m": 0,
+  "title": "Best 8 Sensitive Data Access Monitoring Platforms Compared"
+ },
+ "blog-best-alternative-to-cyera-for-a-data-security-platform.html": {
+  "scene": "db",
+  "v": 1,
+  "m": 0,
+  "title": "What’s the Best Alternative to Cyera for a Data Security Platform?"
+ },
+ "blog-best-practices-for-your-data-breach-incident-response-plan.html": {
+  "scene": "chain",
+  "v": 2,
+  "m": 0,
+  "title": "Data Breach Incident Response Plan Best Practices"
+ },
+ "blog-can-data-security-tools-automatically-contain-a-ransomware-event.html": {
+  "scene": "terminal",
+  "v": 2,
+  "m": 0,
+  "title": "Can Data Security Tools Automatically Contain a Ransomware Event?"
+ },
+ "blog-event-id-4771-kerberos-pre-authentication-failed.html": {
+  "scene": "lock",
+  "v": 1,
+  "m": 0,
+  "title": "Event ID 4771 – Kerberos Pre-Authentication Failed"
+ },
+ "blog-event-id-4775-an-account-could-not-be-mapped.html": {
+  "scene": "idcard",
+  "v": 1,
+  "m": 0,
+  "title": "Event ID 4775 – An Account Could Not Be Mapped"
+ },
+ "blog-hipaa-compliance-a-guide-and-checklist.html": {
+  "scene": "doc",
+  "v": 0,
+  "m": 0,
+  "title": "HIPAA Compliance Audit Checklist"
+ },
+ "blog-how-do-organizations-discover-unstructured-sensitive-data.html": {
+  "scene": "magnify",
+  "v": 1,
+  "m": 0,
+  "title": "How do Organizations Discover Unstructured Sensitive Data at Scale?"
+ },
+ "blog-how-do-security-teams-reduce-insider-risk-around-sensitive-files.html": {
+  "scene": "target",
+  "v": 2,
+  "m": 0,
+  "title": "How Do Security Teams Reduce Insider Risk Around Sensitive Files?"
+ },
+ "blog-how-to-detect-shadow-ai-across-your-organization.html": {
+  "scene": "eye",
+  "v": 2,
+  "m": 0,
+  "title": "How to Detect Shadow AI Across Your Organization"
+ },
+ "blog-how-to-monitor-copilot-usage-using-lepide.html": {
+  "scene": "globe",
+  "v": 1,
+  "m": 0,
+  "title": "How to Monitor Copilot Usage Using Lepide"
+ },
+ "blog-how-to-prevent-privilege-escalation-in-active-directory.html": {
+  "scene": "terminal",
+  "v": 0,
+  "m": 1,
+  "title": "How to Prevent Privilege Escalation in Active Directory"
+ },
+ "blog-monitor-what-users-are-accessing-through-copilot.html": {
+  "scene": "globe",
+  "v": 2,
+  "m": 0,
+  "title": "How To Monitor What Users Are Accessing Through Microsoft Copilot"
+ },
+ "blog-soc-audit-checklist.html": {
+  "scene": "doc",
+  "v": 1,
+  "m": 0,
+  "title": "Preparing for a SOC Audit – A Checklist"
+ },
+ "blog-top-10-risks-to-active-directory-security.html": {
+  "scene": "forest",
+  "v": 0,
+  "m": 0,
+  "title": "Top 10 Risks to Active Directory Security"
+ },
+ "blog-what-activity-should-you-log-and-retain-for-a-cjis-audit.html": {
+  "scene": "doc",
+  "v": 2,
+  "m": 0,
+  "title": "What Activity Should You Log and Retain for a CJIS Audit?"
+ },
+ "blog-what-is-credential-stuffing-and-how-can-we-prevent-a-credential-stuffing-attack.html": {
+  "scene": "keys",
+  "v": 0,
+  "m": 0,
+  "title": "What is a Credential Stuffing Attack and How to Prevent Them"
+ },
+ "blog-what-is-new-in-lepide-data-security-platform-26-1.html": {
+  "scene": "hub",
+  "v": 2,
+  "m": 0,
+  "title": "What’s New in Lepide Data Security Platform 26.1"
+ },
+ "blog-what-is-sensitive-data-access-monitoring.html": {
+  "scene": "scope",
+  "v": 0,
+  "m": 1,
+  "title": "What is Sensitive Data Access Monitoring?"
+ },
+ "blog-what-is-unauthorized-access.html": {
+  "scene": "magnify",
+  "v": 2,
+  "m": 0,
+  "title": "What is Unauthorized Access"
+ },
+ "blog-whats-the-difference-between-active-directory-and-ldap.html": {
+  "scene": "compare",
+  "v": 0,
+  "m": 0,
+  "title": "What’s the Difference Between Active Directory and LDAP?"
+ },
+ "blog-why-weak-password-policies-expose-organizations-to-breaches.html": {
+  "scene": "keys",
+  "v": 1,
+  "m": 0,
+  "title": "Why Weak Password Policies Expose Organizations to Breaches"
+ },
+ "blog-windows-event-id-4768-for-kerberos-authentication.html": {
+  "scene": "lock",
+  "v": 0,
+  "m": 0,
+  "title": "Windows Event ID 4768 for Kerberos Authentication"
+ },
+ "blog-windows-event-id-4774.html": {
+  "scene": "idcard",
+  "v": 2,
+  "m": 0,
+  "title": "Windows Event ID 4774 – An Account was Mapped for Logon"
+ },
+ "cyber-learning-what-is-a-brute-force-attack.html": {
+  "scene": "ddos",
+  "v": 1,
+  "m": 0,
+  "title": "What is a Brute Force Attack?"
+ },
+ "cyber-learning-what-is-a-log-file.html": {
+  "scene": "folders",
+  "v": 1,
+  "m": 0,
+  "title": "What is a Log File?"
+ },
+ "cyber-learning-what-is-a-proxy-server.html": {
+  "scene": "rack",
+  "v": 0,
+  "m": 0,
+  "title": "What is a Proxy Server?"
+ },
+ "cyber-learning-what-is-an-insider-threat.html": {
+  "scene": "pulse",
+  "v": 0,
+  "m": 1,
+  "title": "What is an Insider Threat?"
+ },
+ "cyber-learning-what-is-credential-harvesting.html": {
+  "scene": "phish",
+  "v": 1,
+  "m": 0,
+  "title": "What Is Credential Harvesting?"
+ },
+ "cyber-learning-what-is-database-activity-monitoring-dam.html": {
+  "scene": "scope",
+  "v": 1,
+  "m": 1,
+  "title": "What is Database Activity Monitoring (DAM)?"
+ },
+ "cyber-learning-what-is-dcshadow-attack.html": {
+  "scene": "hive",
+  "v": 0,
+  "m": 1,
+  "title": "What is DCShadow Attack?"
+ },
+ "cyber-learning-what-is-personally-identifiable-information-pii.html": {
+  "scene": "db",
+  "v": 2,
+  "m": 0,
+  "title": "What is Personally Identifiable Information (PII)?"
+ },
+ "cyber-learning-what-is-pgp-encryption.html": {
+  "scene": "lock",
+  "v": 2,
+  "m": 0,
+  "title": "What is PGP Encryption?"
+ },
+ "cyber-learning-what-is-spear-phishing.html": {
+  "scene": "phish",
+  "v": 2,
+  "m": 0,
+  "title": "What is Spear Phishing?"
+ },
+ "cyber-learning-what-is-the-nist-cybersecurity-framework.html": {
+  "scene": "matrix",
+  "v": 0,
+  "m": 0,
+  "title": "What is the NIST Cybersecurity Framework?"
+ },
+ "cyber-learning-what-is-user-activity-monitoring-uam.html": {
+  "scene": "pulse",
+  "v": 1,
+  "m": 1,
+  "title": "What is User Activity Monitoring (UAM)?"
+ },
+ "blog-13-cjis-compliance-requirements.html": {
+  "scene": "numeral",
+  "v": 1,
+  "m": 0,
+  "title": "13 CJIS Compliance Requirements and Best Practices"
+ },
+ "blog-5-benefits-of-using-encryption-technology-for-data-protection.html": {
+  "scene": "flow",
+  "v": 2,
+  "m": 0,
+  "title": "What is Data Encryption? Benefits of Using Encryption Technology"
+ },
+ "blog-best-data-classification-tools.html": {
+  "scene": "numeral",
+  "v": 2,
+  "m": 0,
+  "title": "7 Best Data Classification Tools for 2026"
+ },
+ "blog-cjis-compliance-and-audit-readiness-guide.html": {
+  "scene": "flow",
+  "v": 0,
+  "m": 0,
+  "title": "The Complete Guide to CJIS Compliance and Audit Readiness"
+ },
+ "blog-cjis-v6-1-what-changed-and-how-to-prepare.html": {
+  "scene": "timeline",
+  "v": 0,
+  "m": 0,
+  "title": "CJIS v6.1: What Changed and How to Prepare"
+ },
+ "blog-granular-permissions.html": {
+  "scene": "folders",
+  "v": 2,
+  "m": 0,
+  "title": "Granular Permissions: Why Effective Access Matters More Than Assigned Permissions"
+ },
+ "blog-how-to-implement-zero-trust-architecture-in-active-directory.html": {
+  "scene": "forest",
+  "v": 1,
+  "m": 0,
+  "title": "How to Implement Zero Trust Architecture in Active Directory"
+ },
+ "blog-how-to-reduce-the-risk-of-copilot-exposing-sensitive-information.html": {
+  "scene": "spark",
+  "v": 0,
+  "m": 0,
+  "title": "How to Reduce the Risk of Copilot Exposing Sensitive Information"
+ },
+ "blog-how-to-set-up-multi-factor-authentication-in-active-directory.html": {
+  "scene": "forest",
+  "v": 2,
+  "m": 0,
+  "title": "How to Set Up MFA in Active Directory"
+ },
+ "blog-how-you-can-improve-data-integrity-in-3-easy-steps.html": {
+  "scene": "flow",
+  "v": 1,
+  "m": 0,
+  "title": "What is Data Integrity and How do Reduce Data Integrity Risk"
+ },
+ "blog-identifying-hidden-access-rights-in-microsoft-365.html": {
+  "scene": "cloud",
+  "v": 0,
+  "m": 0,
+  "title": "Identifying Hidden Access Rights in Microsoft 365"
+ },
+ "blog-nine-tips-for-preventing-misuse-of-service-accounts-in-active-directory.html": {
+  "scene": "gears",
+  "v": 0,
+  "m": 0,
+  "title": "What Are Service Accounts in Active Directory? Best Practices for Managing Them"
+ },
+ "blog-ntfs-permissions-vs-share-permissions.html": {
+  "scene": "compare",
+  "v": 1,
+  "m": 0,
+  "title": "NTFS Permissions vs Share Permissions: Key Differences"
+ },
+ "blog-the-identity-data-disconnect-and-why-data-centric-security-fails.html": {
+  "scene": "idcard",
+  "v": 0,
+  "m": 1,
+  "title": "The Identity-Data Disconnect: Why Data-Centric Security Fails"
+ },
+ "blog-top-10-most-important-group-policy-settings-for-preventing-security-breaches.html": {
+  "scene": "org",
+  "v": 0,
+  "m": 0,
+  "title": "Actiev Directory Group Policy Examples and Settings for Effective Administration"
+ },
+ "blog-top-10-things-to-audit-in-active-directory.html": {
+  "scene": "gears",
+  "v": 1,
+  "m": 0,
+  "title": "Active Directory Auditing: What to Audit and Best Practices"
+ },
+ "blog-top-7-tools-for-microsoft-copilot-security.html": {
+  "scene": "spark",
+  "v": 1,
+  "m": 0,
+  "title": "Top 7 Tools for Microsoft Copilot Security in 2026"
+ },
+ "blog-what-are-open-shares-and-how-fixing-open-shares-can-improve-data-security.html": {
+  "scene": "folders",
+  "v": 0,
+  "m": 1,
+  "title": "What are Open Shares and How Fixing Open Shares Can Help Improve Data Security"
+ },
+ "blog-what-is-data-classification-and-how-to-do-it.html": {
+  "scene": "rack",
+  "v": 1,
+  "m": 0,
+  "title": "What Is Data Classification and Why Is It Important?"
+ },
+ "blog-what-is-microsoft-365-auditing.html": {
+  "scene": "cloud",
+  "v": 1,
+  "m": 0,
+  "title": "What is Microsoft 365 Auditing and Why is it Important?"
+ },
+ "blog-what-is-microsoft-copilot-security.html": {
+  "scene": "rack",
+  "v": 2,
+  "m": 0,
+  "title": "What Is Microsoft Copilot Security and Why Is It Important"
+ },
+ "blog-what-is-role-based-access-control.html": {
+  "scene": "org",
+  "v": 1,
+  "m": 0,
+  "title": "Role-Based Access Control (RBAC) Guide & How to Implement It?"
+ },
+ "blog-why-inactive-users-are-a-major-risk-to-active-directory-security.html": {
+  "scene": "timeline",
+  "v": 1,
+  "m": 0,
+  "title": "Why Inactive Users Are a Major Risk to Your Active Directory Security"
+ },
+ "cyber-learning-what-is-an-smb-port.html": {
+  "scene": "rack",
+  "v": 0,
+  "m": 1,
+  "title": "What is an SMB Port?"
+ },
+ "cyber-learning-what-is-azure-kubernetes-service-aks.html": {
+  "scene": "cloud",
+  "v": 2,
+  "m": 0,
+  "title": "What Is Azure Kubernetes Service (AKS)?"
+ },
+ "cyber-learning-what-is-crud.html": {
+  "scene": "matrix",
+  "v": 1,
+  "m": 0,
+  "title": "What is CRUD? Create, Read, Update, and Delete"
+ },
+ "cyber-learning-what-is-data-loss-prevention-dlp.html": {
+  "scene": "matrix",
+  "v": 2,
+  "m": 0,
+  "title": "What Is Data Loss Prevention (DLP)?"
+ },
+ "cyber-learning-what-is-saml.html": {
+  "scene": "lock",
+  "v": 0,
+  "m": 1,
+  "title": "What is SAML?"
+ },
+ "cyber-learning-what-is-zero-trust-security.html": {
+  "scene": "forest",
+  "v": 0,
+  "m": 1,
+  "title": "What is Zero Trust Security?"
+ },
+ "blog-20-best-active-directory-auditing-tools.html": {
+  "scene": "gears",
+  "v": 2,
+  "m": 0,
+  "title": "20 Best Active Directory Auditing Tools (2026 Edition)"
+ },
+ "blog-audit-successful-logon-logoff-and-failed-logons-in-activedirectory.html": {
+  "scene": "ticket",
+  "v": 0,
+  "m": 1,
+  "title": "How to Audit Failed Logon Events or Attempts in Active Directory"
+ },
+ "blog-build-the-business-case-for-cjis-auditing-software.html": {
+  "scene": "scale",
+  "v": 1,
+  "m": 0,
+  "title": "How to Build the Business Case for CJIS Auditing Software"
+ },
+ "blog-fine-grained-password-policy-best-practices.html": {
+  "scene": "doc",
+  "v": 0,
+  "m": 1,
+  "title": "How to Create Fine-Grained Password Policy & Best Practices"
+ },
+ "blog-how-the-lack-of-ai-usage-visibility-raises-insider-threat-risk.html": {
+  "scene": "eye",
+  "v": 0,
+  "m": 1,
+  "title": "How the Lack of AI Usage Visibility Raises Insider Threat Risk"
+ },
+ "blog-how-to-produce-audit-ready-gdpr-reports.html": {
+  "scene": "rack",
+  "v": 1,
+  "m": 1,
+  "title": "How to Produce Audit-Ready Reports for GDPR Compliance"
+ },
+ "blog-how-to-produce-audit-ready-reports-for-pci-dss-compliance.html": {
+  "scene": "doc",
+  "v": 1,
+  "m": 1,
+  "title": "How to Produce Audit-Ready Reports for PCI DSS Compliance"
+ },
+ "blog-risks-of-excessive-privileged-access-in-active-directory.html": {
+  "scene": "org",
+  "v": 2,
+  "m": 0,
+  "title": "The Business Risks of Excessive Privileged Access in Active Directory"
+ },
+ "blog-what-is-a-data-security-platform.html": {
+  "scene": "rack",
+  "v": 2,
+  "m": 1,
+  "title": "What is a Data Security Platform and Why is it Important?"
+ },
+ "blog-what-is-active-directory-account-lifecycle-auditing.html": {
+  "scene": "timeline",
+  "v": 2,
+  "m": 0,
+  "title": "What is Active Directory Account Lifecycle Auditing?"
+ },
+ "blog-what-is-data-privacy.html": {
+  "scene": "doc",
+  "v": 2,
+  "m": 1,
+  "title": "What is Data Privacy? Important Laws and Key Challenges"
+ },
+ "blog-what-is-group-policy-object.html": {
+  "scene": "org",
+  "v": 0,
+  "m": 1,
+  "title": "What is Group Policy Object (GPO) and How to Configure it?"
+ },
+ "blog-what-is-sharepoint-auditing.html": {
+  "scene": "cloud",
+  "v": 0,
+  "m": 1,
+  "title": "What is SharePoint Auditing and Why is It Important?"
+ },
+ "cyber-learning-endpoint-privilege-management.html": {
+  "scene": "timeline",
+  "v": 0,
+  "m": 1,
+  "title": "What is Endpoint Privilege Management (EPM)?"
+ },
+ "blog-12-tips-for-protecting-phi.html": {
+  "scene": "numeral",
+  "v": 0,
+  "m": 1,
+  "title": "12 Tips for Protecting PHI"
+ },
+ "blog-8-different-methods-to-identify-privileged-users.html": {
+  "scene": "forest",
+  "v": 1,
+  "m": 1,
+  "title": "How to Find Privileged User Accounts in Active Directory"
+ },
+ "blog-how-data-access-governance-compliments-privileged-access-management.html": {
+  "scene": "org",
+  "v": 1,
+  "m": 1,
+  "title": "How Data Access Governance Compliments Privileged Access Management"
+ },
+ "blog-how-identity-and-access-management-strengthens-compliance.html": {
+  "scene": "idcard",
+  "v": 1,
+  "m": 1,
+  "title": "How Identity and Access Management Strengthens Compliance"
+ },
+ "blog-how-to-find-files-containing-pii-phi-or-financial-data.html": {
+  "scene": "folders",
+  "v": 1,
+  "m": 1,
+  "title": "How to Find Files Containing PII, PHI, or Financial Data"
+ },
+ "blog-how-to-identify-and-remove-excessive-permissions-with-lepide.html": {
+  "scene": "folders",
+  "v": 2,
+  "m": 1,
+  "title": "How to Identify and Remove Excessive Permissions with Lepide"
+ },
+ "blog-how-to-identify-what-sensitive-data-copilot-can-access.html": {
+  "scene": "spark",
+  "v": 2,
+  "m": 0,
+  "title": "How to Identify What Sensitive Data Microsoft Copilot Can Access"
+ },
+ "blog-how-to-securely-manage-user-accounts-in-active-directory.html": {
+  "scene": "lock",
+  "v": 1,
+  "m": 1,
+  "title": "How to Securely Manage User Accounts in Active Directory"
+ },
+ "blog-identify-overexposed-permissions-before-enabling-copilot.html": {
+  "scene": "spark",
+  "v": 0,
+  "m": 1,
+  "title": "How to Identify Overexposed Permissions Before Enabling Copilot"
+ },
+ "blog-microsoft-copilot-security-checklist.html": {
+  "scene": "spark",
+  "v": 1,
+  "m": 1,
+  "title": "Microsoft Copilot Security Checklist for Data Protection (2026)"
+ },
+ "blog-sled-access-attestation-a-practical-guide.html": {
+  "scene": "cloud",
+  "v": 1,
+  "m": 1,
+  "title": "SLED Access Attestation: A Practical Guide for Department Leads and IT Teams"
+ },
+ "blog-what-is-data-access-governance.html": {
+  "scene": "hub",
+  "v": 2,
+  "m": 1,
+  "title": "What is Data Access Governance and How to Implement It"
+ },
+ "blog-what-is-identity-and-access-management.html": {
+  "scene": "timeline",
+  "v": 1,
+  "m": 1,
+  "title": "What is Identity and Access Management (IAM)? How it Works & Benefits"
+ },
+ "blog-what-is-ntfs-permission-management.html": {
+  "scene": "timeline",
+  "v": 2,
+  "m": 1,
+  "title": "What Is NTFS Permission Management? Why It Matters"
+ },
+ "cyber-learning-what-is-customer-identity-and-access-management.html": {
+  "scene": "idcard",
+  "v": 2,
+  "m": 1,
+  "title": "What is Customer Identity and Access Management (CIAM)?"
+ },
+ "cyber-learning-what-is-privileged-access-management-as-a-service-pamaas.html": {
+  "scene": "org",
+  "v": 2,
+  "m": 1,
+  "title": "What is Privileged Access Management as a Service (PAMaaS)?"
+ },
+ "cyber-learning-what-is-vendor-privileged-access-management.html": {
+  "scene": "gears",
+  "v": 0,
+  "m": 1,
+  "title": "What is Vendor Privileged Access Management (VPAM)?"
+ },
+ "blog-how-to-identify-users-with-excessive-access-to-sensitive-data.html": {
+  "scene": "matrix",
+  "v": 0,
+  "m": 1,
+  "title": "How to Identify Users with Excessive Access to Sensitive Data"
+ },
+ "blog-review-and-clean-up-over-permissioned-users-and-groups.html": {
+  "scene": "flow",
+  "v": 0,
+  "m": 1,
+  "title": "How to Review and Clean Up Over-Permissioned Users and Groups"
+ },
+ "blog-why-lepide-is-the-best-compliance-reporting-tool.html": {
+  "scene": "db",
+  "v": 0,
+  "m": 1,
+  "title": "Why Lepide is the Best Compliance Reporting Tool for Data Access and Security"
+ },
+ "cyber-learning-pam-vs-pim.html": {
+  "scene": "compare",
+  "v": 2,
+  "m": 0,
+  "title": "PAM vs PIM: Privileged Identity Management Explained"
+ },
+ "news-lepide-launches-free-tool-to-identify-inactive-active-directory-accounts.html": {
+  "scene": "forest",
+  "v": 2,
+  "m": 1,
+  "title": "Lepide Launches Free Tool to Identify Inactive Active Directory Accounts"
+ },
+ "blog-seven-steps-to-better-active-directory-privileged-access-management.html": {
+  "scene": "numeral",
+  "v": 1,
+  "m": 1,
+  "title": "Active Directory Privileged Access Management in 7 Steps"
+ }
+}

@@ -1,0 +1,112 @@
+/* Use Cases page (use-cases.html): search-first hero + filterable grid. Built by tools/use_cases_layout.py */
+.uc-hero{position:relative; padding:calc(var(--header-h) + 34px + env(safe-area-inset-top,0px)) 0 clamp(40px,6vh,64px); text-align:center; background:radial-gradient(900px 340px at 50% 0,#EEF5FC,transparent 75%)}
+.uc-hero .lib-crumb{justify-content:center}
+.uc-eyb{margin:0; font:800 12.5px/1 "Open Sans",sans-serif; letter-spacing:.16em; text-transform:uppercase; color:#3D69B5}
+.uc-h1{margin:12px 0 28px; font:800 var(--fs-h1)/var(--lh-h1) var(--font); letter-spacing:-.035em; color:#102447}
+
+.uc-find{position:relative; z-index:6; max-width:680px; margin:0 auto; text-align:left}
+.uc-box{display:flex; align-items:center; gap:12px; height:64px; padding:0 14px 0 20px; background:#fff; border:2px solid #C9D6EE; border-radius:18px; box-shadow:0 24px 48px -32px rgba(16,36,71,.45); transition:border-color .25s, box-shadow .25s, border-radius .2s}
+.uc-box svg{width:22px; height:22px; flex:none; fill:none; stroke:#1C4599; stroke-width:2; stroke-linecap:round}
+.uc-box input{flex:1; min-width:0; height:100%; border:0; outline:0; background:none; font:600 17px "Open Sans",sans-serif; color:#102447}
+.uc-box input::placeholder{color:#8A93A8; font-weight:400}
+.uc-k,.uc-clear{flex:none; font:700 12px "Open Sans",sans-serif; color:#627188; background:#F1F4FA; border:1px solid #D9E2EC; border-radius:8px; padding:4px 9px}
+.uc-clear{cursor:pointer}.uc-clear:hover{color:#102447; border-color:#9DB6E6}
+.uc-find:focus-within .uc-box{border-color:#1C4599; box-shadow:0 0 0 5px rgba(28,69,153,.1), 0 24px 48px -32px rgba(16,36,71,.45)}
+.uc-find.open .uc-box{border-radius:18px 18px 0 0; border-bottom-color:#D9E2EC}
+.uc-drop{position:absolute; left:0; right:0; top:100%; background:#fff; border:2px solid #1C4599; border-top:0; border-radius:0 0 18px 18px; padding:6px; box-shadow:0 30px 50px -28px rgba(16,36,71,.5); max-height:min(420px,60vh); overflow:auto; overscroll-behavior:contain}
+.uc-res{list-style:none; margin:0; padding:0}
+.uc-res a{display:flex; align-items:center; gap:14px; padding:10px 12px; border-radius:12px; color:inherit; text-decoration:none}
+.uc-res li[aria-selected="true"] a,.uc-res a:hover{background:#EEF5FC}
+.uc-res .uc-ic{width:44px; height:44px; border-radius:12px}
+.uc-res .uc-tx{flex:1; min-width:0}
+.uc-res .uc-tx b{display:block; font-size:15px; color:#102447}
+.uc-res .uc-tx b mark{background:#D6E4FF; color:inherit; border-radius:3px; padding:0 1px}
+.uc-res small{display:block; font-size:13px; color:#627188; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.uc-res .uc-enter{flex:none; font:700 12px "Open Sans",sans-serif; color:#627188; background:#fff; border:1px solid #D9E2EC; border-radius:8px; padding:3px 8px; visibility:hidden}
+.uc-res li[aria-selected="true"] .uc-enter{visibility:visible}
+.uc-none{margin:0; padding:14px; font-size:14px; color:#627188}.uc-none a{color:#1C4599; font-weight:700}
+.uc-try{display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:8px; margin:18px 0 0; font-size:13.5px; color:#627188}
+.uc-try span{font-weight:700}
+.uc-try button{font:600 13.5px "Open Sans",sans-serif; color:#1C4599; background:#fff; border:1px solid #D9E2EC; border-radius:20px; padding:5px 13px; cursor:pointer; transition:border-color .2s, background .2s}
+.uc-try button:hover{border-color:#1C4599; background:#F5F8FF}
+
+/* icons: real logo, drawn icon or standard name */
+.uc-ic{position:relative; display:grid; place-items:center; flex:none; width:52px; height:52px; border-radius:14px; background:#F1F5FC; color:#1C4599}
+.uc-logo{background:#fff; box-shadow:inset 0 0 0 1px #D9E2EC}
+.uc-logo img{width:28px; height:28px; object-fit:contain}
+.uc-res .uc-logo img{width:24px; height:24px}
+.uc-draw{background:#EEF5FC}
+.uc-draw svg{width:28px; height:28px; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round}
+.uc-res .uc-draw svg{width:24px; height:24px}
+.uc-draw .f{fill:currentColor; stroke:none; opacity:.16}
+.uc-bdg{position:absolute; right:-5px; bottom:-5px; display:grid; place-items:center; width:22px; height:22px; border-radius:50%; background:#1C4599; box-shadow:0 0 0 2.5px #fff}
+.uc-bdg svg{width:13px; height:13px; fill:none; stroke:#fff; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
+.uc-std{background:#102447; color:#fff; box-shadow:inset 0 0 0 3px #102447, inset 0 0 0 4.5px rgba(220,231,245,.45)}
+.uc-ic.uc-std b{display:block; font:800 12.5px/1 var(--co-head); letter-spacing:.02em; color:#fff}
+.uc-ic.uc-std[data-len="5"] b{font-size:11px}
+.uc-res .uc-ic.uc-std b{font-size:11px}.uc-res .uc-ic.uc-std[data-len="5"] b{font-size:9.5px}
+
+/* grid */
+.uc-all{padding:clamp(16px,3vh,32px) 0 clamp(56px,8vh,96px)}
+.uc-head{display:flex; justify-content:space-between; align-items:flex-end; gap:24px; margin-bottom:22px}
+.uc-head h2{font:700 var(--fs-h2)/var(--lh-h2) var(--font); letter-spacing:-.025em; color:#102447}
+.uc-head p{margin:6px 0 0; color:var(--fg)}
+.uc-st{display:flex; gap:28px; margin:0}
+.uc-st div{display:flex; flex-direction:column}
+.uc-st dt{font:800 1.7rem/1 var(--co-head); color:#102447}
+.uc-st dd{margin:4px 0 0; font-size:12.5px; color:var(--muted)}
+.uc-bar{position:sticky; top:calc(var(--header-h) + 6px); z-index:4; display:flex; align-items:center; gap:12px; padding:8px; border-radius:16px; background:rgba(255,255,255,.92); backdrop-filter:saturate(1.4) blur(10px); -webkit-backdrop-filter:saturate(1.4) blur(10px); box-shadow:0 0 0 1px var(--line), 0 14px 30px -24px rgba(16,36,71,.35)}
+.uc-chips{display:flex; gap:4px; flex:1; min-width:0; overflow-x:auto; scrollbar-width:none}
+.uc-chips::-webkit-scrollbar{display:none}
+.uc-chips button{flex:none; font:600 14px "Open Sans",sans-serif; color:#334155; background:none; border:0; border-radius:10px; padding:9px 14px; cursor:pointer; white-space:nowrap; transition:background .2s, color .2s}
+.uc-chips button small{margin-left:4px; font-weight:700; font-size:12px; color:#8A93A8}
+.uc-chips button:hover{background:#F1F4FA}
+.uc-chips button[aria-pressed="true"]{background:#102447; color:#fff}
+.uc-chips button[aria-pressed="true"] small{color:#9DB6E6}
+.uc-sort{display:flex; align-items:center; gap:8px; flex:none; padding-right:6px; font-size:13.5px; color:var(--muted)}
+.uc-sort span{font-weight:600}
+.uc-sort select{font:600 13.5px "Open Sans",sans-serif; color:#102447; border:1px solid #D9E2EC; border-radius:10px; padding:7px 10px; background:#fff; cursor:pointer}
+.uc-count{margin:18px 0 12px; font-size:13.5px; color:var(--muted)}.uc-count span{font-weight:800; color:#102447}
+.uc-grid{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:16px}
+.uc-grid li[hidden]{display:none}
+.uc-card,.uc-ask{display:flex; flex-direction:column; gap:10px; height:100%; padding:22px; border-radius:20px; background:#fff; color:inherit; text-decoration:none; box-shadow:0 0 0 1px var(--line), 0 2px 8px -4px rgba(16,36,71,.12); transition:transform .45s var(--co-ez), box-shadow .45s var(--co-ez)}
+.uc-card .uc-ic{margin-bottom:6px}
+.uc-card > b{font-size:16.5px; line-height:1.3; color:#102447}
+.uc-card p{margin:0; font-size:14px; line-height:1.55; color:var(--fg); display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden}
+.uc-foot{display:flex; align-items:center; justify-content:space-between; margin-top:auto; padding-top:6px}
+.uc-tag{font-size:12px; font-weight:700; color:#3D69B5; background:#EEF5FC; border-radius:7px; padding:3px 9px}
+.uc-go{width:18px; height:18px; fill:none; stroke:#1C4599; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; transition:transform .35s var(--co-ez)}
+.uc-card:hover,.uc-ask:hover{transform:translateY(-3px); box-shadow:0 0 0 1px #9DB6E6, 0 22px 40px -28px rgba(16,36,71,.45)}
+.uc-card:hover .uc-go,.uc-ask:hover .uc-go{transform:translateX(3px)}
+.uc-card:focus-visible,.uc-ask:focus-visible,.uc-res a:focus-visible{outline:3px solid #2E98D4; outline-offset:3px}
+.uc-ask{justify-content:flex-end; background:linear-gradient(160deg,#1C4599,#102447); color:#DCE7F5; box-shadow:none}
+.uc-ask b{font:800 1.3rem/1.2 var(--co-head); color:#fff}
+.uc-ask p{margin:0; font-size:14px; line-height:1.55}
+.uc-ask span{display:flex; align-items:center; gap:8px; margin-top:8px; font-weight:700; color:#fff}
+.uc-ask .uc-go{stroke:#fff}
+@media (prefers-reduced-motion:reduce){.uc-card,.uc-ask,.uc-go{transition:none}}
+@media (max-width:860px){
+  .uc-head{flex-direction:column; align-items:flex-start}
+  .uc-sort span{display:none}
+}
+@media (max-width:640px){
+  .uc-hero{padding-top:calc(var(--header-h) + 22px)}
+  .uc-h1{margin-bottom:20px;font-weight:800;line-height:var(--lh-h1)}
+  .uc-box{height:56px; padding:0 10px 0 14px; border-radius:16px}
+  .uc-box input{font-size:16px}
+  .uc-k{display:none}
+  .uc-st{gap:18px}.uc-st dt{font-size:1.35rem}
+  .uc-bar{gap:6px; padding:6px}
+  .uc-chips{-webkit-mask:linear-gradient(90deg,#000 85%,transparent); mask:linear-gradient(90deg,#000 85%,transparent); padding-right:18px}
+  .uc-chips button{padding:8px 11px; font-size:13.5px}
+  .uc-sort{padding-right:0}
+  .uc-sort select{padding:7px 6px; font-size:13px; max-width:92px}
+  .uc-grid{grid-template-columns:1fr; gap:10px}
+  .uc-card{display:grid; grid-template-columns:48px minmax(0,1fr); column-gap:14px; row-gap:4px; padding:16px; border-radius:16px}
+  .uc-card .uc-ic{grid-row:1 / span 3; width:48px; height:48px; margin:0}
+  .uc-card .uc-logo img{width:26px; height:26px}
+  .uc-card > b{font-size:15.5px}
+  .uc-card p{font-size:13.5px; -webkit-line-clamp:2}
+  .uc-foot{padding-top:4px}
+  .uc-ask{padding:20px}
+}

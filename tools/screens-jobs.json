@@ -1,0 +1,432 @@
+[
+ {
+  "out": "screens-raw/admin-priv.png",
+  "path": "/trust",
+  "w": 1200,
+  "h": 900,
+  "scale": 2,
+  "steps": [
+   {
+    "type": [
+     "input[placeholder=\"Filter\"]",
+     "Users with Admin Privileges"
+    ]
+   },
+   {
+    "click": "Users with Admin Privileges (Risk Analysis)"
+   },
+   {
+    "click": "Generate report"
+   },
+   {
+    "wait": 2500
+   }
+  ]
+ },
+ {
+  "out": "screens-raw/lockout.png",
+  "path": "/trust",
+  "w": 1200,
+  "h": 900,
+  "scale": 2,
+  "steps": [
+   {
+    "type": [
+     "input[placeholder=\"Filter\"]",
+     "Account Lockout Report"
+    ]
+   },
+   {
+    "click": "Account Lockout Report (Active Directory)"
+   },
+   {
+    "click": "Generate report"
+   },
+   {
+    "wait": 2500
+   }
+  ]
+ },
+ {
+  "out": "screens-raw/success-auth.png",
+  "path": "/auditor/reports",
+  "w": 1200,
+  "h": 900,
+  "scale": 2,
+  "steps": [
+   {
+    "type": [
+     "input[placeholder=\"Filter\"]",
+     "All Successful Authentication"
+    ]
+   },
+   {
+    "click": "All Successful Authentication (Active Directory)"
+   },
+   {
+    "click": "Generate report"
+   },
+   {
+    "wait": 2500
+   }
+  ]
+ },
+ {
+  "out": "screens-raw/failed.png",
+  "path": "/auditor/reports",
+  "w": 1200,
+  "h": 900,
+  "scale": 2,
+  "steps": [
+   {
+    "type": [
+     "input[placeholder=\"Filter\"]",
+     "Failed Logons"
+    ]
+   },
+   {
+    "click": "Failed Logons (Active Directory)"
+   },
+   {
+    "click": "Generate report"
+   },
+   {
+    "wait": 2500
+   }
+  ]
+ },
+ {
+  "out": "screens-raw/outside.png",
+  "path": "/trust",
+  "w": 1200,
+  "h": 900,
+  "scale": 2,
+  "steps": [
+   {
+    "type": [
+     "input[placeholder=\"Filter\"]",
+     "Activity Outside of Business Hours"
+    ]
+   },
+   {
+    "click": "Activity Outside of Business Hours (Risk Analysis)"
+   },
+   {
+    "click": "Generate report"
+   },
+   {
+    "wait": 2500
+   }
+  ]
+ },
+ {
+  "out": "screens-raw/inactive.png",
+  "path": "/trust",
+  "w": 1200,
+  "h": 900,
+  "scale": 2,
+  "steps": [
+   {
+    "type": [
+     "input[placeholder=\"Filter\"]",
+     "Inactive Users"
+    ]
+   },
+   {
+    "click": "Inactive Users (Active Directory)"
+   },
+   {
+    "click": "Generate report"
+   },
+   {
+    "wait": 2500
+   }
+  ]
+ },
+ {
+  "out": "screens-raw/never-expire.png",
+  "path": "/trust",
+  "w": 1200,
+  "h": 900,
+  "scale": 2,
+  "steps": [
+   {
+    "type": [
+     "input[placeholder=\"Filter\"]",
+     "Users Whose Password Never Expires"
+    ]
+   },
+   {
+    "click": "Users Whose Password Never Expires (Risk Analysis)"
+   },
+   {
+    "click": "Generate report"
+   },
+   {
+    "wait": 2500
+   }
+  ]
+ },
+ {
+  "out": "screens-raw/pwd-policy.png",
+  "path": "/auditor/reports",
+  "w": 1200,
+  "h": 900,
+  "scale": 2,
+  "steps": [
+   {
+    "type": [
+     "input[placeholder=\"Filter\"]",
+     "Password Policy Changes"
+    ]
+   },
+   {
+    "click": "Password Policy Changes (Group Policy)"
+   },
+   {
+    "click": "Generate report"
+   },
+   {
+    "wait": 2500
+   }
+  ]
+ },
+ {
+  "out": "screens-raw/obj-deleted.png",
+  "path": "/auditor/reports",
+  "w": 1200,
+  "h": 900,
+  "scale": 2,
+  "steps": [
+   {
+    "type": [
+     "input[placeholder=\"Filter\"]",
+     "Object Deleted"
+    ]
+   },
+   {
+    "click": "Object Deleted (Active Directory)"
+   },
+   {
+    "click": "Generate report"
+   },
+   {
+    "wait": 2500
+   }
+  ]
+ },
+ {
+  "out": "screens-raw/all-obj.png",
+  "path": "/auditor/reports",
+  "w": 1200,
+  "h": 900,
+  "scale": 2,
+  "steps": [
+   {
+    "type": [
+     "input[placeholder=\"Filter\"]",
+     "All Object Changes"
+    ]
+   },
+   {
+    "click": "All Object Changes (Active Directory)"
+   },
+   {
+    "click": "Generate report"
+   },
+   {
+    "wait": 2500
+   }
+  ]
+ },
+ {
+  "out": "screens-raw/gpo.png",
+  "path": "/auditor/reports",
+  "w": 1200,
+  "h": 900,
+  "scale": 2,
+  "steps": [
+   {
+    "type": [
+     "input[placeholder=\"Filter\"]",
+     "Group Policy Object Changes"
+    ]
+   },
+   {
+    "click": "Group Policy Object Changes (Group Policy)"
+   },
+   {
+    "click": "Generate report"
+   },
+   {
+    "wait": 2500
+   }
+  ]
+ },
+ {
+  "out": "screens-raw/user-mod.png",
+  "path": "/auditor/reports",
+  "w": 1200,
+  "h": 900,
+  "scale": 2,
+  "steps": [
+   {
+    "type": [
+     "input[placeholder=\"Filter\"]",
+     "User Modifications"
+    ]
+   },
+   {
+    "click": "User Modifications (Active Directory)"
+   },
+   {
+    "click": "Generate report"
+   },
+   {
+    "wait": 2500
+   }
+  ]
+ },
+ {
+  "out": "screens-raw/perm-obj.png",
+  "path": "/trust",
+  "w": 1200,
+  "h": 900,
+  "scale": 2,
+  "steps": [
+   {
+    "type": [
+     "input[placeholder=\"Filter\"]",
+     "Permissions By Object"
+    ]
+   },
+   {
+    "click": "Permissions By Object (Current Permission Analysis)"
+   },
+   {
+    "click": "Generate report"
+   },
+   {
+    "wait": 2500
+   }
+  ]
+ },
+ {
+  "out": "screens-raw/export.png",
+  "path": "/auditor/reports",
+  "w": 1200,
+  "h": 900,
+  "scale": 2,
+  "steps": [
+   {
+    "type": [
+     "input[placeholder=\"Filter\"]",
+     "Files and Folders Renamed"
+    ]
+   },
+   {
+    "click": "Files and Folders Renamed (File Server)"
+   },
+   {
+    "click": "Generate report"
+   },
+   {
+    "wait": 2500
+   },
+   {
+    "click": "Export"
+   },
+   {
+    "wait": 800
+   }
+  ]
+ },
+ {
+  "out": "screens-raw/ai.png",
+  "path": "/lepide-ai",
+  "w": 1200,
+  "h": 900,
+  "scale": 2
+ },
+ {
+  "out": "screens-raw/copilot.png",
+  "path": "/dashboards",
+  "w": 1200,
+  "h": 1010,
+  "scale": 2,
+  "steps": [
+   {
+    "click": "Copilot"
+   },
+   {
+    "wait": 2800
+   }
+  ]
+ },
+ {
+  "out": "screens-raw/groups.png",
+  "path": "/auditor/reports",
+  "w": 1200,
+  "h": 900,
+  "scale": 2,
+  "steps": [
+   {
+    "type": [
+     "input[placeholder=\"Filter\"]",
+     "All Object Changes"
+    ]
+   },
+   {
+    "click": "All Object Changes (Active Directory)"
+   },
+   {
+    "click": "Generate report"
+   },
+   {
+    "wait": 2500
+   },
+   {
+    "typeNth": [
+     2,
+     "Group"
+    ]
+   },
+   {
+    "wait": 800
+   }
+  ]
+ },
+ {
+  "out": "screens-raw/admin-groups.png",
+  "path": "/auditor/reports",
+  "w": 1200,
+  "h": 900,
+  "scale": 2,
+  "steps": [
+   {
+    "type": [
+     "input[placeholder=\"Filter\"]",
+     "All Object Changes"
+    ]
+   },
+   {
+    "click": "All Object Changes (Active Directory)"
+   },
+   {
+    "click": "Generate report"
+   },
+   {
+    "wait": 2500
+   },
+   {
+    "typeNth": [
+     1,
+     "Admin"
+    ]
+   },
+   {
+    "wait": 800
+   }
+  ]
+ }
+]

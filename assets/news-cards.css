@@ -1,0 +1,35 @@
+/* News page cards: cover bleeds into a tinted card body (tools/news_pitch.py, covers in tools/news_covers.py) */
+.np{--np-bg:#E4ECFF; --np-ink:#102447; --np-sub:#3C4F7A; --np-line:rgba(16,36,71,.18)}
+.np-mist{--np-bg:#E4ECFF}
+.np-peri{--np-bg:#C9D8FF; --np-sub:#2F4270}
+.np-lime{--np-bg:#D5F19E; --np-ink:#14320A; --np-sub:#3A5320; --np-line:rgba(20,50,10,.22)}
+.np-navy{--np-bg:#0E2470; --np-ink:#fff; --np-sub:#C3D2F5; --np-line:rgba(255,255,255,.35)}
+
+.ar-card.np{padding:0; border:0; border-radius:22px; overflow:hidden; background:var(--np-bg); color:var(--np-ink)}
+.ar-card.np:hover{border-color:transparent; box-shadow:0 26px 44px -28px rgba(16,36,71,.55)}
+.ar-card.np .ar-img{border-radius:0; aspect-ratio:16/10}
+.ar-card.np h3{color:var(--np-ink); margin:10px 20px 14px; font-size:1.18rem}
+.ar-card.np:hover h3{color:var(--np-ink)}
+.ar-card.np .ar-foot{border-top:0; padding:0 20px 20px}
+.ar-card.np .ar-meta{color:var(--np-sub); font:600 12.5px/1 var(--mono)}
+
+.np-row{display:flex; align-items:center; justify-content:space-between; gap:10px; margin:18px 20px 0}
+.ar-lead .np-row{margin:0 0 auto}
+.np-pill{display:inline-flex; align-items:center; padding:5px 11px; border:1px solid var(--np-line); border-radius:50px; font:700 11px/1 var(--mono); letter-spacing:.06em; text-transform:uppercase; color:var(--np-ink); white-space:nowrap}
+.np-date{font:600 12.5px/1 var(--mono); color:var(--np-sub); white-space:nowrap}
+
+.ar-lead.np{padding:0; border:0; overflow:hidden; background:var(--np-bg); gap:0; align-items:stretch; grid-template-columns:minmax(0,1fr) minmax(0,1.15fr); border-radius:28px}
+.ar-lead.np > div{display:flex; flex-direction:column; gap:14px; padding:clamp(22px,3vw,40px); min-height:clamp(280px,30vw,400px)}
+.ar-lead.np h2{margin:auto 0 0; color:var(--np-ink)}
+.ar-lead.np .ar-x{color:var(--np-sub); margin:0}
+.ar-lead.np .lib-rm{margin-top:4px}
+.ar-lead.np .ar-img{order:2; border-radius:0; aspect-ratio:auto; min-height:260px}
+.ar-lead.np:hover{box-shadow:0 30px 50px -32px rgba(16,36,71,.55)}
+
+.np-cov .ar-art .fl,.np-cov .ar-art .fl2{transform-box:fill-box}
+@media (max-width:760px){
+  .ar-lead.np{grid-template-columns:1fr}
+  .ar-lead.np .ar-img{order:0; aspect-ratio:2/1; min-height:0}
+  .ar-lead.np > div{min-height:0}
+  .ar-lead.np h2{margin-top:6px}
+}

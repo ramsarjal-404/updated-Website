@@ -1,0 +1,11 @@
+blog/10-warning-signs-your-active-directory-is-at-risk
+blog/5-fsmo-roles-active-directory
+blog/common-data-governance-mistakes
+blog/event-id-4771-kerberos-pre-authentication-failed
+blog/how-lack-of-ad-visibility-leads-to-compliance-failures
+blog/how-to-recover-from-a-ransomware-attack/ 
+blog/how-to-simplify-active-directory-reporting
+blog/nist-password-guidelines
+blog/seven-steps-to-better-active-directory-privileged-access-management
+blog/what-is-credential-stuffing-and-how-can-we-prevent-a-credential-stuffing-attack
+blog/what-is-database-security

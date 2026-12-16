@@ -1,0 +1,315 @@
+{
+ "areas": [
+  {
+   "id": "directories",
+   "title": "User directories",
+   "sub": "Where your identities and access are managed.",
+   "items": [
+    {
+     "name": "Windows Active Directory",
+     "href": "active-directory-auditing.html",
+     "desc": "Get complete visibility into Active Directory changes, states, and user behavior with our AD auditing tool.",
+     "tag": "On-premises",
+     "logo": "assets/logos/ad.svg",
+     "keys": [
+      "Everything you need to audit Active Directory",
+      "Complete audit trail for all events/changes",
+      "Flexible Active Directory auditing",
+      "Detailed account lockout analysis",
+      "Track and report on logon activities",
+      "Analyze effective and historic permissions",
+      "Rollback unwanted changes",
+      "Audit Group Policy events and changes",
+      "What we audit in Active Directory",
+      "Level up your Active Directory auditing game",
+      "Customizable, easy-to-use reports",
+      "Flexible deployment to suit your needs",
+      "Analyze and spot anomalies"
+     ]
+    },
+    {
+     "name": "Microsoft Entra ID",
+     "href": "entra-id-auditing.html",
+     "desc": "Get immediate understanding of the changes and logons in your Microsoft Entra ID (formerly Azure AD). Detect and respond to threats, investigate incidents, and ensure compliance, all from one simple Platform.",
+     "tag": "Cloud",
+     "logo": "assets/logos/entra-id.svg",
+     "keys": [
+      "Everything you need to audit Entra ID",
+      "Monitor Entra ID changes",
+      "Track Entra ID sign-ins",
+      "Better Entra ID reporting",
+      "Audit permission changes",
+      "Find what you need easily",
+      "Entra ID state reporting",
+      "What we audit in Entra ID (Azure AD)",
+      "How we help audit Entra ID changes",
+      "Granular monitoring of Entra ID changes",
+      "Detailed Entra ID reports",
+      "Customized / interactive search",
+      "Overcome the limitations of native Entra ID auditing",
+      "Pre-defined Entra ID state reports"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "productivity",
+   "title": "Productivity suites",
+   "sub": "Where people work, share and collaborate.",
+   "items": [
+    {
+     "name": "Exchange Online",
+     "href": "exchange-auditing.html",
+     "desc": "Our powerful Exchange auditing tool (for on-premises and online) gives you valuable insights into mailbox access, permissions changes, configuration changes and more. It helps maintain the integrity of your Exchange infrastructure.",
+     "tag": "Cloud",
+     "logo": "assets/logos/exchange.svg",
+     "keys": [
+      "Everything you need to audit Exchange",
+      "On-Premise and cloud Exchange auditing",
+      "Monitor non-owner mailbox access",
+      "Real time customizable alerts",
+      "Pre-defined reporting for security and compliance",
+      "Spot sensitive data sent over Exchange",
+      "Analyze permissions to mailboxes",
+      "What we audit in Exchange Server and Exchange Online",
+      "What changes we audit in Exchange",
+      "Monitor and Audit Exchange Changes",
+      "Granular Audit Reports for Exchange Changes",
+      "Reports on Exchange Security and Compliance",
+      "Exchange Server Health Monitoring"
+     ]
+    },
+    {
+     "name": "Microsoft 365",
+     "href": "microsoft-365-auditing.html",
+     "desc": "Get more visibility over how your users are accessing and interacting with your sensitive data with advanced Microsoft 365 auditing capabilities to prevent data breaches and meet compliance.",
+     "tag": "Cloud",
+     "logo": "assets/logos/365.svg",
+     "keys": [
+      "Everything you need to audit Microsoft 365",
+      "Track login activity and user behavior",
+      "Monitor data access",
+      "Audit Non-Owner mailbox activity",
+      "Analyze permission changes",
+      "Classify sensitive data",
+      "Pre-Defined threat models",
+      "Keep an eye on teams users",
+      "Compliance reporting",
+      "How Lepide helps Audit Microsoft 365 changes",
+      "The Lepide Guide for Microsoft 365 Copilot"
+     ]
+    },
+    {
+     "name": "Microsoft 365 Copilot",
+     "href": "microsoft-365-copilot-security.html",
+     "desc": "Reduce Microsoft 365 Copilot security risks. Monitor Copilot activity, detect high-risk prompts, and protect sensitive data with Lepide.",
+     "tag": "Cloud",
+     "logo": "assets/logos/ms-copilot.svg",
+     "keys": []
+    },
+    {
+     "name": "MS Teams",
+     "href": "monitor-microsoft-teams-user-activities.html",
+     "desc": "Audit who is accessing what data and monitor user activities in MS Teams to maintain security and get more visibility over your environment.",
+     "tag": "Cloud",
+     "logo": "assets/logos/ms-teams.png",
+     "keys": [
+      "How Lepide helps in the Microsoft Teams Auditing",
+      "Understand how your sensitive data Is being shared in Teams",
+      "Uncover how your employees are using Teams",
+      "See when data is shared externally"
+     ]
+    },
+    {
+     "name": "Google Workspace",
+     "href": "google-workspace-auditing.html",
+     "desc": "Use Lepide Auditor for Google Workspace to audit changes to files, folders, and permissions and provide insights into link sharing.",
+     "tag": "Cloud",
+     "logo": "assets/logos/google-workspace.png",
+     "keys": [
+      "How Lepide helps to audit Google Workspace",
+      "Track logins to Google Workspace",
+      "Track changes made to sensitive data",
+      "Track Administrative changes in Google Workspace"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "storage",
+   "title": "Storage platforms",
+   "sub": "Where your files, mail and records are kept.",
+   "items": [
+    {
+     "name": "Windows File Server",
+     "href": "file-server-auditing.html",
+     "desc": "The easiest, yet most comprehensive way to audit file server changes and data access, track interactions with data and detect threats.",
+     "tag": "On-premises",
+     "logo": "assets/logos/file-server.svg",
+     "keys": [
+      "Everything you need to audit Windows file servers",
+      "Audit file server changes and interactions",
+      "Complete file server permission analysis",
+      "Remediate excessive permissions",
+      "Understand your sensitive data",
+      "Spot data open to all users",
+      "Audit and monitor file copy events",
+      "What we audit in Windows file server",
+      "Level up your File Server auditing game",
+      "Customizable, easy-to-use reports",
+      "Flexible deployment to suit your needs",
+      "Analyze and spot anomalies",
+      "Our AI helper will be your best friend"
+     ]
+    },
+    {
+     "name": "NetApp",
+     "href": "netapp-filer-auditing.html",
+     "desc": "NetApp Filer auditing tool from Lepide provides comprehensive way of monitoring changes made to NetApp filer data and permissions.",
+     "tag": "On-premises",
+     "logo": "assets/logos/netapp.png",
+     "keys": [
+      "How we help audit NetApp Filer changes",
+      "Intuitive dashboard",
+      "Granular Reports",
+      "Real Time Alerting",
+      "Audit Both 7-Mode and Cluster Mode Configurations",
+      "Make Compliance Reporting Easier",
+      "Give Context to Changes Made"
+     ]
+    },
+    {
+     "name": "Dell EMC PowerScale",
+     "href": "dell-powerscale-auditing.html",
+     "desc": "Audit file activity, permission changes, and sensitive data on Dell PowerScale with Lepide. Get real-time alerts and reports.",
+     "tag": "On-premises",
+     "logo": "assets/logos/dellpowerscale.png",
+     "keys": [
+      "Audit Dell PowerScale Changes",
+      "Compliance reports",
+      "Pre-Defined threat models",
+      "Classify sensitive data",
+      "Track permissions",
+      "Dell PowerScale Auditing with Lepide",
+      "Audit user behavior",
+      "Track permissions",
+      "Discover & classify"
+     ]
+    },
+    {
+     "name": "SharePoint",
+     "href": "sharepoint-auditing.html",
+     "desc": "The simplest and the most cost-effective means of auditing changes made to the content, configuration, and permissions of SharePoint Server and SharePoint Online.",
+     "tag": "On-premises and online",
+     "logo": "assets/logos/sharepoint.png",
+     "keys": [
+      "Everything you need to audit SharePoint",
+      "Insight into changes",
+      "Read access auditing",
+      "Pre-defined reporting",
+      "Classify sensitive data",
+      "Analyze permission changes",
+      "What changes we audit in SharePoint",
+      "The Lepide Guide for Microsoft 365 Copilot"
+     ]
+    },
+    {
+     "name": "Exchange Server",
+     "href": "exchange-auditing.html",
+     "desc": "Our powerful Exchange auditing tool (for on-premises and online) gives you valuable insights into mailbox access, permissions changes, configuration changes and more. It helps maintain the integrity of your Exchange infrastructure.",
+     "tag": "On-premises",
+     "logo": "assets/logos/exchange.svg",
+     "keys": [
+      "Everything you need to audit Exchange",
+      "On-Premise and cloud Exchange auditing",
+      "Monitor non-owner mailbox access",
+      "Real time customizable alerts",
+      "Pre-defined reporting for security and compliance",
+      "Spot sensitive data sent over Exchange",
+      "Analyze permissions to mailboxes",
+      "What we audit in Exchange Server and Exchange Online",
+      "What changes we audit in Exchange",
+      "Monitor and Audit Exchange Changes",
+      "Granular Audit Reports for Exchange Changes",
+      "Reports on Exchange Security and Compliance",
+      "Exchange Server Health Monitoring"
+     ]
+    },
+    {
+     "name": "SQL Server",
+     "href": "sql-server-auditing.html",
+     "desc": "The simplest, most cost-effective means of auditing changes and permissions across your SQL Servers",
+     "tag": "On-premises",
+     "logo": "assets/logos/sql.svg",
+     "keys": [
+      "Everything you need to audit SQL Server",
+      "SQL Server change auditing",
+      "Pre-defined reporting",
+      "Filter, search and sort",
+      "Audit permission changes",
+      "What we audit in SQL Server",
+      "How Lepide helps audit SQL Server changes",
+      "Monitor SQL Server with an Intuitive Dashboard",
+      "Easily Meet Compliance Demands",
+      "Granular Audit Reports for SQL Server Changes",
+      "Real Time Alerts for Critical SQL Server Changes"
+     ]
+    },
+    {
+     "name": "Dropbox",
+     "href": "dropbox-auditing.html",
+     "desc": "Use Lepide Dropbox Auditor to audit changes to files, folders and permissions and provides insights of link sharing.",
+     "tag": "Cloud",
+     "logo": "assets/logos/dropbox.png",
+     "keys": [
+      "Classify densitive data in Dropbox",
+      "Insights into link sharing",
+      "Get a complete audit trail",
+      "How we help to Audit Dropbox changes",
+      "Classify sensitive data by compliance",
+      "Track changes to files and folders",
+      "Get insights into Dropbox link sharing"
+     ]
+    },
+    {
+     "name": "Amazon S3",
+     "href": "aws-s3-auditing.html",
+     "desc": "Audit changes to AWS S3 Buckets with Lepide Amazon S3 Auditor, including changes to the data and configurations. Monitor Access Control Lists surrounding Amazon S3 data to prevent privilege abuse.",
+     "tag": "Cloud",
+     "logo": "assets/logos/aws3.png",
+     "keys": [
+      "How we help to audit Amazon S3 changes",
+      "Report on AWS S3 Open Buckets",
+      "Who’s accessing critical data within the Buckets?",
+      "Who’s making configuration changes"
+     ]
+    },
+    {
+     "name": "Nasuni",
+     "href": "nasuni-auditing.html",
+     "desc": "The Nasuni Auditing Solution provides enhanced visibility into data held within the Nasuni file server environments with detailed auditing and reporting.",
+     "tag": "Cloud file storage",
+     "logo": "assets/logos/nasuni1.png",
+     "keys": [
+      "Everything you need to audit Nasuni",
+      "Nasuni security and compliance",
+      "Incident investigations made simple",
+      "Nasuni Auditing with Lepide"
+     ]
+    },
+    {
+     "name": "Nutanix",
+     "href": "nutanix-auditing.html",
+     "desc": "Lepide’s Nutanix file auditing solution delivers greater visibility into file activity within Nutanix file server environments with detailed file auditing and monitoring.",
+     "tag": "Hybrid cloud",
+     "logo": "assets/logos/nutanix.png",
+     "keys": [
+      "Lepide Auditor for Nutanix file storage",
+      "Comprehensive Nutanix auditing and reporting",
+      "Track Nutanix permission changes"
+     ]
+    }
+   ]
+  }
+ ]
+}

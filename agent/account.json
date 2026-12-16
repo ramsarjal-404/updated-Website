@@ -1,0 +1,35 @@
+{
+  "_note": "Account-level settings re-applied on every update, so a new ElevenLabs account ends up identical. allowed_domains: the only sites the widget may run on (add the live domain when the site goes live). llm: the AI model that writes the assistant's replies (ElevenLabs model id); chosen for reliable use of page actions.",
+  "agent_name": "Lepide website assistant",
+  "allowed_domains": [
+    "localhost",
+    "www.lepide.com",
+    "lepide-website-84ys.vercel.app"
+  ],
+  "llm": "gpt-6-luna",
+  "voice_id": "3svOJAOhuPHXwQC2H5eq",
+  "_voice_note": "voice_id + voice: how the assistant sounds (Brady J, V4 Turbo, expressive mode with audio tags, copied from the dashboard 2026-11-29). model is the ElevenLabs model id; blank means 'find the model called model_name'. Apply with tools/elevenlabs_voice.py (voice only, quick) or the full sync.",
+  "voice": {
+    "name": "Brady J - Friendly, Casual, Warm",
+    "model": "eleven_v4_turbo",
+    "model_name": "V4 Turbo",
+    "expressive_mode": true,
+    "suggested_audio_tags": [
+      "Chuckles",
+      "Empathetically",
+      "Warmly",
+      "Laughing",
+      "Confidently",
+      "Excitedly",
+      "Sighs",
+      "Seriously",
+      "Patiently",
+      "Enthusiastically"
+    ],
+    "stability": 0.5,
+    "similarity_boost": 0.75,
+    "audio_tag_fields": [
+      "tag"
+    ]
+  }
+}

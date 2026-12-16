@@ -1,0 +1,583 @@
+/* The site menu, on every page: one floating bar whose single panel reshapes to fit each menu.
+   The bar adapts to the light or dark section under it. At 1120px and below it becomes a full-height drawer. */
+.logo{display:inline-flex; align-items:center; text-decoration:none; color:#2E98D4; flex:none; line-height:0}
+.logo svg{height:26px; width:auto; flex:none; overflow:visible}   /* the artwork reaches the very edge of its viewBox; let anti-aliased edges show instead of being shaved off */
+.nv{--nv-out:cubic-bezier(.16,1,.3,1); --nv-std:cubic-bezier(.2,0,0,1); --nv-ink:#102447; --nv-muted:#627188; --nv-fg:#334155; --nv-blue:#1C4599; --nv-tint:#EEF5FC; --nv-soft:#F8FAFC; --nv-line:rgba(28,69,153,.14); --nv-line2:rgba(28,69,153,.3);
+  position:fixed; z-index:40; top:calc(14px + env(safe-area-inset-top,0px)); left:0; right:0; width:min(calc(100% - 32px),1240px); margin-inline:auto; font-family:var(--font)}
+/* the blur sits on a pseudo-element: a backdrop-filter on the bar itself would trap the fixed mobile drawer inside it */
+.nv-bar{position:relative; display:flex; align-items:center; gap:14px; height:58px; padding:0 10px 0 20px; color:var(--nv-ink); transition:color 350ms var(--nv-std)}
+.nv-bar::before{content:""; position:absolute; inset:0; z-index:-1; border-radius:18px; background:rgba(255,255,255,.88); -webkit-backdrop-filter:blur(16px) saturate(150%); backdrop-filter:blur(16px) saturate(150%); box-shadow:0 0 0 1px rgba(28,69,153,.1),0 12px 30px -14px rgba(16,36,71,.28); transition:background 350ms var(--nv-std),box-shadow 350ms}
+.nv[data-t="d"] .nv-bar{color:#fff}
+.nv[data-t="d"] .nv-bar::before{background:rgba(16,46,114,.55); box-shadow:0 0 0 1px rgba(255,255,255,.12),0 16px 34px -16px rgba(0,0,0,.8)}
+html:not(.nv-open) .nv[data-t="l"] .nv-bar::before{background:rgba(255,255,255,.94); box-shadow:none}
+/* on light sections: a plain white backing with no outline or shadow, so it blends into the page but keeps text behind it out of the way; on the blue bands it keeps its glass panel */
+.nv .logo{color:#2E98D4; transition:color 350ms var(--nv-std)}
+.nv[data-t="d"] .logo{color:#fff}
+/* brand white logo on dark */
+.nv .logo svg{height:24px; width:auto}
+.nv-menu{flex:1; min-width:0}
+.nv-items{position:relative; display:flex; align-items:center; gap:2px; margin:0 0 0 10px; padding:0; list-style:none}
+.nv-ink{position:absolute; top:0; bottom:0; left:0; width:var(--iw,0); transform:translateX(var(--ix,0)); border-radius:11px; background:rgba(28,69,153,.1); opacity:0; pointer-events:none; transition:transform 340ms var(--nv-out),width 340ms var(--nv-out),opacity 180ms}
+.nv[data-t="d"] .nv-ink{background:rgba(255,255,255,.14)}
+.nv-items.on .nv-ink{opacity:1}
+.nv-it{position:relative; display:inline-flex; align-items:center; gap:6px; height:38px; padding:0 12px; border:0; border-radius:11px; background:none; color:inherit; font:600 14.5px/1 var(--font); text-decoration:none; white-space:nowrap; cursor:pointer}
+.nv-it svg{width:9px; height:9px; transition:transform 260ms var(--nv-out)}
+.nv-it[aria-expanded="true"] svg{transform:rotate(180deg)}
+.nv-cta{flex:none; display:inline-flex; align-items:center; height:38px; padding:0 17px; border-radius:50px; background:var(--nv-blue); color:#fff; font:700 14px/1 var(--font); text-decoration:none; white-space:nowrap; transition:background 350ms var(--nv-std),color 350ms var(--nv-std),transform 200ms var(--nv-std)}
+.nv-cta:hover{transform:translateY(-1px); background:#153675}
+.nv[data-t="d"] .nv-cta{background:#fff; color:var(--nv-blue)}
+.nv[data-t="d"] .nv-cta:hover{background:#EEF5FC}
+.nv-burger{display:none; flex:none; height:38px; padding:0 16px; margin-left:auto; border:1px solid currentColor; border-radius:50px; background:none; color:inherit; font:700 14px/1 var(--font); cursor:pointer}
+.nv :focus-visible{outline:2px solid #2E98D4; outline-offset:2px; border-radius:8px}
+/* the panel: one object that reshapes */
+.nv-panel{position:absolute; top:66px; left:0; width:var(--w,600px); height:var(--h,300px); transform:translate(var(--x,0),6px) scale(.985); transform-origin:var(--ox,20%) 0; border-radius:20px; background:#fff; overflow:hidden; opacity:0; visibility:hidden; box-shadow:0 0 0 1px rgba(28,69,153,.08),0 34px 70px -22px rgba(16,36,71,.45); transition:width 380ms var(--nv-out),height 380ms var(--nv-out),transform 380ms var(--nv-out),opacity 180ms,visibility 180ms}
+.nv-panel.open{opacity:1; visibility:visible; transform:translate(var(--x,0),0) scale(1); transition:width 380ms var(--nv-out),height 380ms var(--nv-out),transform 380ms var(--nv-out),opacity 180ms,visibility 0s}
+/* visible at once, so keyboard focus can move in */
+.nv-pg{position:absolute; top:0; left:0; width:max-content; padding:0; opacity:0; visibility:hidden; transform:translateX(var(--from,0)); transition:opacity 200ms,transform 380ms var(--nv-out),visibility 200ms}
+.nv-pg.on{opacity:1; visibility:visible; transform:none; transition:opacity 200ms,transform 380ms var(--nv-out),visibility 0s}
+/* panel anatomy: a white main area, an optional tinted rail or navy feature that runs to the panel's edge, an optional footer strip */
+.nv-pg h4{margin:0; font-size:11px; font-weight:700; letter-spacing:.13em; text-transform:uppercase; color:var(--nv-muted)}
+/* content settles in a beat after the panel */
+.nv-pg.on .nv-a{animation:nvRise 420ms var(--nv-out) backwards; animation-delay:calc(40ms + var(--n,0) * 22ms)}
+@keyframes nvRise{from{opacity:0; transform:translateY(7px)}}
+/* icon tiles fill with blue on hover, everywhere */
+/* products */
+/* use cases */
+/* free tools: cards */
+/* text links */
+.nv-tl{display:block; padding:5px 0; font-size:13.5px; font-weight:600; color:var(--nv-ink); text-decoration:none; white-space:nowrap; transition:color 150ms,transform 220ms var(--nv-out)}
+.nv-tl:hover,.nv-tl:focus-visible{color:var(--nv-blue); transform:translateX(3px)}
+/* chips */
+/* navy feature: next live session, customer quote */
+/* every dropdown: a white left side, and the dark blue gradient always on the right */
+/* coverage: Copilot leads, then an even two-column list of real logos */
+.nv-mcta{display:none}
+/* ---------- drawer ---------- */
+@media (max-width: 1120px){
+  .nv{width:calc(100% - 20px); top:calc(10px + env(safe-area-inset-top,0px))}
+  .nv-bar{height:54px; padding:0 8px 0 16px; justify-content:space-between}
+  .nv-burger{display:block}
+  .nv-cta,.nv-ink,.nv-panel{display:none}
+  .nv-menu{position:fixed; inset:calc(72px + env(safe-area-inset-top,0px)) 10px 10px; z-index:1; overflow-y:auto; overscroll-behavior:contain; padding:6px 16px 16px; border-radius:18px; background:#fff; color:var(--nv-ink); box-shadow:0 30px 70px -20px rgba(16,36,71,.5),0 0 0 1px rgba(28,69,153,.08); opacity:0; visibility:hidden; transform:translateY(-8px); transition:opacity 180ms,transform 320ms var(--nv-out),visibility 180ms}
+  html.nv-open .nv-menu{opacity:1; visibility:visible; transform:none}
+  html.nv-open,html.nv-open body{overflow:hidden}
+  html.nv-open .nv-bar{color:var(--nv-ink)}
+  html.nv-open .nv-bar::before{background:#fff}
+  .nv-items{display:block; margin:0}
+  .nv-items > li{border-bottom:1px solid var(--nv-line)}
+  .nv-it{width:100%; height:54px; padding:0 2px; justify-content:space-between; font-size:16px; border-radius:6px}
+  .nv-it svg{width:11px; height:11px}
+  .nv-li .nv-pg{position:static; display:none; width:auto; padding:2px 2px 18px; opacity:1; visibility:visible; transform:none}
+  .nv-li.is-open .nv-pg{display:block; animation:nvIn 300ms var(--nv-out)}
+  .nv-tl{white-space:normal}
+  .nv-mcta{display:block; padding-top:16px; border:0!important}
+  .nv-mcta a{display:flex; justify-content:center; align-items:center; height:46px; border-radius:50px; background:var(--nv-blue); color:#fff; font-weight:700; text-decoration:none}
+}
+@keyframes nvIn{from{opacity:0; transform:translateY(-6px)}}
+/* Lepide AI: a small orb in place of the atom icon, on a pale version of the console's AI card mesh */
+/* the design system's AiOrb (a WebGL shader from lepide-art.js); its canvas draws its own glow, so the box is larger than the ring */
+/* ---------- pill tray (desktop) ----------
+   Every item is its own pill in a soft tray, centred in the bar. The highlight is a Lepide-blue pill that slides to the item
+   under the pointer or the open menu, and that item's text turns white. On the blue bands the tray turns to glass. */
+@media (min-width: 1121px){
+  .nv-bar{gap:18px}
+  .nv-menu{display:flex; justify-content:center}
+  .nv-items{z-index:0; gap:4px; margin:0; padding:5px; border-radius:50px; background:#EEF2FA; box-shadow:inset 0 0 0 1px #E1E7F3; transition:background 350ms var(--nv-std),box-shadow 350ms}
+  .nv-items > li:not(.nv-ink){position:relative}
+  .nv-items > li:not(.nv-ink):not(.nv-mcta)::before{content:""; position:absolute; inset:0; z-index:0; border-radius:50px; background:#fff; box-shadow:0 0 0 1px rgba(28,69,153,.06),0 1px 2px rgba(16,36,71,.05); transition:background 350ms var(--nv-std),box-shadow 250ms}
+  .nv-items > li:not(.nv-ink):not(.nv-mcta):hover::before{box-shadow:0 0 0 1px rgba(28,69,153,.2),0 1px 2px rgba(16,36,71,.05)}
+  .nv-ink{top:5px; bottom:5px; left:5px; z-index:1; border-radius:50px; background:var(--nv-blue); box-shadow:0 6px 14px -8px rgba(28,69,153,.8); transition:transform 420ms var(--nv-out),width 420ms var(--nv-out),opacity 200ms}
+  .nv-ink{transform:translateX(calc(var(--ix,0px) - 5px))}
+  .nv-it{z-index:2; height:36px; padding:0 15px; border-radius:50px; font-size:14px; transition:color 250ms var(--nv-std)}
+  .nv-it.ink-on{color:#fff}
+/* on the blue bands: a glass tray, faint pills and a white highlight */
+  .nv[data-t="d"] .nv-items{background:rgba(255,255,255,.1); box-shadow:inset 0 0 0 1px rgba(255,255,255,.16)}
+  .nv[data-t="d"] .nv-items > li:not(.nv-ink):not(.nv-mcta)::before{background:rgba(255,255,255,.08); box-shadow:none}
+  .nv[data-t="d"] .nv-ink{background:#fff; box-shadow:0 6px 14px -8px rgba(0,0,0,.5)}
+  .nv[data-t="d"] .nv-it.ink-on{color:var(--nv-blue)}
+}
+/* ---------- pill tray menus ----------
+   A tinted first column, white columns after it, a solid Lepide-blue feature on the right, and on Platform an
+   "Evaluate Lepide" row of chips along the bottom. */
+.nv-panel{border-radius:24px}
+/* solid brand blue, like the site's bands */
+/* Platform: products | coverage | feature, then the evaluate chips */
+/* coverage column: wide enough for two even columns on one line each, every icon the same size, left edges lined up */
+/* ---------- feature cards: light "ice" cards set into the panel ----------
+   The blue blocks matched the blue hero behind the menu, so every feature (Platform overview, Free tools,
+   Industries and compliance, next live session, customer quote) is now a light card inset in its column. */
+/* a few red "risk" dots in the corner pattern */
+/* the call to action: blue text with a round arrow button */
+/* chips on the card */
+/* ---------- Free tools: the risk assessment card, in coral so it stands apart from the blue menu ----------
+   Warm against the site's cool blue, with a risk heat map of "your environment" (one hot cell pulsing and a
+   "High risk found" flag). Red is already Lepide's accent, so it stays on-brand. The whole card is one link. */
+@keyframes nvHot{50%{transform:scale(.8); opacity:.7}}
+/* the button: full width, solid coral */
+/* ---------- menu feature cards: white cards with an illustrated band (Platform, Use cases, Resources, Why Lepide) ----------
+   One calm system: white card, soft outline, a coloured picture across the top, and no pill button. The call to
+   action is a footer row whose short line grows into an arrow on hover. Free tools keeps its coral heat map. */
+.nv-art{position:relative; display:block; align-self:stretch; height:104px; flex:none; overflow:hidden}
+/* platform: a small product dashboard */
+/* use cases: industry icons */
+@keyframes nvBob{50%{transform:translateY(-5px)}}
+/* resources: a calendar tile next to a small live player */
+.nv-art-live{background:#FFF4D6}
+.nv-cal{position:absolute; left:16px; top:50%; width:62px; margin-top:-38px; border-radius:14px; overflow:hidden; background:#fff; text-align:center; box-shadow:0 12px 22px -12px rgba(140,90,0,.55)}
+.nv-cal small{display:block; padding:4px 0; background:#E5372F; color:#fff; font-size:10.5px; font-weight:800; letter-spacing:.14em; text-transform:uppercase}
+.nv-cal b{display:block; padding:3px 0 6px; font-size:28px; font-weight:800; line-height:1.1; color:#2E2106}
+@keyframes nvPulse{50%{opacity:.3}}
+@keyframes nvEq{0%,100%{height:25%} 50%{height:100%}}
+/* why Lepide: the customer, their company and the result */
+/* text colours on the white cards */
+/* ---------- the call to action, all five cards: a footer row, no pill ---------- */
+@media (max-width: 1120px){
+  .nv-art{height:100px}
+}
+/* ---------- Book a demo stays in the bar at every width ----------
+   Below 1120px it sits beside Menu instead of hiding, so the main conversion is one tap away on phones too,
+   and it stays put while the drawer is open (the drawer's own copy at the bottom is then redundant). */
+@media (max-width: 1120px){
+  .nv-cta{display:inline-flex; margin-left:auto; height:38px; padding:0 15px; font-size:13.5px}
+  .nv-burger{margin-left:8px}
+  .nv-mcta{display:none}
+  html.nv-open .nv[data-t="d"] .nv-cta{background:var(--nv-blue); color:#fff}
+}
+@media (max-width: 380px){
+  .nv-bar{gap:6px; padding:0 6px 0 12px}
+  .nv .logo{gap:0}
+  .nv .logo svg{height:21px; width:auto}
+  .nv-cta{height:36px; padding:0 11px; font-size:13px}
+  .nv-burger{height:36px; padding:0 11px; margin-left:6px; font-size:13px}
+}
+/* ---------- Support and Contact ----------
+   Plain links beside Book a demo on wide screens; a row at the top of the phone drawer, so people who already
+   have Lepide (or a question) don't have to dig through Why Lepide to reach us. */
+.nv-util,.nv-quick{display:none}
+@media (max-width: 1120px){
+  .nv-quick{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; padding:10px 0 6px}
+  .nv-quick a{display:flex; align-items:center; justify-content:center; gap:8px; height:46px; border:1px solid var(--nv-line2); border-radius:50px; color:var(--nv-ink); font:700 15px/1 var(--font); text-decoration:none; transition:background 150ms}
+  .nv-quick a:active,.nv-quick a:hover{background:var(--nv-tint)}
+  .nv-quick svg{width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
+}
+/* the drawer is visible (and so focusable) from the moment it opens; it still fades out on close */
+@media (max-width: 1120px){
+  html.nv-open .nv-menu{transition:opacity 180ms,transform 320ms var(--nv-out),visibility 0s}
+}
+/* ---------- search ----------
+   Desktop: a Search button beside Support and Contact (label from 1240px, icon only below), which opens a panel
+   under the bar (assets/site-search.js). Phones: a search field at the top of the drawer that goes to search.html. */
+.nv-search,.nv-sf{display:none}
+@media (min-width: 1121px){
+  .nv-search{display:inline-flex; flex:none; align-items:center; gap:7px; height:38px; padding:0 11px; margin-left:auto; border:0; border-radius:50px; background:none; color:inherit; font:600 14px/1 var(--font); cursor:pointer; transition:background 200ms var(--nv-std)}
+  .nv-search:hover,.nv-search[aria-expanded="true"]{background:rgba(28,69,153,.08)}
+  .nv-search:focus-visible{outline:2px solid var(--nv-blue); outline-offset:2px}
+  .nv-search svg{width:18px; height:18px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round}
+  .nv-menu{flex:1 1 auto}
+}
+@media (min-width: 1121px) and (max-width: 1239px){
+  .nv-search span{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap}
+}
+@media (max-width: 1120px){
+  .nv-sf{display:flex; align-items:center; gap:10px; height:48px; margin:10px 0 0; padding:0 16px; border:1px solid var(--nv-line2); border-radius:50px; background:var(--nv-soft)}
+  .nv-sf:focus-within{border-color:var(--nv-blue); box-shadow:0 0 0 3px rgba(28,69,153,.15)}
+  .nv-sf svg{flex:none; width:18px; height:18px; fill:none; stroke:var(--nv-muted); stroke-width:2.2; stroke-linecap:round}
+  .nv-sf input{flex:1; min-width:0; border:0; outline:0; background:none; font:600 16px var(--font); color:var(--nv-ink)}
+}
+/* the search panel */
+.ss{position:absolute; top:calc(100% + 10px); right:0; z-index:5; width:min(820px, calc(100vw - 32px)); padding:10px; border-radius:24px; background:#fff; color:var(--nv-ink);
+  box-shadow:0 30px 70px -20px rgba(16,36,71,.45),0 0 0 1px rgba(28,69,153,.08); animation:nvIn 260ms var(--nv-out)}
+.ss[hidden]{display:none}
+.ss-form{display:flex; align-items:center; gap:12px; height:60px; padding:0 10px 0 20px; border-radius:18px; background:var(--nv-soft); border:1px solid transparent}
+.ss-form:focus-within{border-color:var(--nv-blue); background:#fff; box-shadow:0 0 0 4px rgba(28,69,153,.10)}
+.ss-form svg{flex:none; width:20px; height:20px; fill:none; stroke:var(--nv-muted); stroke-width:2.2; stroke-linecap:round}
+.ss-form input{flex:1; min-width:0; border:0; outline:0; background:none; font:600 17px var(--font); color:var(--nv-ink)}
+.ss-form input::-webkit-search-cancel-button{display:none}
+.ss-form input:focus,.ss-form input:focus-visible{outline:none; box-shadow:none}
+/* the bar itself shows focus */
+.ss kbd{display:inline-grid; place-items:center; min-width:22px; height:22px; padding:0 6px; border-radius:6px; border:1px solid var(--nv-line2); border-bottom-width:2px; background:#fff; font:700 11px/1 var(--font); color:var(--nv-muted)}
+.ss-x{flex:none; display:grid; place-items:center; height:38px; padding:0 8px; border:0; border-radius:10px; background:none; cursor:pointer}
+.ss-x:hover kbd{border-color:var(--nv-blue); color:var(--nv-blue)}
+.ss-x kbd{height:26px; padding:0 9px; font-size:12px}
+.ss-x span{display:none}
+.ss-body{display:grid; grid-template-columns:minmax(0,1fr) 236px; gap:6px; margin-top:6px}
+.ss.is-q .ss-body{grid-template-columns:minmax(0,1fr)}
+.ss.is-q .ss-side{display:none}
+.ss-main{min-width:0}
+.ss-h{margin:12px 12px 6px; font-size:11.5px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--nv-muted)}
+.ss-list{list-style:none; margin:0; padding:0; max-height:min(56vh,500px); overflow-y:auto; overscroll-behavior:contain; scrollbar-width:thin}
+.ss-list a{display:grid; grid-template-columns:40px minmax(0,1fr) auto; align-items:center; column-gap:14px; padding:9px 12px; border-radius:14px; text-decoration:none; color:inherit; transition:background 120ms}
+.ss-list li[aria-selected="true"] a,.ss-list a:hover{background:var(--nv-tint)}
+.ss-list li[aria-selected="true"] a{box-shadow:inset 0 0 0 1px rgba(28,69,153,.18)}
+.ss .pi-ic{display:grid; place-items:center; width:40px; height:40px; border-radius:12px; background:#EEF5FC; color:var(--nv-blue)}
+.ss .pi-ic svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:1.9; stroke-linecap:round; stroke-linejoin:round}
+.ss-list li[aria-selected="true"] .pi-ic,.ss-list a:hover .pi-ic{background:var(--nv-blue); color:#fff}
+.ss-tx{display:flex; flex-direction:column; gap:2px; min-width:0}
+.ss-t{font-size:15px; font-weight:700; line-height:1.3; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.ss-d{font-size:13px; line-height:1.4; color:var(--nv-fg); overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.ss-k{justify-self:end; font-size:11.5px; font-weight:700; color:var(--nv-muted); white-space:nowrap}
+.ss-k time{font-weight:600}
+.ss-list mark{background:#FFE7A3; color:inherit; border-radius:3px; padding:0 1px}
+.ss-none{padding:16px 12px; font-size:14px; color:var(--nv-fg)}
+.ss-none a{color:var(--nv-blue); font-weight:700}
+.ss-side{padding:0 6px 6px 14px; border-left:1px solid var(--nv-line2)}
+.ss-try{display:flex; flex-wrap:wrap; gap:6px; padding:0 4px}
+.ss-try button{height:32px; padding:0 12px; border:1px solid var(--nv-line2); border-radius:50px; background:#fff; font:700 12.5px var(--font); color:var(--nv-ink); cursor:pointer; transition:border-color 120ms, color 120ms}
+.ss-try button:hover{border-color:var(--nv-blue); color:var(--nv-blue)}
+.ss-browse{display:flex; flex-direction:column; padding:0 0 2px}
+.ss-browse a{display:flex; align-items:center; gap:10px; padding:6px 8px; border-radius:10px; font-size:13.5px; font-weight:700; color:var(--nv-ink); text-decoration:none}
+.ss-browse a:hover{background:var(--nv-tint); color:var(--nv-blue)}
+.ss-browse .pi-ic{width:28px; height:28px; border-radius:8px}
+.ss-browse .pi-ic svg{width:15px; height:15px}
+.ss-foot{display:flex; align-items:center; justify-content:space-between; gap:12px; margin-top:8px; padding:10px 12px 4px; border-top:1px solid var(--nv-line2)}
+.ss-keys{display:flex; align-items:center; gap:5px; font-size:12px; font-weight:600; color:var(--nv-muted)}
+.ss-keys kbd + kbd{margin-left:-1px}
+.ss-keys kbd:not(:first-child){margin-left:8px}
+.ss-keys kbd:nth-child(2){margin-left:2px}
+.ss-all{display:inline-flex; align-items:center; gap:8px; margin-left:auto; height:38px; padding:0 16px; border-radius:50px; background:var(--nv-blue); font:700 13.5px var(--font); color:#fff; text-decoration:none}
+.ss-all:hover{background:var(--nv-ink)}
+.ss-all svg{width:16px; height:16px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
+.ss-all[hidden]{display:none}
+.ss-x:focus-visible,.ss-try button:focus-visible,.ss-browse a:focus-visible,.ss-all:focus-visible{outline:2px solid var(--nv-blue); outline-offset:2px}
+@media (max-width: 760px){
+  .ss-body{grid-template-columns:minmax(0,1fr)}
+  .ss-side{border-left:0; border-top:1px solid var(--nv-line2); padding:4px 4px 4px}
+  .ss-browse{display:grid; grid-template-columns:1fr 1fr}
+  .ss-keys{display:none}
+  .ss-k{display:none}
+  .ss-list a{grid-template-columns:40px minmax(0,1fr)}
+  .ss{max-height:calc(100dvh - 96px); overflow-y:auto; overscroll-behavior:contain}
+/* the whole panel scrolls inside the screen */
+  .ss-list{max-height:none; overflow:visible}
+  .ss-x kbd{display:none}
+  .ss-x span{display:inline-block; height:34px; line-height:32px; padding:0 14px; border:1px solid var(--nv-line2); border-radius:50px; background:#fff; font:700 13px var(--font); color:var(--nv-ink)}
+}
+/* ---------- Next live session card (Resources menu): a Lepide-blue broadcast panel ----------
+   The date is a ticket stub with a perforated edge, beside a glass video frame with a red LIVE badge,
+   a white play button and light-blue sound bars. Replaces the earlier cream, red and amber look. */
+.nv-art-live{background:radial-gradient(rgba(220,231,245,.16) 1px,transparent 1.3px) 0 0/14px 14px, linear-gradient(135deg,#1C4599 0%,#102E72 55%,#102447 100%)}
+.nv-art-live::after{content:""; position:absolute; right:-30px; top:-40px; width:150px; height:150px; border-radius:50%; background:radial-gradient(closest-side,rgba(46,152,212,.45),transparent); pointer-events:none}
+.nv-cal{left:16px; width:64px; margin-top:-38px; border-radius:12px; background:rgba(255,255,255,.08); box-shadow:inset 0 0 0 1px rgba(220,231,245,.3), 0 14px 24px -16px rgba(0,0,0,.7); overflow:visible}
+.nv-cal::after{content:""; position:absolute; right:-1px; top:10px; bottom:10px; border-right:2px dashed rgba(220,231,245,.35)}
+/* the stub's perforation */
+.nv-cal small{padding:7px 0 0; background:none; color:#A6D9F5; font:700 10.5px/1 var(--mono, ui-monospace, monospace); letter-spacing:.2em}
+.nv-cal b{padding:2px 0 8px; font-size:30px; color:#fff; letter-spacing:-.02em}
+/* no play button or sound bars: the frame just says it's live and online */
+/* just the date: a calendar page centred on the blue panel, no video frame */
+.nv-art-live .nv-cal{left:50%; top:50%; width:72px; margin:-38px 0 0 -36px; border-radius:12px; background:#fff; overflow:visible;
+  box-shadow:0 16px 28px -14px rgba(0,0,0,.65), 0 0 0 4px rgba(255,255,255,.12)}
+.nv-art-live .nv-cal::after{display:none}
+.nv-art-live .nv-cal::before{content:""; position:absolute; left:16px; right:16px; top:-5px; height:10px;   /* the two binder rings */
+  background:radial-gradient(circle at 5px 5px,#DCE7F5 3.5px,transparent 4px) left/10px 10px no-repeat, radial-gradient(circle at 5px 5px,#DCE7F5 3.5px,transparent 4px) right/10px 10px no-repeat; z-index:1}
+.nv-art-live .nv-cal small{padding:8px 0 5px; border-radius:12px 12px 0 0; background:#2E98D4; color:#fff; font:800 10.5px/1 var(--font); letter-spacing:.18em}
+.nv-art-live .nv-cal b{padding:4px 0 8px; font-size:32px; color:#102447}
+/* ---------- Platform menu: product list, hover preview, coverage logos (tools/nav_platform.py) ---------- */
+.nv-pmi{position:relative; display:flex; align-items:center; gap:12px; padding:8px 10px; border-radius:12px; text-decoration:none; color:var(--nv-ink); transition:background 150ms}
+.nv-pmi > i{flex:none; display:grid; place-items:center; width:36px; height:36px; border-radius:10px; background:#EEF5FC; color:var(--nv-blue); font-style:normal; transition:background 150ms, color 150ms}
+.nv-pmi > i svg{width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round}
+/* the orb canvas, scaled to this 36px tile and centred */
+.nv-pmi b{display:block; font-size:14.5px; font-weight:700; line-height:1.25}
+.nv-pmi small{display:block; font-size:12px; color:var(--nv-muted); line-height:1.3}
+.nv-pmi:hover{background:#F3F7FE}
+.nv-pmi.is-on{background:#EEF5FC}
+.nv-pmi.is-on > i:not(.nv-orb){background:var(--nv-blue); color:#fff}
+.nv-pmi.is-on::after{content:""; position:absolute; right:-16px; top:50%; width:9px; height:14px; margin-top:-7px; background:#1C4599; clip-path:polygon(0 0,100% 50%,0 100%)}
+/* points at the preview */
+.nv-pmi:focus-visible{outline:2px solid var(--nv-blue); outline-offset:-2px}
+/* the preview: a Lepide-blue panel with the product's real console view */
+.nv-pmp{position:relative; display:none; height:100%; padding:22px 22px 20px}
+.nv-pmp.is-on{display:block; animation:nvIn 260ms var(--nv-out)}
+.nv-pmp small{font-size:11px; font-weight:800; letter-spacing:.13em; text-transform:uppercase; color:#A6D9F5}
+.nv-pmp p{margin:0 0 12px; font-size:13.5px; line-height:1.55; color:#DCE7F5}
+.nv-pmp ul{list-style:none; margin:0 0 16px; padding:0; display:flex; flex-direction:column; gap:6px}
+.nv-pmp li a{display:flex; align-items:center; gap:8px; font-size:13.5px; font-weight:700; color:#fff; text-decoration:none}
+.nv-pmp li a:hover{text-decoration:underline; text-underline-offset:3px}
+.nv-pmp li svg{flex:none; width:18px; height:18px; padding:3px; box-sizing:border-box; border-radius:50%; background:rgba(166,217,245,.25); fill:none; stroke:#fff; stroke-width:3; stroke-linecap:round; stroke-linejoin:round}
+/* coverage: the darker side */
+/* every row the same height */
+/* evaluate bar: the two main actions */
+/* Lepide AI: no screenshot card, just a quiet ring of light */
+@media (max-width: 1120px){
+  .nv-pmi.is-on{background:none}
+  .nv-pmi.is-on::after{display:none}
+  .nv-pmi.is-on > i:not(.nv-orb){background:#EEF5FC; color:var(--nv-blue)}
+}
+/* ---------- pale blue bar (Dec 2026): the whole bar sits on Lepide's pale blue, items are plain text on it ---------- */
+html:not(.nv-open) .nv[data-t="l"] .nv-bar::before,.nv-bar::before{background:#E3EEFB; box-shadow:none}
+@media (min-width: 1121px){
+  .nv-items{padding:0; background:none; box-shadow:none}
+  .nv-items > li:not(.nv-ink):not(.nv-mcta)::before{display:none}
+  .nv-ink{top:0; bottom:0; left:0; transform:translateX(var(--ix,0px))}
+  .nv-it{color:var(--nv-blue); font-weight:700}
+}
+/* Book a demo in the bar: white with Lepide-blue text on the pale blue bar */
+.nv-cta,html:not(.nv-open) .nv[data-t="l"] .nv-cta{background:#fff; color:var(--nv-blue); box-shadow:0 0 0 1px rgba(28,69,153,.18)}
+.nv-cta:hover,html:not(.nv-open) .nv[data-t="l"] .nv-cta:hover{background:#fff; color:#153675; box-shadow:0 0 0 1.5px var(--nv-blue)}
+/* ---------- header menu (tools/nav_minimal.py): the review deck's menu, two plain columns per panel ---------- */
+.nvm{padding:22px 26px 18px}
+.nvm-cols{display:flex; gap:34px}
+.nvm-col{min-width:196px}
+.nvm-col h4{margin:0 0 8px}
+.nvm-a{display:block; margin:0 -10px; padding:7px 10px; border-radius:10px; color:var(--nv-ink); text-decoration:none; font-size:14px; line-height:1.35; transition:background 160ms,color 160ms}
+.nvm-a b{font-weight:600}
+.nvm-a small{display:block; margin-top:1px; font-size:12.5px; color:var(--nv-muted)}
+.nvm-a:hover,.nvm-a:focus-visible{background:var(--nv-tint); color:var(--nv-blue)}
+.nvm-a[aria-current="page"]{color:var(--nv-blue)}
+.nvm-a[aria-current="page"] b::after{content:""; display:inline-block; width:6px; height:6px; margin-left:7px; border-radius:50%; background:#2E98D4; vertical-align:middle}
+.nvm-more{display:inline-block; margin-top:8px; font-size:13.5px; font-weight:700; color:var(--nv-blue); text-decoration:none}
+.nvm-ft{display:flex; gap:22px; margin-top:16px; padding-top:12px; border-top:1px solid var(--nv-line)}
+.nvm-ft a{font-size:13.5px; font-weight:700; color:var(--nv-blue); text-decoration:none}
+.nvm-more span,.nvm-ft a span{display:inline-block; transition:transform 200ms var(--nv-out)}
+.nvm-more:hover span,.nvm-ft a:hover span{transform:translateX(3px)}
+/* the small row above the bar: Search, Customer Portal | Support | Contact Us. It folds away once the page scrolls. */
+/* it sits above the blue bar, straight on the page */
+.nv-top{position:relative; display:flex; justify-content:flex-end; align-items:center; gap:14px; height:32px; margin-bottom:6px; padding:0 22px; font-size:12.5px; transition:height 300ms var(--nv-out),margin 300ms var(--nv-out),opacity 200ms}
+/* no backing: its text follows the section behind it, dark on light sections and white on dark ones (nv.js sets .nv-top-d) */
+.nv-top .nv-search,.nv-tl a{transition:color 250ms}
+.nv.nv-top-d .nv-top .nv-search,.nv.nv-top-d .nv-tl a{color:#fff}
+.nv.nv-top-d .nv-tl a + a::before{color:rgba(255,255,255,.5)}
+.nv.nv-top-d .nv-tl a:hover,.nv.nv-top-d .nv-tl a[aria-current="page"]{color:#BFE0F7}
+.nv-top .nv-search{height:24px; padding:0 4px; gap:5px; font-size:12.5px; font-weight:600}
+.nv-top .nv-search svg{width:13px; height:13px}
+.nv-tl{display:flex; align-items:center}
+.nv-tl a{color:var(--nv-ink); text-decoration:none; font-weight:600; padding:2px 0}
+.nv-tl a + a::before{content:"|"; margin:0 10px; color:#9AA8BF; font-weight:400}
+.nv-tl a:hover,.nv-tl a[aria-current="page"]{color:var(--nv-blue)}
+.nv{top:env(safe-area-inset-top,0px); transition:top 300ms var(--nv-out)}
+html.nv-scrolled .nv{top:calc(14px + env(safe-area-inset-top,0px))}
+html.nv-scrolled .nv-top{height:0; margin-bottom:0; opacity:0; pointer-events:none}
+html.nv-scrolled .nv-top *{visibility:hidden}
+.nv-panel{top:calc(66px + var(--nv-toph,38px))}
+html.nv-scrolled .nv-panel{--nv-toph:0px}
+@media (min-width: 1121px){
+  .nv-it svg{display:none}
+/* the deck's bar has no arrows; the phone drawer keeps them */
+  .nv-menu{justify-content:flex-start; margin-left:26px}
+  .nv-it{padding:0 14px}
+}
+@media (max-width: 1120px){
+  .nv-quick a:nth-child(3){grid-column:1 / -1}
+  .nv-top{display:none}
+  .nv{top:calc(10px + env(safe-area-inset-top,0px))}
+  .nvm{padding:2px 0 6px}
+  .nvm-cols{flex-direction:column; gap:16px}
+  .nvm-a{margin:0; padding:8px 10px}
+  .nvm-more{margin-left:10px}
+  .nvm-ft{flex-direction:column; gap:10px; padding:12px 10px 0}
+}
+/* ---------- menu button on phones and tablets: a round Lepide-blue button with two lines that turn into a cross ----------
+   The word "Menu" stays in the button for screen readers; only the icon shows. */
+@media (max-width: 1120px){
+  .nv-burger{position:relative; width:40px; height:40px; padding:0; margin-left:8px; border:0; border-radius:50%; background:var(--nv-blue); color:#fff; font-size:0; box-shadow:0 6px 14px -6px rgba(28,69,153,.6); -webkit-tap-highlight-color:transparent; transition:background 200ms,transform 160ms var(--nv-std),box-shadow 200ms}
+  .nv-burger::before,.nv-burger::after{content:""; position:absolute; left:12px; width:16px; height:2px; border-radius:2px; background:#fff; transition:top 260ms var(--nv-out),transform 260ms var(--nv-out),width 260ms var(--nv-out)}
+  .nv-burger::before{top:15px}
+  .nv-burger::after{top:23px; width:11px}
+  .nv-burger:hover{background:#153675}
+  .nv-burger:active{transform:scale(.94)}
+  .nv-burger:focus-visible{outline:2px solid var(--nv-blue); outline-offset:3px}
+  .nv-burger[aria-expanded="true"]::before,.nv-burger[aria-expanded="true"]::after{top:19px; width:16px}
+  .nv-burger[aria-expanded="true"]::before{transform:rotate(45deg)}
+  .nv-burger[aria-expanded="true"]::after{transform:rotate(-45deg)}
+}
+@media (max-width: 380px){
+  .nv-burger{width:38px; height:38px; margin-left:6px}
+  .nv-burger::before,.nv-burger::after{left:11px}
+  .nv-burger::before{top:14px}
+  .nv-burger::after{top:22px}
+  .nv-burger[aria-expanded="true"]::before,.nv-burger[aria-expanded="true"]::after{top:18px}
+}
+@media (prefers-reduced-motion: reduce){ .nv-burger,.nv-burger::before,.nv-burger::after{transition:none} }
+
+/* ---------- phone polish: no iPhone zoom on form fields, bigger tap areas, nothing under 12px ---------- */
+@media (max-width:760px){
+  input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=submit]):not([type=button]), select, textarea{font-size:16px !important}
+  /* taller hit areas; padding and matching negative margin leave the layout where it was */
+  .nv-bar .logo, .ft-brand .logo{padding-block:12px; margin-block:-12px}
+  .arrow-link, .kb-all, .lib-crumb a, .ft-vitals a{padding-block:10px; margin-block:-10px}
+  .pl-link{padding-block:9px 11px; margin-block:-9px}
+  .lib-new, .lib-tt, .pi-tp, .pi-meta time, .pi-meta span, .cs-top b, .cs-pdf, .cs-rk, .in-case small, .wl-card small, .site-footer small, .site-footer h3, .site-footer h4{font-size:12px}
+}
+
+/* ---------- review menu (tools/nav_review.py): Platform with three products, Solutions and Resources in columns, blue bands ---------- */
+.nvx{--nvx-band:linear-gradient(100deg,#163a86,#1C4599 55%,#2350B0)}
+.nvx-in{padding:24px 28px 22px}
+.nvx h4{margin:0 0 10px; font-size:14px; font-weight:700; letter-spacing:0; text-transform:none; color:var(--nv-blue)}
+.nvx-cols{display:flex; gap:0}
+.nvx-col{min-width:180px; padding:0 26px; border-left:1px dashed var(--nv-line2)}
+.nvx-col:first-child{padding-left:0; border-left:0}
+.nvx-col:last-child{padding-right:0}
+.nvx-a{display:block; margin:0 -10px; padding:6px 10px; border-radius:9px; color:var(--nv-ink); text-decoration:none; font-size:13.5px; line-height:1.35; transition:background 160ms,color 160ms}
+.nvx-a:hover,.nvx-a:focus-visible{background:var(--nv-tint); color:var(--nv-blue)}
+.nvx-a[aria-current="page"]{color:var(--nv-blue); font-weight:600}
+.nvx-more{display:inline-block; margin-top:8px; font-size:13px; font-weight:700; color:var(--nv-blue); text-decoration:none}
+.nvx-more span{display:inline-block; transition:transform 200ms var(--nv-out)}
+.nvx-more:hover span,a:hover > .nvx-more span{transform:translateX(3px)}
+/* the blue band at the foot */
+.nvx-band{display:flex; align-items:center; gap:14px 18px; flex-wrap:wrap; padding:16px 28px; background:var(--nvx-band); color:#fff}
+.nvx-bl{flex:none; min-width:104px; font-size:13.5px; font-weight:700}
+.nvx-bp{display:flex; flex-wrap:wrap; gap:8px}
+.nvx-pill{display:inline-flex; align-items:center; height:30px; padding:0 15px; border-radius:50px; border:1px solid rgba(255,255,255,.45); color:#fff; font-size:12.5px; font-weight:600; text-decoration:none; transition:background 160ms,border-color 160ms}
+.nvx-pill:hover,.nvx-pill:focus-visible,.nvx-pill[aria-current="page"]{background:rgba(255,255,255,.16); border-color:#fff}
+.nvx-bact{display:flex; gap:8px; margin-left:auto}
+.nvx-btn{display:inline-flex; align-items:center; height:34px; padding:0 17px; border-radius:50px; background:#fff; color:var(--nv-blue); font-size:13px; font-weight:700; text-decoration:none; transition:transform 200ms var(--nv-out),background 160ms}
+.nvx-btn:hover{transform:translateY(-1px)}
+.nvx-btn-o{background:transparent; color:#fff; border:1px solid rgba(255,255,255,.6)}
+.nvx-btn-o:hover{background:rgba(255,255,255,.14)}
+.nvx-band2{display:block; padding:6px 28px}
+.nvx-brow{display:flex; align-items:center; gap:14px; padding:10px 0}
+.nvx-brow + .nvx-brow{border-top:1px dashed rgba(255,255,255,.28)}
+/* Platform: products first, components quieter inside the platform card */
+.nvx-plat{width:820px}
+.nvx-prods{display:grid; grid-template-columns:1.25fr 1fr; gap:0}
+.nvx-main{padding-right:24px; border-right:1px dashed var(--nv-line2)}
+.nvx-side{display:grid; align-content:start; padding-left:24px}
+.nvx-side .nvx-prod + .nvx-prod{border-top:1px dashed var(--nv-line2)}
+.nvx-prod{position:relative; display:grid; grid-template-columns:40px 1fr; gap:4px 14px; padding:14px 40px 14px 12px; margin:0 -12px; border-radius:14px; color:var(--nv-ink); text-decoration:none; transition:background 160ms}
+.nvx-side .nvx-prod{margin:0 -12px 0 -12px}
+.nvx-prod:hover,.nvx-prod:focus-visible{background:var(--nv-tint)}
+.nvx-ic{display:grid; place-items:center; width:40px; height:40px; border-radius:11px; background:#E8F0FB; color:var(--nv-blue)}
+.nvx-ic svg{width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round}
+.nvx-hero .nvx-ic{background:var(--nv-blue); color:#fff}
+.nvx-pt b{display:block; font-size:15px; font-weight:700; line-height:1.3}
+.nvx-hero .nvx-pt b{font-size:16.5px}
+.nvx-d{display:block; margin-top:4px; font-size:13px; line-height:1.5; color:var(--nv-muted)}
+.nvx-prod .nvx-arc{position:absolute; top:16px; right:10px}
+.nvx-arc{display:grid; place-items:center; width:24px; height:24px; border-radius:50%; border:1px solid var(--nv-line2); color:var(--nv-blue); transition:background 200ms,color 200ms,border-color 200ms}
+.nvx-arc svg{width:12px; height:12px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
+.nvx-prod:hover .nvx-arc,.nvx-prod:focus-visible .nvx-arc{background:var(--nv-blue); border-color:var(--nv-blue); color:#fff}
+.nvx-comps{margin-top:8px; padding:12px 14px 10px; border-radius:14px; background:var(--nv-soft); box-shadow:inset 0 0 0 1px var(--nv-line)}
+.nvx-cl{display:block; margin-bottom:6px; font-size:11.5px; font-weight:600; color:var(--nv-muted)}
+.nvx-cg{display:grid; grid-template-columns:1fr 1fr; gap:0 12px}
+.nvx-comp{display:block; margin:0 -8px; padding:6px 8px; border-radius:9px; color:var(--nv-ink); text-decoration:none; transition:background 160ms,color 160ms}
+.nvx-comp b{display:block; font-size:13px; font-weight:600}
+.nvx-comp small{display:block; font-size:12px; color:var(--nv-muted)}
+.nvx-comp:hover,.nvx-comp:focus-visible{background:#fff; color:var(--nv-blue); box-shadow:0 0 0 1px var(--nv-line)}
+.nvx-comp[aria-current="page"],.nvx-prod[aria-current="page"] b{color:var(--nv-blue)}
+/* Why Lepide: a list and the customer stories card */
+.nvx-split{display:flex; gap:28px; align-items:stretch}
+.nvx-split .nvx-cols{padding-right:28px; border-right:1px dashed var(--nv-line2)}
+.nvx-story{display:flex; flex-direction:column; width:260px; padding:16px 18px; border-radius:16px; background:var(--nv-tint); color:var(--nv-ink); text-decoration:none; transition:box-shadow 200ms}
+.nvx-story:hover,.nvx-story:focus-visible{box-shadow:0 0 0 1px var(--nv-line2),0 12px 26px -14px rgba(16,36,71,.35)}
+.nvx-faces{display:flex; margin-bottom:12px}
+.nvx-faces img{width:40px; height:40px; border-radius:50%; object-fit:cover; border:2px solid #fff}
+.nvx-faces img + img{margin-left:-10px}
+.nvx-story b{font-size:15px; font-weight:700; color:var(--nv-blue)}
+.nvx-story .nvx-more{margin-top:auto; padding-top:10px}
+@media (max-width: 1120px){
+  .nvx,.nvx-plat{width:auto}
+  .nvx-in{padding:4px 0 8px}
+  .nvx-cols,.nvx-prods,.nvx-split{display:flex; flex-direction:column; gap:16px}
+  .nvx-col{padding:0; border:0}
+  .nvx-main{padding:0; border:0}
+  .nvx-side{padding:0}
+  .nvx-prod,.nvx-side .nvx-prod{margin:0}
+  .nvx-split .nvx-cols{padding:0; border:0}
+  .nvx-story{width:auto}
+  .nvx-band{border-radius:14px; padding:14px 16px}
+  .nvx-band2{padding:4px 16px}
+  .nvx-brow{flex-direction:column; align-items:flex-start; gap:8px}
+  .nvx-bact{margin-left:0}
+}
+/* ---------- Book a demo in the bar: white pill with a smooth blue gradient stroke that turns clockwise every 3s.
+   Only the 1.5px border moves; the fill and text stay still. A gradient square spins behind the pill (a transform, so it
+   runs on the graphics card and never stutters while the page is busy), the pill clips it, and the fill covers all but
+   the 1.5px edge. ---------- */
+@keyframes nv-comet{to{transform:rotate(1turn)}}
+.nv-cta,html:not(.nv-open) .nv[data-t="l"] .nv-cta,.nv[data-t="d"] .nv-cta{position:relative; isolation:isolate; gap:8px; height:auto; padding:11px 19px; border-radius:30px; overflow:hidden;
+  background:#fff; color:#252832; font-weight:500; font-size:14px; line-height:16px; box-shadow:none; transform:none}
+.nv-cta,html:not(.nv-open) .nv[data-t="l"] .nv-cta,.nv[data-t="d"] .nv-cta{transition:background-color .25s ease, color .25s ease}
+.nv-cta:hover,html:not(.nv-open) .nv[data-t="l"] .nv-cta:hover,.nv[data-t="d"] .nv-cta:hover,
+.nv-cta:focus-visible,html:not(.nv-open) .nv[data-t="l"] .nv-cta:focus-visible{background:var(--nv-blue); color:#fff; box-shadow:none; transform:none}
+.nv-cta::before{content:""; position:absolute; left:50%; top:50%; z-index:-2; width:calc(100% + 48px); aspect-ratio:1; translate:-50% -50%; pointer-events:none;
+  background:conic-gradient(#2563EB, #3B82F6 20%, #67E8F9 45%, #A5F3FC 55%, #3B82F6 80%, #2563EB);
+  will-change:transform; animation:nv-comet 3s linear infinite}
+.nv-cta::after{content:""; position:absolute; inset:1.5px; z-index:-1; border-radius:inherit; background:inherit; pointer-events:none}
+@media (max-width:1120px){ .nv-cta,html:not(.nv-open) .nv[data-t="l"] .nv-cta,.nv[data-t="d"] .nv-cta{padding:10px 15px; font-size:13.5px} }
+@media (max-width:420px){ .nv-cta,html:not(.nv-open) .nv[data-t="l"] .nv-cta,.nv[data-t="d"] .nv-cta{padding:9px 12px; font-size:13px; gap:6px} }
+/* on hover the pill widens and a round white arrow slides in at its right end (only where a mouse can hover) */
+.nv-cta,html:not(.nv-open) .nv[data-t="l"] .nv-cta,.nv[data-t="d"] .nv-cta{transition:background-color .25s ease, color .25s ease, padding .35s cubic-bezier(.2,0,0,1)}
+.nv-cta-ar{position:absolute; right:5px; top:50%; width:28px; height:28px; margin-top:-14px; border-radius:50%; background:#fff; color:var(--nv-blue);
+  display:grid; place-items:center; opacity:0; transform:translateX(12px) scale(.4); pointer-events:none; transition:transform .35s cubic-bezier(.2,0,0,1), opacity .2s ease}
+.nv-cta-ar svg{width:14px; height:14px}
+@media (hover:hover) and (min-width:1121px){
+  .nv-cta:hover,html:not(.nv-open) .nv[data-t="l"] .nv-cta:hover,.nv[data-t="d"] .nv-cta:hover{padding-right:44px}
+  .nv-cta:hover .nv-cta-ar{opacity:1; transform:none}
+}
+@media (prefers-reduced-motion:reduce){ .nv-cta::before{animation:none} .nv-cta,.nv-cta-ar{transition:none!important} }
+
+/* ---------- announcement bar above the header: the next live session on a ticket whose Register stub tears off (assets/nav.js) ---------- */
+.ab{position:relative; z-index:41; display:flex; align-items:center; justify-content:center; height:76px; padding:9px 56px; background:transparent; color:#14213D; font:14px/1.35 var(--font); transition:transform .35s cubic-bezier(.2,0,0,1), opacity .25s}
+/* the bar is see-through: the first section of the page is pulled up behind it and given the bar's height as extra top padding (assets/nav.js) */
+@property --ab-h{syntax:'<length>'; inherits:true; initial-value:0px}
+/* the bar is drawn over the top of the first section, which reserves its height (set before the first layout by ab.js)
+   as a transparent top border, so the section's background shows through and nothing moves when the bar appears */
+html.has-ab .ab{position:absolute; top:0; left:0; right:0}
+html.has-ab main > section:first-of-type{border-top:var(--ab-h,0px) solid transparent; background-origin:border-box}   /* its background starts at the very top, so it runs unbroken behind the bar instead of repeating as a band */
+html.ab-closing main > section:first-of-type{transition:border-top-width .35s cubic-bezier(.2,0,0,1)}
+/* layers pinned inside the section (the blue band's backing layer, the moving letters) start below a border, so they
+   reach up under the bar too; while closing they move with the border, so no strip of page shows as it folds away */
+html.has-ab main > section:first-of-type > :is(.band-bg, .letter-glitch){top:calc(-1 * var(--ab-h,0px))!important}
+html.ab-closing main > section:first-of-type > :is(.band-bg, .letter-glitch){transition:top .35s cubic-bezier(.2,0,0,1)}
+/* a hero that clips its overflow would cut those layers off at the border: clip at the outer edge instead, which is the
+   same clip with the bar's space included */
+html.has-ab main > section.au-hero:first-of-type{overflow:visible; overflow-x:clip; clip-path:inset(0)}   /* clip-path only hides what spills out; overflow-x:clip also stops it widening the page (sideways only, so the layers above still reach up under the bar) */
+html.ab-closing .ab{position:absolute; top:0; left:0; right:0; transform:translateY(-100%); opacity:0}   /* out of the flow at once, so the hero never drops and shows a gap; only its padding eases back */
+html.ab-closing .nv{transition:top .35s cubic-bezier(.2,0,0,1)!important}
+.ab-w{display:flex; align-items:stretch; min-width:0; max-width:100%}
+.ab-tk,.ab-st{--n:radial-gradient(circle 7px at var(--nx) 0,#0000 6.5px,#000 7px) top/100% 51% no-repeat, radial-gradient(circle 7px at var(--nx) 100%,#0000 6.5px,#000 7px) bottom/100% 51% no-repeat; -webkit-mask:var(--n); mask:var(--n)}
+.ab-tk{--nx:100%} .ab-st{--nx:0}
+.ab-tk{display:flex; align-items:center; gap:16px; min-width:0; min-height:58px; padding:0 24px 0 18px; border:1px solid #D3DEF1; border-right:0; border-radius:12px 0 0 12px; background:#fff; color:inherit; text-decoration:none}
+.ab-d{flex:none; display:grid; justify-items:center; line-height:1}   /* boarding pass: a big date, a tracked eyebrow, the title */
+.ab-d b{font-size:24px; font-weight:800; color:#1C4599; letter-spacing:-.03em}
+.ab-d small{margin-top:3px; font-size:10px; font-weight:700; letter-spacing:.14em; color:#5B6B82}
+.ab-hl{flex:none; align-self:stretch; width:1px; margin:11px 0; background:#E3EAF6}
+.ab-tx{display:grid; gap:3px; min-width:0}
+.ab-k{font-size:10.5px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:#D92424; white-space:nowrap}
+.ab-k span{color:#5B6B82}
+.ab-t{overflow:hidden; font-size:14.5px; font-weight:700; letter-spacing:-.01em; line-height:1.2; text-overflow:ellipsis; white-space:nowrap}
+.ab-pf{position:relative; flex:none; width:0; margin:8px 0; border-left:2px dashed #C9D6EE}
+/* the edge of each notch, so the ticket's outline runs round the cut-outs */
+.ab-pf::before,.ab-pf::after{content:""; position:absolute; left:-8px; width:14px; height:14px; box-sizing:border-box; border:1px solid #D3DEF1; border-radius:50%}
+.ab-pf::before{top:-14px; clip-path:inset(50% 0 0 0)}
+.ab-pf::after{bottom:-14px; clip-path:inset(0 0 50% 0)}
+/* the notch rims belong to the joined ticket: they fade while the stub tilts away, or they hang in the air as half circles */
+.ab-pf::before,.ab-pf::after{transition:opacity .2s}
+.ab-w:hover .ab-pf::before,.ab-w:hover .ab-pf::after,.ab-w:has(.ab-st:focus-visible) .ab-pf::before,.ab-w:has(.ab-st:focus-visible) .ab-pf::after,.ab-w:has(.ab-st.torn) .ab-pf::before,.ab-w:has(.ab-st.torn) .ab-pf::after{opacity:0}
+.ab-st{flex:none; display:flex; flex-direction:column; align-items:flex-start; justify-content:center; gap:2px; padding:0 22px; border:1px solid #D3DEF1; border-left:0; border-radius:0 12px 12px 0; background:#fff; color:#1C4599; font-weight:700; text-decoration:none; transform-origin:0 100%; transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+.ab-st svg,.ab-ok svg,.ab-x svg{width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:2.2; stroke-linecap:round; stroke-linejoin:round}
+.ab-w:hover .ab-st,.ab-st:focus-visible{transform:rotate(-5deg) translate(4px,-2px)}
+.ab-r{display:flex; align-items:center; gap:7px} .ab-st small{font-size:11px; font-weight:600; color:#5B6B82}
+.ab-st svg{transition:transform .25s} .ab-w:hover .ab-st svg{transform:translateX(3px)}
+.ab-st:focus-visible,.ab-x:focus-visible{outline:2px solid #1C4599; outline-offset:2px}
+.ab-st.torn{animation:ab-fall .9s cubic-bezier(.5,0,.85,.4) forwards; pointer-events:none}
+@keyframes ab-fall{30%{transform:rotate(-14deg) translate(10px,-4px)} 100%{transform:rotate(38deg) translate(70px,140px); opacity:0}}
+.ab-ok{display:none; align-items:center; gap:8px; margin-left:16px; color:#1C4599; font-weight:700; white-space:nowrap}
+.ab.is-torn .ab-ok{display:inline-flex}
+.ab-x{position:absolute; right:14px; top:50%; translate:0 -50%; display:grid; place-items:center; width:32px; height:32px; border:0; border-radius:50%; background:none; color:#D92424; cursor:pointer; opacity:.85}
+.ab-x:hover{opacity:1; background:rgba(217,36,36,.1)}
+html:has(.nv.nv-top-d) .ab-x{color:#FF8A8A} html:has(.nv.nv-top-d) .ab-x:hover{background:rgba(255,138,138,.16)}   /* on a dark hero */
+html.has-ab:not(.nv-scrolled) .nv{top:var(--ab-off,0px); transition:none}
+@media (max-width: 1120px){ html.has-ab:not(.nv-scrolled) .nv-menu{top:calc(var(--ab-off,0px) + 62px)} }   /* the phone drawer opens under the header wherever the bar has pushed it, so the close button and logo stay in view */
+@media (max-width:760px){
+  .ab{height:78px; padding:10px 48px 10px 12px; justify-content:flex-start}
+  .ab-tk{gap:12px; padding:0 14px 0 12px}
+  .ab-d b{font-size:20px}
+  .ab-k span,.ab-st small,.ab-r span{display:none}
+  .ab-t{font-size:13px; white-space:normal; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical}
+  .ab-st{padding:0 14px}
+  .ab.is-torn .ab-w{visibility:hidden}
+  .ab.is-torn .ab-ok{position:absolute; inset:9px 48px 9px 12px; justify-content:center; margin:0; border-radius:12px; background:#fff}
+}
+@media (prefers-reduced-motion:reduce){ .ab,.ab-st{transition:none} .ab-st.torn{animation:none; opacity:0} }
+
+/* first page of a visit: the bar slides down from the top and eases the menu and page down with it (closing in reverse),
+   then the date flips like a desk calendar and the Register arrow nudges once. No loops. */
+.ab.ab-in .ab-d{animation:ab-flip .6s ease-in-out 1s}
+.ab.ab-in .ab-st svg{animation:ab-nudge .5s ease-in-out 1.5s}
+html.ab-opening .ab{position:absolute; top:0; left:0; right:0; transform:translateY(-100%); opacity:0; transition:none}   /* waits above the page */
+html.ab-flip .ab{translate:0 -100%; opacity:0; transition:none!important}   /* laid out in place, then pulled back to where everything started */
+html.ab-flip .nv{translate:0 var(--ab-nv,0px)} html.ab-flip main{translate:0 var(--ab-mn,0px)}
+html.ab-sliding .ab,html.ab-sliding .nv,html.ab-sliding main{transition:translate .6s cubic-bezier(.2,0,0,1), opacity .35s ease!important; will-change:translate}
+@keyframes ab-flip{45%{transform:perspective(240px) rotateX(90deg)} 55%{transform:perspective(240px) rotateX(-90deg)} to{transform:none}}   /* one calendar page turn; the date stays readable while the bar slides */
+@keyframes ab-nudge{50%{transform:translateX(5px)}}
+@media (prefers-reduced-motion:reduce){ .ab.ab-in .ab-d,.ab.ab-in .ab-st svg{animation:none} }

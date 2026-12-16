@@ -1,0 +1,18 @@
+/* free-trial.html (tools/build_trial.py) */
+.co-h1 em{font-style:normal; color:var(--brand)}
+.tr-gets{list-style:none; margin:26px 0 0; padding:0; display:grid; gap:18px; max-width:34em}
+.tr-gets li{display:grid; grid-template-columns:44px minmax(0,1fr); gap:14px; align-items:start}
+.tr-gets i{display:grid; place-items:center; width:44px; height:44px; border-radius:12px; background:#EEF5FC; color:var(--brand)}
+.tr-gets svg{width:22px; height:22px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
+.tr-gets span{font-size:15px; line-height:1.55; color:var(--fg)}
+.tr-gets b{display:block; font-size:16px; color:var(--ink); margin-bottom:2px}
+.tr-assure{list-style:none; margin:14px 0 0; padding:0; display:flex; flex-wrap:wrap; gap:6px 16px; font-size:13.5px; font-weight:700; color:#2E7D32}
+.tr-assure li{display:inline-flex; align-items:center; gap:6px}
+.tr-assure svg{width:16px; height:16px; fill:none; stroke:currentColor; stroke-width:2.6; stroke-linecap:round; stroke-linejoin:round}
+.tr-two{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(24px,4vw,56px); margin-top:22px}
+.tr-two h3{margin:0 0 8px; font-size:1.2rem}
+.tr-two p{margin:0 0 14px; line-height:1.6; color:var(--fg); max-width:40em}
+.tr-link{font-weight:700; color:var(--brand)}
+.tr-ctas{display:flex; flex-wrap:wrap; gap:10px}
+.dm-next a{color:var(--brand); font-weight:700}
+@media (max-width:860px){ .tr-two{grid-template-columns:1fr} }

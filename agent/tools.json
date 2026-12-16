@@ -1,0 +1,132 @@
+{
+  "_note": "Actions the assistant can take in the visitor's browser (ElevenLabs client tools). The site handles them in assets/voice-agent.js. Applied by tools/elevenlabs_sync.py.",
+  "tools": [
+    {
+      "type": "client",
+      "name": "open_page",
+      "description": "Put a next-step button in the chat that takes the visitor to a Lepide page when THEY click it (book a demo or meeting, live demo, free trial, contact, support, pricing). It does not leave the page or end the conversation. Use it when they want that next step, then tell them the button is in the chat.",
+      "expects_response": false,
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "page": {
+            "type": "string",
+            "enum": [
+              "book_demo",
+              "live_demo",
+              "free_trial",
+              "contact",
+              "support",
+              "pricing"
+            ],
+            "description": "book_demo: book a meeting or personalised demo with the Lepide team. live_demo: try the product in the browser now. free_trial: download the 20-day free trial. contact: speak to a person. support: existing customers needing technical help. pricing: request a quote."
+          }
+        },
+        "required": [
+          "page"
+        ]
+      }
+    },
+    {
+      "type": "client",
+      "name": "show_page",
+      "expects_response": false,
+      "description": "Show the visitor a Lepide page as a small card in the chat, WITHOUT leaving the current page or ending the conversation. Use it while explaining something, so they can see the matching product, platform, solution, compliance or industry page. Say what you are showing.",
+      "parameters": {
+        "type": "object",
+        "required": [
+          "page"
+        ],
+        "properties": {
+          "page": {
+            "type": "string",
+            "enum": [
+              "lepide-platform.html",
+              "lepide-auditor.html",
+              "lepide-trust.html",
+              "lepide-detect.html",
+              "lepide-identify.html",
+              "lepide-protect.html",
+              "lepide-ai.html",
+              "active-directory-self-service.html",
+              "platforms.html",
+              "use-cases.html",
+              "compliance.html",
+              "industries.html",
+              "freeware.html",
+              "case-studies.html",
+              "compare.html",
+              "knowledgebase.html",
+              "research-state-of-identity-data-security-2026.html",
+              "roi-calculator.html",
+              "active-directory-auditing.html",
+              "group-policy-auditing.html",
+              "file-server-auditing.html",
+              "microsoft-365-auditing.html",
+              "entra-id-auditing.html",
+              "exchange-auditing.html",
+              "monitor-microsoft-teams-user-activities.html",
+              "google-workspace-auditing.html",
+              "netapp-filer-auditing.html",
+              "dell-powerscale-auditing.html",
+              "sharepoint-auditing.html",
+              "sql-server-auditing.html",
+              "aws-s3-auditing.html",
+              "nasuni-auditing.html",
+              "nutanix-auditing.html",
+              "microsoft-365-copilot-security.html",
+              "dspm.html",
+              "data-classification.html",
+              "data-access-governance.html",
+              "detect-compromised-users.html",
+              "data-breaches.html",
+              "data-loss-prevention.html",
+              "detect-and-prevent-insider-threats.html",
+              "microsoft-365-security.html",
+              "cloud-data-security.html",
+              "ransomware-protection-solution.html",
+              "remote-worker-monitoring.html",
+              "zero-trust.html",
+              "active-directory-security-tool.html",
+              "active-directory-cleanup.html",
+              "password-expiration-notification.html",
+              "privileged-access-management.html",
+              "pci-compliance.html",
+              "gdpr-compliance.html",
+              "ccpa-compliance.html",
+              "sox-compliance.html",
+              "glba-compliance.html",
+              "hipaa-compliance.html",
+              "fisma-compliance.html",
+              "cmmc-compliance.html",
+              "cjis-compliance.html",
+              "iso-compliance.html",
+              "industry-finance.html",
+              "industry-healthcare.html",
+              "industry-education.html",
+              "industry-government.html",
+              "industry-technology.html",
+              "it-operations.html",
+              "restore-deleted-ad-objects.html",
+              "rollback-active-directory-changes.html",
+              "session-recording.html",
+              "health-monitoring.html",
+              "dropbox-auditing.html",
+              "freeware-inactive-users-reporter.html",
+              "freeware-lepide-change-reporter.html",
+              "freeware-account-lockout-examiner.html",
+              "freeware-find-open-shares.html",
+              "freeware-ad-user-account-status.html",
+              "freeware-ad-users-with-admin-privileges.html",
+              "in-browser-demo.html",
+              "free-trial.html",
+              "industry-law-firms.html",
+              "ebook-the-complete-guide-to-the-nist-cybersecurity-framework.html"
+            ],
+            "description": "The page file to show, for example hipaa-compliance.html for HIPAA, sharepoint-auditing.html for SharePoint, lepide-detect.html for threat detection."
+          }
+        }
+      }
+    }
+  ]
+}

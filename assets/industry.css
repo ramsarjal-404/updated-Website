@@ -1,0 +1,60 @@
+/* Industry page template. Built on the compliance template parts (assets/compliance.css: dot hero, promises,
+   evidence board, featured resource); this file adds the customer stories and the landing page's industry tiles. */
+
+/* ---------- customer stories: one big quote, case studies beside it ---------- */
+.in-proof{padding-block:clamp(40px,6vh,64px) clamp(72px,11vh,120px)}
+.in-proof .grid{display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr); gap:clamp(16px,2vw,24px); margin-top:40px; align-items:stretch}
+.in-quote{margin:0; position:relative; overflow:hidden; display:flex; flex-direction:column; gap:28px; padding:clamp(28px,3.4vw,48px); border-radius:24px; background:#fff; border:1px solid var(--ui-border); box-shadow:0 40px 70px -50px rgba(16,36,71,.45)}
+.in-quote::before{content:"\201C"; position:absolute; right:clamp(18px,3vw,40px); top:-.16em; font:800 clamp(9rem,15vw,13rem)/1 var(--font); color:#EEF5FC; pointer-events:none}
+.in-quote blockquote{position:relative; margin:0; font-size:clamp(1.15rem,.95rem + .7vw,1.45rem); line-height:1.5; font-weight:600; color:var(--ink); letter-spacing:-.005em}
+.in-who{position:relative; display:flex; align-items:center; gap:14px; margin-top:auto}
+.in-av{flex:none; width:48px; height:48px; border-radius:50%; display:grid; place-items:center; font-weight:800; font-size:16px; color:#fff; background:var(--brand); box-shadow:0 0 0 4px #EEF5FC}
+.in-who b{display:block; color:var(--ink); font-size:1rem}
+.in-who > span:not(.in-av) > span{font-size:.9rem; color:var(--muted)}
+.in-co{margin-left:auto; padding:7px 13px; border-radius:50px; background:var(--tint); color:var(--brand); font-weight:800; font-size:.82rem; white-space:nowrap}
+.in-cases{display:flex; flex-direction:column; gap:12px}
+.in-case{flex:1; display:flex; flex-direction:column; gap:6px; padding:20px 22px; border-radius:18px; background:var(--tint); text-decoration:none; color:var(--fg); transition:transform .4s var(--ease-out), background .3s, box-shadow .4s var(--ease-out)}
+.in-case small{font-size:12px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--brand)}
+.in-case b{font-size:1.12rem; color:var(--ink); font-weight:800}
+.in-case span{font-size:.94rem; line-height:1.5}
+.in-case u{margin-top:auto; padding-top:6px; text-decoration:none; font-weight:700; font-size:.9rem; color:var(--brand)}
+.in-case u i{display:inline-block; font-style:normal; transition:transform .35s var(--ease-out)}
+.in-case:hover{background:#fff; transform:translateY(-3px); box-shadow:0 0 0 1px var(--ui-border), 0 22px 40px -28px rgba(16,36,71,.5)}
+.in-case:hover u i{transform:translateX(4px)}
+
+/* ---------- platform list spacing on industry pages ---------- */
+.in-plat{padding-block:0 clamp(72px,11vh,120px)}
+
+/* ---------- landing page: industry tiles, each with its symbol drawn in dots ---------- */
+.in-tiles{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; margin-top:44px}
+.in-tile{position:relative; display:flex; flex-direction:column; gap:10px; min-height:220px; padding:26px; border-radius:22px; background:#fff; border:1px solid var(--ui-border); text-decoration:none; color:var(--fg); overflow:hidden; transition:transform .45s var(--ease-out), box-shadow .45s var(--ease-out), border-color .3s}
+.in-tile svg{width:64px; height:64px; fill:none; stroke:var(--brand); stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:0 3.2; transition:stroke-dasharray .6s var(--ease-out)}
+.in-tile b{margin-top:auto; font-size:1.25rem; color:var(--ink); font-weight:800; letter-spacing:-.01em}
+.in-tile span{font-size:.92rem; color:var(--muted); display:flex; justify-content:space-between; align-items:center}
+.in-tile span i{font-style:normal; display:grid; place-items:center; width:34px; height:34px; border-radius:50%; background:var(--tint); color:var(--brand); transition:background .3s, color .3s, transform .4s var(--ease-out)}
+.in-tile::after{content:""; position:absolute; right:-40px; top:-40px; width:160px; height:160px; background:radial-gradient(rgba(28,69,153,.16) 1.2px, transparent 1.6px) 0 0/12px 12px; -webkit-mask-image:radial-gradient(circle,#000,transparent 70%); mask-image:radial-gradient(circle,#000,transparent 70%); pointer-events:none}
+.in-tile:hover{transform:translateY(-4px); border-color:var(--brand); box-shadow:0 26px 46px -30px rgba(16,36,71,.55)}
+.in-tile:hover svg{stroke-dasharray:3.2 0}
+.in-tile:hover span i{background:var(--brand); color:#fff; transform:translateX(3px)}
+.in-tile.alt{background:var(--brand); border-color:var(--brand); color:#DCE7F5}
+.in-tile.alt b{color:#fff}
+.in-tile.alt span{color:#DCE7F5}
+.in-tile.alt svg{stroke:#A6D9F5}
+.in-tile.alt span i{background:rgba(255,255,255,.14); color:#fff}
+.in-tile.alt::after{background:radial-gradient(rgba(255,255,255,.3) 1.2px, transparent 1.6px) 0 0/12px 12px}
+.in-land{padding-block:clamp(72px,11vh,120px)}
+
+@media (max-width:1000px){
+  .in-proof .grid{grid-template-columns:1fr}
+  .in-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:560px){
+  .in-tiles{grid-template-columns:1fr}
+  .in-who{flex-wrap:wrap}
+  .in-co{margin-left:62px}
+}
+/* four or more case studies: an even split, with the cases in a 2×2 grid */
+.in-proof .grid.many{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.many .in-cases{display:grid; grid-template-columns:1fr 1fr}
+@media (max-width:1000px){ .in-proof .grid.many{grid-template-columns:1fr} }
+@media (max-width:560px){ .many .in-cases{grid-template-columns:1fr} }

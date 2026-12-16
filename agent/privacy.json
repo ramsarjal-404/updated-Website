@@ -1,0 +1,5 @@
+{
+  "_note": "How long ElevenLabs keeps the assistant's conversations. Must match the Voice and Chat Assistant section of privacy-policy.html. Applied by tools/elevenlabs_sync.py.",
+  "retention_days": 30,
+  "apply_to_existing_conversations": true
+}

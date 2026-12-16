@@ -1,0 +1,252 @@
+/* Live Sessions (Event stage): the next session as a ticket with a countdown, the three live tabs over a thumbnail grid,
+   and one page per session with the sign-up form. Tabs, search and Load more: assets/library.css + library.js. */
+.ls a{color:inherit; text-decoration:none}
+.ls a.btn-primary{color:#fff}
+.ls-th{position:relative; display:block; aspect-ratio:320/205; border-radius:12px; overflow:hidden; background:#DCE8F8}
+.ls-th img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:transform .8s cubic-bezier(.16,1,.3,1)}
+a:hover .ls-th img{transform:scale(1.05)}
+.ls-play{position:absolute; left:50%; top:50%; width:52px; height:52px; margin:-26px 0 0 -26px; border-radius:50%; background:rgba(255,255,255,.94); display:grid; place-items:center; box-shadow:0 10px 24px -10px rgba(16,36,71,.6); transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.ls-play svg{width:20px; height:20px; fill:#1C4599; margin-left:3px}
+a:hover .ls-play{transform:scale(1.12)}
+/* countdown */
+.ls-cd{display:flex; gap:8px; margin:20px 0 24px}
+.ls-cd > span{display:flex; flex-direction:column; align-items:center; min-width:64px; padding:10px 6px; border-radius:12px; background:#EEF4FD}
+.ls-cd b{font:800 1.6rem/1 var(--font); color:#102447; font-variant-numeric:tabular-nums}
+.ls-cd small{font-size:11px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:#535B70; margin-top:4px}
+.ls-now{display:inline-flex; align-items:center; gap:8px; font-weight:800; color:#E5372F}
+.ls-now i,.ls-tag.up i{width:9px; height:9px; border-radius:50%; background:#E5372F; animation:lsPulse 1.6s infinite}
+@keyframes lsPulse{0%{box-shadow:0 0 0 0 rgba(229,55,47,.6)}70%{box-shadow:0 0 0 9px rgba(229,55,47,0)}100%{box-shadow:0 0 0 0 rgba(229,55,47,0)}}
+.ls-bar{margin-top:clamp(36px,5vh,52px)}
+/* ---------- the ticket (a minimal pass): scooped corners and a notch cut out with masks, an inner frame with a
+   ruled grid, and a stub of rotated columns behind a dashed tear line. Hover lifts the stub; Register now tears it off
+   (assets/sessions.js) and opens the session. ---------- */
+.tk{position:relative; display:grid; grid-template-columns:minmax(0,1fr) clamp(220px,25%,300px); gap:0; filter:drop-shadow(0 24px 30px rgba(16,36,71,.12)) drop-shadow(0 1px 2px rgba(16,36,71,.08))}
+.tk-main{position:relative; display:flex; background:#fff; border-radius:22px 0 0 22px;
+  -webkit-mask:radial-gradient(circle at 100% 0, #0000 24px, #000 24.5px), radial-gradient(circle at 100% 100%, #0000 24px, #000 24.5px), radial-gradient(circle at 0 50%, #0000 18px, #000 18.5px); -webkit-mask-composite:source-in, source-in; mask:radial-gradient(circle at 100% 0, #0000 24px, #000 24.5px), radial-gradient(circle at 100% 100%, #0000 24px, #000 24.5px), radial-gradient(circle at 0 50%, #0000 18px, #000 18.5px); mask-composite:intersect;
+  clip-path:polygon(0% 0%, 100% 0.00%, 100% 2.50%, 100% 5.00%, 100% 7.50%, 100% 10.00%, 100% 12.50%, 100% 15.00%, 100% 17.50%, 100% 20.00%, 100% 22.50%, 100% 25.00%, 100% 27.50%, 100% 30.00%, 100% 32.50%, 100% 35.00%, 100% 37.50%, 100% 40.00%, 100% 42.50%, 100% 45.00%, 100% 47.50%, 100% 50.00%, 100% 52.50%, 100% 55.00%, 100% 57.50%, 100% 60.00%, 100% 62.50%, 100% 65.00%, 100% 67.50%, 100% 70.00%, 100% 72.50%, 100% 75.00%, 100% 77.50%, 100% 80.00%, 100% 82.50%, 100% 85.00%, 100% 87.50%, 100% 90.00%, 100% 92.50%, 100% 95.00%, 100% 97.50%, 100% 100.00%, 0% 100%); transition:clip-path .5s cubic-bezier(.16,1,.3,1)}
+.tk-frame{flex:1; min-width:0; display:flex; flex-direction:column; border:1.5px solid #102447; border-radius:16px; margin:22px 34px; overflow:hidden}
+.tk-head{flex:1; display:flex; flex-direction:column; align-items:center; text-align:center; padding:clamp(22px,3vw,38px) clamp(18px,3vw,40px) clamp(22px,2.6vw,32px)}
+.tk-k{display:inline-flex; align-items:center; gap:12px; margin:0; font-size:12px; font-weight:800; letter-spacing:.16em; text-transform:uppercase; color:#1C4599}
+.tk-logo{display:inline-flex; align-items:center; gap:7px; letter-spacing:0; text-transform:none}.tk-logo .tk-mark{width:20px; height:20px; color:#1C4599}.tk-logo b{font:600 17px/1 Raleway,"Open Sans",sans-serif; color:#102447}
+.tk-sep{width:1px; height:16px; background:#C9D3E6}
+.tk h2{margin:16px 0 8px; font:700 var(--fs-h2)/var(--lh-h2) var(--font); letter-spacing:-.035em; color:#102447; text-wrap:balance; max-width:17em}
+.tk h2 a:hover{color:#1C4599}
+.tk-sub{margin:0 0 20px; font-size:13px; font-weight:800; letter-spacing:.18em; text-transform:uppercase; color:#627188}
+.tk-host{display:inline-flex; align-items:center; gap:12px; margin:0 0 22px; text-align:left}
+.tk-host img{width:44px; height:44px; border-radius:50%; object-fit:cover; background:#F3F6FC}
+.tk-host span{display:flex; flex-direction:column; line-height:1.25}.tk-host small{font-size:10.5px; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color:#627188}.tk-host b{font-size:15px; color:#102447}
+.tk-go{display:inline-flex; align-items:center; gap:12px; height:48px; padding:0 22px 0 26px; border-radius:50px; background:#1C4599; color:#fff!important; font-weight:800; font-size:15px; transition:background .25s, transform .25s, box-shadow .25s}
+.tk-go svg{width:20px; height:20px; fill:none; stroke:#fff; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; transition:transform .3s}
+.tk-go:hover{background:#16397F; transform:translateY(-1px); box-shadow:0 14px 24px -12px rgba(28,69,153,.7)}.tk-go:hover svg{transform:translateX(4px)}
+.tk-go:focus-visible{outline:2px solid #1C4599; outline-offset:3px}
+.tk-grid{display:grid; grid-template-columns:minmax(120px,.8fr) minmax(0,2.4fr) minmax(120px,.9fr); border-top:1.5px solid #102447}
+.tk-cell{min-width:0; padding:14px 18px}.tk-cell + .tk-cell{border-left:1.5px solid #102447}
+.tk-cell small{display:block; font-size:10.5px; font-weight:800; letter-spacing:.16em; text-transform:uppercase; color:#627188}
+.tk-a,.tk-c{display:flex; flex-direction:column; align-items:center; justify-content:space-between; text-align:center}
+.tk-a b,.tk-c > b{font:800 clamp(2.4rem,1.6rem + 2.4vw,3.6rem)/1 var(--font); letter-spacing:-.03em; color:#102447; font-variant-numeric:tabular-nums}
+.tk-days{display:block; margin:8px 0 0}.tk-days > span{display:block; min-width:0; padding:0; background:none; border-radius:0}
+.tk-b{display:grid; padding:0}.tk-b p{display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; margin:0; padding:10px 18px}.tk-b p + p{border-top:1.5px solid #102447}
+.tk-b small{flex:none; width:44px}.tk-b b{font-size:15px; color:#102447}.tk-b span{font-size:13px; color:#627188}
+/* the stub */
+.tk-stub{position:relative; display:block; background:#1C4599; color:#fff!important; border-radius:0 22px 22px 0;
+  clip-path:polygon(100% 0%, 100% 100%, 0% 100.00%, 0% 97.50%, 0% 95.00%, 0% 92.50%, 0% 90.00%, 0% 87.50%, 0% 85.00%, 0% 82.50%, 0% 80.00%, 0% 77.50%, 0% 75.00%, 0% 72.50%, 0% 70.00%, 0% 67.50%, 0% 65.00%, 0% 62.50%, 0% 60.00%, 0% 57.50%, 0% 55.00%, 0% 52.50%, 0% 50.00%, 0% 47.50%, 0% 45.00%, 0% 42.50%, 0% 40.00%, 0% 37.50%, 0% 35.00%, 0% 32.50%, 0% 30.00%, 0% 27.50%, 0% 25.00%, 0% 22.50%, 0% 20.00%, 0% 17.50%, 0% 15.00%, 0% 12.50%, 0% 10.00%, 0% 7.50%, 0% 5.00%, 0% 2.50%, 0% 0.00%); transform-origin:0% 100%; transition:transform .7s cubic-bezier(.2,.9,.25,1.15), clip-path .5s cubic-bezier(.16,1,.3,1)}
+.tk-stub::before{content:""; position:absolute; left:0; top:16px; bottom:16px; border-left:2px dashed rgba(255,255,255,.55)}
+.tk-stub::after{content:""; position:absolute; inset:0; border-radius:inherit; pointer-events:none; background:radial-gradient(120% 60% at 100% 0, rgba(166,217,245,.22), transparent 60%)}
+.tk-s{position:relative; z-index:1; display:flex; flex-direction:column; height:100%; padding:clamp(22px,2.4vw,30px) clamp(20px,2.2vw,28px) clamp(22px,2.4vw,28px) clamp(28px,2.8vw,36px)}
+.tk-s-top{display:flex; justify-content:space-between; align-items:center; font-size:11px; font-weight:800; letter-spacing:.22em; text-transform:uppercase; color:#A6D9F5}
+.tk-s-top .tk-mark{width:22px; height:22px; color:#fff}
+.tk-s-date{display:flex; align-items:flex-end; gap:10px; margin-top:clamp(18px,2.4vw,30px)}
+.tk-s-d{font:800 clamp(5.2rem,3.6rem + 3.6vw,7.4rem)/.78 var(--font); letter-spacing:-.06em; color:#fff}
+.tk-s-my{display:flex; flex-direction:column; gap:4px; padding-bottom:4px}.tk-s-my b{font:800 1.25rem/1 var(--font); letter-spacing:.06em}.tk-s-my b + b{color:#A6D9F5}
+.tk-s-wd{display:block; margin-top:12px; padding-bottom:16px; border-bottom:1px solid rgba(255,255,255,.28); font:italic 600 1.25rem/1 Georgia,"Times New Roman",serif; color:#DCE6F7}
+.tk-s-rows{display:grid; grid-template-columns:1fr 1fr; gap:14px 16px; padding:16px 0}
+.tk-s-rows > span{display:flex; flex-direction:column; gap:4px; min-width:0}
+.tk-s-rows small,.tk-s-no small{font-size:10px; font-weight:800; letter-spacing:.18em; text-transform:uppercase; color:#A6D9F5}
+.tk-s-rows b{font:800 15px/1.2 var(--font); color:#fff}
+.tk-s-no{display:flex; justify-content:space-between; align-items:baseline; margin-top:auto; padding-top:14px; border-top:1px dashed rgba(255,255,255,.35)}
+.tk-s-no b{font:700 13px/1 ui-monospace,Consolas,monospace; letter-spacing:.16em; color:#fff}
+@media (hover:hover){
+  .tk:hover .tk-stub{transform:rotate(2.2deg) translate(5px,-1px); clip-path:polygon(100% 0%, 100% 100%, calc(0% + 0.7px) 100.00%, calc(0% + 5.0px) 97.50%, calc(0% + 0.5px) 95.00%, calc(0% + 4.1px) 92.50%, calc(0% + 1.0px) 90.00%, calc(0% + 2.7px) 87.50%, calc(0% + 0.1px) 85.00%, calc(0% + 1.9px) 82.50%, calc(0% + 0.8px) 80.00%, calc(0% + 3.7px) 77.50%, calc(0% + 1.0px) 75.00%, calc(0% + 5.0px) 72.50%, calc(0% + 0.3px) 70.00%, calc(0% + 6.4px) 67.50%, calc(0% + 0.5px) 65.00%, calc(0% + 2.2px) 62.50%, calc(0% + 0.2px) 60.00%, calc(0% + 3.2px) 57.50%, calc(0% + 1.3px) 55.00%, calc(0% + 1.8px) 52.50%, calc(0% + 1.5px) 50.00%, calc(0% + 3.9px) 47.50%, calc(0% + 0.9px) 45.00%, calc(0% + 7.2px) 42.50%, calc(0% + 0.9px) 40.00%, calc(0% + 2.8px) 37.50%, calc(0% + 0.2px) 35.00%, calc(0% + 6.5px) 32.50%, calc(0% + 0.6px) 30.00%, calc(0% + 2.0px) 27.50%, calc(0% + 0.1px) 25.00%, calc(0% + 4.1px) 22.50%, calc(0% + 0.1px) 20.00%, calc(0% + 4.5px) 17.50%, calc(0% + 0.1px) 15.00%, calc(0% + 3.7px) 12.50%, calc(0% + 0.8px) 10.00%, calc(0% + 1.9px) 7.50%, calc(0% + 1.0px) 5.00%, calc(0% + 2.4px) 2.50%, calc(0% + 0.5px) 0.00%)}
+  .tk:hover .tk-main{clip-path:polygon(0% 0%, calc(100% - 7.5px) 0.00%, calc(100% - 5.6px) 2.50%, calc(100% - 7.0px) 5.00%, calc(100% - 6.1px) 7.50%, calc(100% - 7.2px) 10.00%, calc(100% - 4.3px) 12.50%, calc(100% - 7.9px) 15.00%, calc(100% - 3.5px) 17.50%, calc(100% - 7.9px) 20.00%, calc(100% - 3.9px) 22.50%, calc(100% - 7.9px) 25.00%, calc(100% - 6.0px) 27.50%, calc(100% - 7.4px) 30.00%, calc(100% - 1.5px) 32.50%, calc(100% - 7.8px) 35.00%, calc(100% - 5.2px) 37.50%, calc(100% - 7.1px) 40.00%, calc(100% - 0.8px) 42.50%, calc(100% - 7.1px) 45.00%, calc(100% - 4.1px) 47.50%, calc(100% - 6.5px) 50.00%, calc(100% - 6.2px) 52.50%, calc(100% - 6.7px) 55.00%, calc(100% - 4.8px) 57.50%, calc(100% - 7.8px) 60.00%, calc(100% - 5.8px) 62.50%, calc(100% - 7.5px) 65.00%, calc(100% - 1.6px) 67.50%, calc(100% - 7.7px) 70.00%, calc(100% - 3.0px) 72.50%, calc(100% - 7.0px) 75.00%, calc(100% - 4.3px) 77.50%, calc(100% - 7.2px) 80.00%, calc(100% - 6.1px) 82.50%, calc(100% - 7.9px) 85.00%, calc(100% - 5.3px) 87.50%, calc(100% - 7.0px) 90.00%, calc(100% - 3.9px) 92.50%, calc(100% - 7.5px) 95.00%, calc(100% - 3.0px) 97.50%, calc(100% - 7.3px) 100.00%, 0% 100%)}
+}
+.tk-stub{cursor:grab; touch-action:pan-y; -webkit-user-select:none; user-select:none; -webkit-user-drag:none}
+.tk.is-pulling .tk-stub{cursor:grabbing; clip-path:polygon(100% 0%, 100% 100%, calc(0% + 0.7px) 100.00%, calc(0% + 5.0px) 97.50%, calc(0% + 0.5px) 95.00%, calc(0% + 4.1px) 92.50%, calc(0% + 1.0px) 90.00%, calc(0% + 2.7px) 87.50%, calc(0% + 0.1px) 85.00%, calc(0% + 1.9px) 82.50%, calc(0% + 0.8px) 80.00%, calc(0% + 3.7px) 77.50%, calc(0% + 1.0px) 75.00%, calc(0% + 5.0px) 72.50%, calc(0% + 0.3px) 70.00%, calc(0% + 6.4px) 67.50%, calc(0% + 0.5px) 65.00%, calc(0% + 2.2px) 62.50%, calc(0% + 0.2px) 60.00%, calc(0% + 3.2px) 57.50%, calc(0% + 1.3px) 55.00%, calc(0% + 1.8px) 52.50%, calc(0% + 1.5px) 50.00%, calc(0% + 3.9px) 47.50%, calc(0% + 0.9px) 45.00%, calc(0% + 7.2px) 42.50%, calc(0% + 0.9px) 40.00%, calc(0% + 2.8px) 37.50%, calc(0% + 0.2px) 35.00%, calc(0% + 6.5px) 32.50%, calc(0% + 0.6px) 30.00%, calc(0% + 2.0px) 27.50%, calc(0% + 0.1px) 25.00%, calc(0% + 4.1px) 22.50%, calc(0% + 0.1px) 20.00%, calc(0% + 4.5px) 17.50%, calc(0% + 0.1px) 15.00%, calc(0% + 3.7px) 12.50%, calc(0% + 0.8px) 10.00%, calc(0% + 1.9px) 7.50%, calc(0% + 1.0px) 5.00%, calc(0% + 2.4px) 2.50%, calc(0% + 0.5px) 0.00%)}.tk.is-pulling .tk-main{clip-path:polygon(0% 0%, calc(100% - 7.5px) 0.00%, calc(100% - 5.6px) 2.50%, calc(100% - 7.0px) 5.00%, calc(100% - 6.1px) 7.50%, calc(100% - 7.2px) 10.00%, calc(100% - 4.3px) 12.50%, calc(100% - 7.9px) 15.00%, calc(100% - 3.5px) 17.50%, calc(100% - 7.9px) 20.00%, calc(100% - 3.9px) 22.50%, calc(100% - 7.9px) 25.00%, calc(100% - 6.0px) 27.50%, calc(100% - 7.4px) 30.00%, calc(100% - 1.5px) 32.50%, calc(100% - 7.8px) 35.00%, calc(100% - 5.2px) 37.50%, calc(100% - 7.1px) 40.00%, calc(100% - 0.8px) 42.50%, calc(100% - 7.1px) 45.00%, calc(100% - 4.1px) 47.50%, calc(100% - 6.5px) 50.00%, calc(100% - 6.2px) 52.50%, calc(100% - 6.7px) 55.00%, calc(100% - 4.8px) 57.50%, calc(100% - 7.8px) 60.00%, calc(100% - 5.8px) 62.50%, calc(100% - 7.5px) 65.00%, calc(100% - 1.6px) 67.50%, calc(100% - 7.7px) 70.00%, calc(100% - 3.0px) 72.50%, calc(100% - 7.0px) 75.00%, calc(100% - 4.3px) 77.50%, calc(100% - 7.2px) 80.00%, calc(100% - 6.1px) 82.50%, calc(100% - 7.9px) 85.00%, calc(100% - 5.3px) 87.50%, calc(100% - 7.0px) 90.00%, calc(100% - 3.9px) 92.50%, calc(100% - 7.5px) 95.00%, calc(100% - 3.0px) 97.50%, calc(100% - 7.3px) 100.00%, 0% 100%)}
+.tk-hint{position:relative; display:inline-grid}.tk-hint > span{grid-area:1/1; transition:opacity .3s, transform .3s}.tk-hint > span + span{opacity:0; transform:translateY(6px); color:#fff}
+@media (hover:hover){ .tk:hover .tk-hint > span:first-child{opacity:0; transform:translateY(-6px)} .tk:hover .tk-hint > span + span{opacity:1; transform:none} }
+.tk.is-torn .tk-main{clip-path:polygon(0% 0%, calc(100% - 7.5px) 0.00%, calc(100% - 5.6px) 2.50%, calc(100% - 7.0px) 5.00%, calc(100% - 6.1px) 7.50%, calc(100% - 7.2px) 10.00%, calc(100% - 4.3px) 12.50%, calc(100% - 7.9px) 15.00%, calc(100% - 3.5px) 17.50%, calc(100% - 7.9px) 20.00%, calc(100% - 3.9px) 22.50%, calc(100% - 7.9px) 25.00%, calc(100% - 6.0px) 27.50%, calc(100% - 7.4px) 30.00%, calc(100% - 1.5px) 32.50%, calc(100% - 7.8px) 35.00%, calc(100% - 5.2px) 37.50%, calc(100% - 7.1px) 40.00%, calc(100% - 0.8px) 42.50%, calc(100% - 7.1px) 45.00%, calc(100% - 4.1px) 47.50%, calc(100% - 6.5px) 50.00%, calc(100% - 6.2px) 52.50%, calc(100% - 6.7px) 55.00%, calc(100% - 4.8px) 57.50%, calc(100% - 7.8px) 60.00%, calc(100% - 5.8px) 62.50%, calc(100% - 7.5px) 65.00%, calc(100% - 1.6px) 67.50%, calc(100% - 7.7px) 70.00%, calc(100% - 3.0px) 72.50%, calc(100% - 7.0px) 75.00%, calc(100% - 4.3px) 77.50%, calc(100% - 7.2px) 80.00%, calc(100% - 6.1px) 82.50%, calc(100% - 7.9px) 85.00%, calc(100% - 5.3px) 87.50%, calc(100% - 7.0px) 90.00%, calc(100% - 3.9px) 92.50%, calc(100% - 7.5px) 95.00%, calc(100% - 3.0px) 97.50%, calc(100% - 7.3px) 100.00%, 0% 100%)}
+.tk.is-torn .tk-stub{clip-path:polygon(100% 0%, 100% 100%, calc(0% + 0.7px) 100.00%, calc(0% + 5.0px) 97.50%, calc(0% + 0.5px) 95.00%, calc(0% + 4.1px) 92.50%, calc(0% + 1.0px) 90.00%, calc(0% + 2.7px) 87.50%, calc(0% + 0.1px) 85.00%, calc(0% + 1.9px) 82.50%, calc(0% + 0.8px) 80.00%, calc(0% + 3.7px) 77.50%, calc(0% + 1.0px) 75.00%, calc(0% + 5.0px) 72.50%, calc(0% + 0.3px) 70.00%, calc(0% + 6.4px) 67.50%, calc(0% + 0.5px) 65.00%, calc(0% + 2.2px) 62.50%, calc(0% + 0.2px) 60.00%, calc(0% + 3.2px) 57.50%, calc(0% + 1.3px) 55.00%, calc(0% + 1.8px) 52.50%, calc(0% + 1.5px) 50.00%, calc(0% + 3.9px) 47.50%, calc(0% + 0.9px) 45.00%, calc(0% + 7.2px) 42.50%, calc(0% + 0.9px) 40.00%, calc(0% + 2.8px) 37.50%, calc(0% + 0.2px) 35.00%, calc(0% + 6.5px) 32.50%, calc(0% + 0.6px) 30.00%, calc(0% + 2.0px) 27.50%, calc(0% + 0.1px) 25.00%, calc(0% + 4.1px) 22.50%, calc(0% + 0.1px) 20.00%, calc(0% + 4.5px) 17.50%, calc(0% + 0.1px) 15.00%, calc(0% + 3.7px) 12.50%, calc(0% + 0.8px) 10.00%, calc(0% + 1.9px) 7.50%, calc(0% + 1.0px) 5.00%, calc(0% + 2.4px) 2.50%, calc(0% + 0.5px) 0.00%); transition:clip-path .3s}
+@media (prefers-reduced-motion: reduce){ .tk-stub,.tk-main{transition:none} }
+@media (max-width:980px){ .tk-frame{margin:18px 26px} .tk-grid{grid-template-columns:minmax(96px,.8fr) minmax(0,2.4fr) minmax(96px,.9fr)} }
+@media (max-width:820px){
+  .tk{grid-template-columns:1fr}
+  .tk-main{border-radius:22px 22px 0 0; -webkit-mask:radial-gradient(circle at 0 100%, #0000 24px, #000 24.5px), radial-gradient(circle at 100% 100%, #0000 24px, #000 24.5px), radial-gradient(circle at 50% 0, #0000 18px, #000 18.5px); -webkit-mask-composite:source-in, source-in; mask:radial-gradient(circle at 0 100%, #0000 24px, #000 24.5px), radial-gradient(circle at 100% 100%, #0000 24px, #000 24.5px), radial-gradient(circle at 50% 0, #0000 18px, #000 18.5px); mask-composite:intersect; clip-path:polygon(0% 0%, 100% 0%, 100.00% 100%, 97.50% 100%, 95.00% 100%, 92.50% 100%, 90.00% 100%, 87.50% 100%, 85.00% 100%, 82.50% 100%, 80.00% 100%, 77.50% 100%, 75.00% 100%, 72.50% 100%, 70.00% 100%, 67.50% 100%, 65.00% 100%, 62.50% 100%, 60.00% 100%, 57.50% 100%, 55.00% 100%, 52.50% 100%, 50.00% 100%, 47.50% 100%, 45.00% 100%, 42.50% 100%, 40.00% 100%, 37.50% 100%, 35.00% 100%, 32.50% 100%, 30.00% 100%, 27.50% 100%, 25.00% 100%, 22.50% 100%, 20.00% 100%, 17.50% 100%, 15.00% 100%, 12.50% 100%, 10.00% 100%, 7.50% 100%, 5.00% 100%, 2.50% 100%, 0.00% 100%)}
+  .tk-frame{margin:28px 16px 26px}
+  .tk-stub{border-radius:0 0 22px 22px; clip-path:polygon(0.00% 0%, 2.50% 0%, 5.00% 0%, 7.50% 0%, 10.00% 0%, 12.50% 0%, 15.00% 0%, 17.50% 0%, 20.00% 0%, 22.50% 0%, 25.00% 0%, 27.50% 0%, 30.00% 0%, 32.50% 0%, 35.00% 0%, 37.50% 0%, 40.00% 0%, 42.50% 0%, 45.00% 0%, 47.50% 0%, 50.00% 0%, 52.50% 0%, 55.00% 0%, 57.50% 0%, 60.00% 0%, 62.50% 0%, 65.00% 0%, 67.50% 0%, 70.00% 0%, 72.50% 0%, 75.00% 0%, 77.50% 0%, 80.00% 0%, 82.50% 0%, 85.00% 0%, 87.50% 0%, 90.00% 0%, 92.50% 0%, 95.00% 0%, 97.50% 0%, 100.00% 0%, 100% 100%, 0% 100%); transform-origin:0% 0%}
+  .tk-stub::before{left:16px; right:16px; top:0; bottom:auto; border-left:0; border-top:2px dashed rgba(255,255,255,.55)}
+  .tk-s{display:grid; grid-template-columns:auto minmax(0,1fr); column-gap:24px; padding:26px 22px 22px}
+  .tk-s-top{grid-column:1/-1}.tk-s-date{grid-row:2/4}.tk-s-wd{align-self:end; border-bottom:0; padding-bottom:0}.tk-s-rows{grid-column:1/-1; grid-template-columns:repeat(4,minmax(0,1fr))}.tk-s-no{grid-column:1/-1}
+  .tk:hover .tk-stub{transform:rotate(-1.4deg) translate(3px,5px); clip-path:polygon(0.00% calc(0% + 0.5px), 2.50% calc(0% + 2.4px), 5.00% calc(0% + 1.0px), 7.50% calc(0% + 1.9px), 10.00% calc(0% + 0.8px), 12.50% calc(0% + 3.7px), 15.00% calc(0% + 0.1px), 17.50% calc(0% + 4.5px), 20.00% calc(0% + 0.1px), 22.50% calc(0% + 4.1px), 25.00% calc(0% + 0.1px), 27.50% calc(0% + 2.0px), 30.00% calc(0% + 0.6px), 32.50% calc(0% + 6.5px), 35.00% calc(0% + 0.2px), 37.50% calc(0% + 2.8px), 40.00% calc(0% + 0.9px), 42.50% calc(0% + 7.2px), 45.00% calc(0% + 0.9px), 47.50% calc(0% + 3.9px), 50.00% calc(0% + 1.5px), 52.50% calc(0% + 1.8px), 55.00% calc(0% + 1.3px), 57.50% calc(0% + 3.2px), 60.00% calc(0% + 0.2px), 62.50% calc(0% + 2.2px), 65.00% calc(0% + 0.5px), 67.50% calc(0% + 6.4px), 70.00% calc(0% + 0.3px), 72.50% calc(0% + 5.0px), 75.00% calc(0% + 1.0px), 77.50% calc(0% + 3.7px), 80.00% calc(0% + 0.8px), 82.50% calc(0% + 1.9px), 85.00% calc(0% + 0.1px), 87.50% calc(0% + 2.7px), 90.00% calc(0% + 1.0px), 92.50% calc(0% + 4.1px), 95.00% calc(0% + 0.5px), 97.50% calc(0% + 5.0px), 100.00% calc(0% + 0.7px), 100% 100%, 0% 100%)}
+  .tk:hover .tk-main,.tk.is-torn .tk-main{clip-path:polygon(0% 0%, 100% 0%, 100.00% calc(100% - 7.3px), 97.50% calc(100% - 3.0px), 95.00% calc(100% - 7.5px), 92.50% calc(100% - 3.9px), 90.00% calc(100% - 7.0px), 87.50% calc(100% - 5.3px), 85.00% calc(100% - 7.9px), 82.50% calc(100% - 6.1px), 80.00% calc(100% - 7.2px), 77.50% calc(100% - 4.3px), 75.00% calc(100% - 7.0px), 72.50% calc(100% - 3.0px), 70.00% calc(100% - 7.7px), 67.50% calc(100% - 1.6px), 65.00% calc(100% - 7.5px), 62.50% calc(100% - 5.8px), 60.00% calc(100% - 7.8px), 57.50% calc(100% - 4.8px), 55.00% calc(100% - 6.7px), 52.50% calc(100% - 6.2px), 50.00% calc(100% - 6.5px), 47.50% calc(100% - 4.1px), 45.00% calc(100% - 7.1px), 42.50% calc(100% - 0.8px), 40.00% calc(100% - 7.1px), 37.50% calc(100% - 5.2px), 35.00% calc(100% - 7.8px), 32.50% calc(100% - 1.5px), 30.00% calc(100% - 7.4px), 27.50% calc(100% - 6.0px), 25.00% calc(100% - 7.9px), 22.50% calc(100% - 3.9px), 20.00% calc(100% - 7.9px), 17.50% calc(100% - 3.5px), 15.00% calc(100% - 7.9px), 12.50% calc(100% - 4.3px), 10.00% calc(100% - 7.2px), 7.50% calc(100% - 6.1px), 5.00% calc(100% - 7.0px), 2.50% calc(100% - 5.6px), 0.00% calc(100% - 7.5px))}
+  .tk.is-torn .tk-stub{clip-path:polygon(0.00% calc(0% + 0.5px), 2.50% calc(0% + 2.4px), 5.00% calc(0% + 1.0px), 7.50% calc(0% + 1.9px), 10.00% calc(0% + 0.8px), 12.50% calc(0% + 3.7px), 15.00% calc(0% + 0.1px), 17.50% calc(0% + 4.5px), 20.00% calc(0% + 0.1px), 22.50% calc(0% + 4.1px), 25.00% calc(0% + 0.1px), 27.50% calc(0% + 2.0px), 30.00% calc(0% + 0.6px), 32.50% calc(0% + 6.5px), 35.00% calc(0% + 0.2px), 37.50% calc(0% + 2.8px), 40.00% calc(0% + 0.9px), 42.50% calc(0% + 7.2px), 45.00% calc(0% + 0.9px), 47.50% calc(0% + 3.9px), 50.00% calc(0% + 1.5px), 52.50% calc(0% + 1.8px), 55.00% calc(0% + 1.3px), 57.50% calc(0% + 3.2px), 60.00% calc(0% + 0.2px), 62.50% calc(0% + 2.2px), 65.00% calc(0% + 0.5px), 67.50% calc(0% + 6.4px), 70.00% calc(0% + 0.3px), 72.50% calc(0% + 5.0px), 75.00% calc(0% + 1.0px), 77.50% calc(0% + 3.7px), 80.00% calc(0% + 0.8px), 82.50% calc(0% + 1.9px), 85.00% calc(0% + 0.1px), 87.50% calc(0% + 2.7px), 90.00% calc(0% + 1.0px), 92.50% calc(0% + 4.1px), 95.00% calc(0% + 0.5px), 97.50% calc(0% + 5.0px), 100.00% calc(0% + 0.7px), 100% 100%, 0% 100%)}
+  .tk-stub{touch-action:pan-x}.tk.is-pulling .tk-stub{clip-path:polygon(0.00% calc(0% + 0.5px), 2.50% calc(0% + 2.4px), 5.00% calc(0% + 1.0px), 7.50% calc(0% + 1.9px), 10.00% calc(0% + 0.8px), 12.50% calc(0% + 3.7px), 15.00% calc(0% + 0.1px), 17.50% calc(0% + 4.5px), 20.00% calc(0% + 0.1px), 22.50% calc(0% + 4.1px), 25.00% calc(0% + 0.1px), 27.50% calc(0% + 2.0px), 30.00% calc(0% + 0.6px), 32.50% calc(0% + 6.5px), 35.00% calc(0% + 0.2px), 37.50% calc(0% + 2.8px), 40.00% calc(0% + 0.9px), 42.50% calc(0% + 7.2px), 45.00% calc(0% + 0.9px), 47.50% calc(0% + 3.9px), 50.00% calc(0% + 1.5px), 52.50% calc(0% + 1.8px), 55.00% calc(0% + 1.3px), 57.50% calc(0% + 3.2px), 60.00% calc(0% + 0.2px), 62.50% calc(0% + 2.2px), 65.00% calc(0% + 0.5px), 67.50% calc(0% + 6.4px), 70.00% calc(0% + 0.3px), 72.50% calc(0% + 5.0px), 75.00% calc(0% + 1.0px), 77.50% calc(0% + 3.7px), 80.00% calc(0% + 0.8px), 82.50% calc(0% + 1.9px), 85.00% calc(0% + 0.1px), 87.50% calc(0% + 2.7px), 90.00% calc(0% + 1.0px), 92.50% calc(0% + 4.1px), 95.00% calc(0% + 0.5px), 97.50% calc(0% + 5.0px), 100.00% calc(0% + 0.7px), 100% 100%, 0% 100%)}.tk.is-pulling .tk-main{clip-path:polygon(0% 0%, 100% 0%, 100.00% calc(100% - 7.3px), 97.50% calc(100% - 3.0px), 95.00% calc(100% - 7.5px), 92.50% calc(100% - 3.9px), 90.00% calc(100% - 7.0px), 87.50% calc(100% - 5.3px), 85.00% calc(100% - 7.9px), 82.50% calc(100% - 6.1px), 80.00% calc(100% - 7.2px), 77.50% calc(100% - 4.3px), 75.00% calc(100% - 7.0px), 72.50% calc(100% - 3.0px), 70.00% calc(100% - 7.7px), 67.50% calc(100% - 1.6px), 65.00% calc(100% - 7.5px), 62.50% calc(100% - 5.8px), 60.00% calc(100% - 7.8px), 57.50% calc(100% - 4.8px), 55.00% calc(100% - 6.7px), 52.50% calc(100% - 6.2px), 50.00% calc(100% - 6.5px), 47.50% calc(100% - 4.1px), 45.00% calc(100% - 7.1px), 42.50% calc(100% - 0.8px), 40.00% calc(100% - 7.1px), 37.50% calc(100% - 5.2px), 35.00% calc(100% - 7.8px), 32.50% calc(100% - 1.5px), 30.00% calc(100% - 7.4px), 27.50% calc(100% - 6.0px), 25.00% calc(100% - 7.9px), 22.50% calc(100% - 3.9px), 20.00% calc(100% - 7.9px), 17.50% calc(100% - 3.5px), 15.00% calc(100% - 7.9px), 12.50% calc(100% - 4.3px), 10.00% calc(100% - 7.2px), 7.50% calc(100% - 6.1px), 5.00% calc(100% - 7.0px), 2.50% calc(100% - 5.6px), 0.00% calc(100% - 7.5px))}
+}
+@media (max-width:600px){
+  .tk-s-rows{grid-template-columns:1fr 1fr!important}
+  .tk-grid{grid-template-columns:1fr 1fr}.tk-b{grid-column:1/-1; grid-row:2; border-top:1.5px solid #102447}.tk-cell + .tk-cell.tk-b{border-left:0}
+  .tk-b p{flex-direction:column; gap:2px}
+}
+/* ---------- end ticket ---------- */
+/* the grid */
+.ls-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px}
+.ls-card{display:flex; flex-direction:column; padding:12px 12px 18px; border-radius:20px; background:#fff; border:1px solid #D9E2EC; animation:libIn .45s cubic-bezier(.16,1,.3,1) backwards; transition:transform .35s cubic-bezier(.16,1,.3,1), box-shadow .35s, border-color .35s}
+.ls-card[hidden]{display:none}
+.ls-card:hover{transform:translateY(-4px); border-color:#C9D6EE; box-shadow:0 24px 40px -28px rgba(16,36,71,.45)}
+.ls-cb{display:flex; flex-direction:column; gap:8px; padding:14px 6px 0; flex:1}
+.ls-cb small{font-size:12.5px; font-weight:700; color:#1C4599}
+.ls-cb b{font:800 1.1rem/1.28 var(--font); letter-spacing:-.01em; color:#102447}
+.ls-card:hover .ls-cb b{color:#1C4599}
+.ls-cb .lib-rm{margin-top:auto}
+.ls-card:focus-visible{outline:2px solid #1C4599; outline-offset:4px}
+/* one session */
+.ls-one{padding-bottom:0}
+.ls-tag{display:inline-flex; align-items:center; gap:8px; font-size:12px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:#1C4599; background:#EEF4FD; border-radius:50px; padding:6px 12px}
+.ls-tag.up{color:#B92A23; background:#FDECEB}
+.ls-h1{font-size:var(--fs-h1)!important; line-height:var(--lh-h1); letter-spacing:-.03em; max-width:22em; margin:16px 0 14px!important;font-weight:800}
+.ls-meta{display:flex; flex-wrap:wrap; gap:10px; margin:0}
+.ls-meta span{display:inline-flex; align-items:center; gap:8px; font-size:14px; font-weight:700; color:#102447; background:#fff; border:1px solid #D9E2EC; border-radius:50px; padding:8px 14px}
+.ls-meta svg{width:16px; height:16px; fill:none; stroke:#1C4599; stroke-width:2; stroke-linecap:round; stroke-linejoin:round}
+.ls-meta span:last-child svg path[d^="M8 5"]{fill:#1C4599; stroke:none}
+.ls-body{display:grid; grid-template-columns:minmax(0,1fr) minmax(320px,400px); gap:clamp(28px,5vw,64px); align-items:start}
+.ls-copy{font-size:16.5px; line-height:1.7; color:#334155; max-width:40em}
+.ls-copy p{margin:0 0 16px}
+.ls-copy > p:first-child{font-size:clamp(1.1rem,1rem + .4vw,1.3rem); line-height:1.5; font-weight:600; color:#102447}
+.ls-copy h2{font:800 1.4rem/1.2 var(--font); color:#102447; letter-spacing:-.015em; margin:32px 0 14px}
+.ls-learn{list-style:none; margin:0 0 18px; padding:0; display:grid; gap:10px}
+.ls-learn li{position:relative; padding:14px 16px 14px 50px; border-radius:14px; background:#fff; border:1px solid #D9E2EC; color:#102447; font-weight:600; line-height:1.5}
+.ls-learn li::before{content:""; position:absolute; left:16px; top:15px; width:22px; height:22px; border-radius:50%; background:#1C4599 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12l4 4 8-9'/%3E%3C/svg%3E") center/13px no-repeat}
+.ls-speakers{display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:12px}
+.ls-spk{display:flex; align-items:center; gap:14px; padding:14px; border-radius:16px; background:#fff; border:1px solid #D9E2EC}
+.ls-spk img{width:56px; height:56px; border-radius:50%; object-fit:cover; flex:none; background:#EEF4FD}
+.ls-spk > span{display:flex; flex-direction:column; line-height:1.35}.ls-spk b{font-size:15.5px; color:#102447}.ls-spk small{font-size:13px; color:#627188}
+/* the form card */
+.ls-side{position:sticky; top:calc(var(--header-h) + 18px)}
+.ls-card-f{border-radius:24px; background:#fff; border:1px solid #D9E2EC; box-shadow:0 30px 50px -40px rgba(16,36,71,.5); overflow:hidden}
+.ls-f-th{position:relative; display:block; aspect-ratio:320/150; overflow:hidden; background:#DCE8F8}
+.ls-f-th img{width:100%; height:100%; object-fit:cover}
+.ls-f-th .ls-play{display:none}
+.ls-form{display:grid; grid-template-columns:1fr 1fr; gap:12px; padding:22px}
+.ls-form h2{grid-column:1/-1; margin:0 0 4px; font:800 1.25rem/1.2 var(--font); color:#102447}
+.ls-f{position:relative}.ls-f.full{grid-column:1/-1}
+.ls-f input{width:100%; height:54px; padding:20px 14px 6px; border-radius:12px; border:1px solid #D9E2EC; background:#F8FAFE; font:600 15px "Open Sans",sans-serif; color:#102447; outline:0; transition:border-color .2s, box-shadow .2s, background .2s}
+.ls-f label{position:absolute; left:15px; top:17px; font-size:14.5px; font-weight:600; color:#627188; pointer-events:none; transition:transform .2s, font-size .2s, top .2s}
+.ls-f input:focus{border-color:#1C4599; background:#fff; box-shadow:0 0 0 3px rgba(28,69,153,.12)}
+.ls-f input:focus + label,.ls-f input:not(:placeholder-shown) + label{top:8px; font-size:11.5px; color:#1C4599}
+.ls-f.is-bad input{border-color:#E5372F; background:#FFF8F7}
+.ls-f.is-bad label{color:#B92A23}
+.ls-err{grid-column:1/-1; margin:0; font-size:13px; font-weight:700; color:#B92A23}
+.ls-go{grid-column:1/-1; width:100%; justify-content:center; margin-top:4px}
+.ls-legal{grid-column:1/-1; margin:0; font-size:12.5px; color:#627188}.ls-legal a{color:#1C4599; text-decoration:underline}
+.ls-done{padding:26px 22px 28px; text-align:center; outline:0}
+.ls-tick{display:grid; place-items:center; width:58px; height:58px; margin:0 auto 14px; border-radius:50%; background:#1C4599; animation:lsPop .5s cubic-bezier(.16,1,.3,1)}
+.ls-tick svg{width:28px; height:28px; fill:none; stroke:#fff; stroke-width:3; stroke-linecap:round; stroke-linejoin:round; stroke-dasharray:24; stroke-dashoffset:24; animation:lsDraw .5s .2s forwards}
+@keyframes lsPop{from{transform:scale(.6); opacity:0}} @keyframes lsDraw{to{stroke-dashoffset:0}}
+.ls-done b{display:block; font:800 1.1rem/1.4 var(--font); color:#102447}
+.ls-watch{display:inline-flex; align-items:center; gap:12px; margin-top:16px; font-weight:800; color:#1C4599}
+.ls-watch .ls-play{position:static; margin:0; width:40px; height:40px; background:#1C4599}.ls-watch .ls-play svg{fill:#fff; width:16px}
+.ls-more{margin-top:clamp(56px,8vh,90px)}
+.ls-more-h{display:flex; justify-content:space-between; align-items:baseline; margin-bottom:16px}
+.ls-more-h h2{margin:0; font:800 1.5rem/1.2 var(--font); color:#102447}
+@media (prefers-reduced-motion: reduce){ .ls-card,.ls-tick,.ls-tick svg{animation:none} .ls-tick svg{stroke-dashoffset:0} .ls-now i,.ls-tag.up i{animation:none} }
+@media (max-width:980px){ .ls-grid{grid-template-columns:repeat(2,minmax(0,1fr))} .ls-body{grid-template-columns:1fr} .ls-side{position:static; max-width:520px} }
+@media (max-width:820px){ }
+@media (max-width:600px){ .ls-grid{grid-template-columns:1fr} .ls-cd > span{min-width:0; flex:1} .ls-form{grid-template-columns:1fr} }
+/* ---------- minimal session covers (no photos): the date set big, a kind label and the Lepide mark ---------- */
+.ls-cv{position:relative; display:flex; flex-direction:column; justify-content:space-between; aspect-ratio:320/205; padding:7% 7.5%; border-radius:12px; overflow:hidden; container-type:inline-size; background:#1C4599; color:#fff}
+.ls-cv.ls-f-th{aspect-ratio:320/150; border-radius:0}
+.ls-cv.k-rec{background:#EEF5FC; color:#102447}
+.ls-cv.k-tour{background:#102447}
+.ls-cv::after{content:""; position:absolute; right:-18%; top:-30%; width:62%; aspect-ratio:1; border-radius:50%; border:1px solid currentColor; opacity:.12; transition:transform .8s cubic-bezier(.16,1,.3,1)}
+a:hover .ls-cv::after{transform:scale(1.12)}
+.cv-top{position:relative; display:flex; justify-content:space-between; align-items:center; font-size:max(10px,3.4cqw); font-weight:800; letter-spacing:.18em; text-transform:uppercase; color:#A6D9F5}
+.k-rec .cv-top{color:#1C4599}
+.cv-top .tk-mark{width:max(16px,6.5cqw); height:max(16px,6.5cqw); color:currentColor}
+.k-up .cv-top .tk-mark,.k-tour .cv-top .tk-mark{color:#fff}
+.cv-live{display:inline-block; width:.62em; height:.62em; margin-right:.6em; border-radius:50%; background:#E5372F; vertical-align:.05em; animation:lsPulse 1.6s infinite}
+.cv-d{position:relative; display:flex; align-items:flex-end; gap:3.5cqw}
+.cv-d > b{font:800 31cqw/.76 var(--font); letter-spacing:-.06em}
+.cv-d span{display:flex; flex-direction:column; gap:1.4cqw; padding-bottom:1.4cqw}.cv-d span b{font:800 6.4cqw/1 var(--font); letter-spacing:.06em}
+.cv-d span b + b{color:#A6D9F5}.k-rec .cv-d span b + b{color:#1C4599}
+.cv-word > b{font-size:22cqw}
+.ls-f-th .cv-d > b{font-size:24cqw}.ls-f-th .cv-d span b{font-size:5.4cqw}
+.cv-play{position:absolute; right:7.5%; bottom:9%; display:grid; place-items:center; width:15cqw; height:15cqw; border-radius:50%; background:#1C4599; transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.k-tour .cv-play{background:#fff}.k-tour .cv-play svg{fill:#102447}
+.cv-play svg{width:42%; height:42%; fill:#fff; margin-left:8%}
+a:hover .cv-play{transform:scale(1.1)}
+@media (prefers-reduced-motion: reduce){ .cv-live{animation:none} .ls-cv::after,.cv-play{transition:none} }
+/* ---------- end covers ---------- */
+
+/* sidebar cover as a video thumbnail (tools/ls_thumbnails.py): title, date, presenters, play */
+.ls-tn{position:relative; display:block; aspect-ratio:16/9; overflow:hidden; container-type:inline-size; color:#fff;
+  background:radial-gradient(60% 90% at 88% 30%,rgba(46,152,212,.55),transparent 70%), radial-gradient(50% 60% at 0% 100%,rgba(28,69,153,.9),transparent 70%), linear-gradient(135deg,#132C7A,#102447 70%)}
+.ls-tn::before{content:""; position:absolute; right:-6cqw; top:50%; width:58cqw; aspect-ratio:1; border-radius:50%; transform:translateY(-50%);
+  background:repeating-radial-gradient(circle,transparent 0 5.6cqw,rgba(255,255,255,.07) 5.6cqw calc(5.6cqw + 1px))}
+.tn-copy{position:absolute; inset:0 auto 0 0; z-index:1; display:flex; flex-direction:column; gap:2.6cqw; width:60%; padding:5.6cqw 0 7.5cqw 6cqw}
+.tn-k{display:inline-flex; align-items:center; gap:1.8cqw; font:800 max(10px,2.7cqw)/1 "Open Sans",sans-serif; letter-spacing:.16em; text-transform:uppercase; color:#AFC8F5}
+.tn-k i{flex:none; width:max(7px,1.9cqw); height:max(7px,1.9cqw); border-radius:50%; background:#FF5A5F; box-shadow:0 0 0 max(3px,.9cqw) rgba(255,90,95,.22)}
+.k-up .tn-k i{background:#3DDC97; box-shadow:0 0 0 max(3px,.9cqw) rgba(61,220,151,.22)}
+.k-tour .tn-k i{background:#7FB0FF; box-shadow:0 0 0 max(3px,.9cqw) rgba(127,176,255,.25)}
+.tn-t{display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3; overflow:hidden; font:800 max(14px,4.3cqw)/1.18 var(--font); letter-spacing:-.012em; color:#fff; text-wrap:balance}
+.tn-m{display:flex; flex-direction:column; gap:.8cqw; margin-top:auto; font:600 max(11px,3cqw)/1.2 "Open Sans",sans-serif}
+.tn-date{font-weight:800; color:#fff}
+.tn-who{color:#9FB6E0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.tn-ppl{position:absolute; z-index:1; right:7cqw; top:50%; display:flex; align-items:center; transform:translateY(-46%)}
+.tn-ppl img{display:block; width:29cqw; height:29cqw; border-radius:50%; object-fit:cover; object-position:50% 20%; background:#fff; border:max(3px,.9cqw) solid #fff; box-shadow:0 18px 30px -16px rgba(0,0,0,.6)}
+.tn-ppl.n2 img{width:22cqw; height:22cqw}
+.tn-ppl.n2 img + img{margin-left:-6cqw; margin-top:12cqw}
+.tn-ppl.n3 img{width:15cqw; height:15cqw}
+.tn-ppl.n3 img + img{margin-left:-4cqw}
+.ls-tn:has(.n3) .tn-copy{width:52%}
+.tn-ppl.n3{right:5cqw}
+.tn-ppl.n3 img:nth-child(2){margin-top:11cqw}
+.tn-play{position:absolute; left:-4cqw; bottom:-1cqw; display:grid; place-items:center; width:12cqw; height:12cqw; border-radius:50%; background:#fff; box-shadow:0 10px 22px -8px rgba(0,0,0,.55), 0 0 0 max(4px,1.4cqw) rgba(255,255,255,.18)}
+.tn-play svg{width:44%; height:44%; margin-left:9%; fill:#102447}
+.tn-ppl.n0 .tn-play{position:static}
+.tn-mark{position:absolute; z-index:1; right:5cqw; top:5cqw; line-height:0}
+.tn-mark .tk-mark{width:max(14px,4.6cqw); height:max(14px,4.6cqw); color:#fff; opacity:.9}
+.tn-bar{position:absolute; left:0; right:0; bottom:0; height:max(3px,.9cqw); background:rgba(255,255,255,.14)}
+
+/* session cards: date left, presenters as tilted prints right (tools/ls_card_thumbs.py) */
+.ls-pt{container-type:inline-size; color:#102447; background:linear-gradient(150deg,#F3F7FE,#DFE9FB)}
+.ls-pt.k-up{color:#fff; background:radial-gradient(70% 90% at 90% 20%,rgba(46,152,212,.5),transparent 70%), #1C4599}
+.ls-pt.k-tour{color:#fff; background:radial-gradient(70% 90% at 90% 20%,rgba(46,152,212,.35),transparent 70%), #102447}
+.ls-pt::before{content:""; position:absolute; right:-12cqw; bottom:-30cqw; width:75cqw; aspect-ratio:1; border-radius:50%; background:currentColor; opacity:.05}
+.pt-k{position:absolute; left:7cqw; top:7cqw; display:inline-flex; align-items:center; gap:2cqw; font:800 max(10px,3.2cqw)/1 "Open Sans",sans-serif; letter-spacing:.16em; text-transform:uppercase; color:#1C4599}
+.k-up .pt-k,.k-tour .pt-k{color:#BFD6FF}
+.pt-k i{width:max(7px,2.2cqw); height:max(7px,2.2cqw); border-radius:50%; background:#FF5A5F; box-shadow:0 0 0 max(3px,1cqw) rgba(255,90,95,.2)}
+.k-up .pt-k i{background:#3DDC97; box-shadow:0 0 0 max(3px,1cqw) rgba(61,220,151,.25); animation:pt-pulse 2s ease-out infinite}
+.k-tour .pt-k i{background:#7FB0FF; box-shadow:0 0 0 max(3px,1cqw) rgba(127,176,255,.25)}
+@keyframes pt-pulse{50%{box-shadow:0 0 0 max(5px,1.8cqw) rgba(61,220,151,0)}}
+.pt-d{position:absolute; left:7cqw; bottom:8cqw; display:flex; align-items:flex-end; gap:2.6cqw}
+.pt-d > b{font:800 22cqw/.76 var(--font); letter-spacing:-.06em}
+.pt-d span{display:flex; flex-direction:column; gap:1.2cqw; padding-bottom:1cqw}
+.pt-d span b{font:800 5cqw/1 var(--font); letter-spacing:.06em; text-transform:uppercase}
+.pt-d span b + b{color:#1C4599}.k-up .pt-d span b + b,.k-tour .pt-d span b + b{color:#9FC2FF}
+.pt-word .pt-d > b{font-size:15cqw}
+.pt-ppl{position:absolute; right:7cqw; top:8cqw; bottom:8cqw; width:38cqw}
+.ls-th .pt-ppl img{position:absolute; inset:auto; top:0; right:0; width:34cqw; height:43cqw; border-radius:3.5cqw; object-fit:cover; object-position:50% 18%; background:#fff;
+  border:max(3px,1.1cqw) solid #fff; box-shadow:0 16px 26px -14px rgba(16,36,71,.55); transform:rotate(4deg); transition:transform .6s cubic-bezier(.16,1,.3,1)}
+.ls-th .pt-ppl.n2 img{width:27cqw; height:35cqw}
+.ls-th .pt-ppl.n2 img:first-child{top:auto; bottom:0; right:auto; left:0; transform:rotate(-6deg); z-index:1}
+.ls-th .pt-ppl.n3 img{width:22cqw; height:29cqw}
+.ls-th .pt-ppl.n3 img:nth-child(1){top:auto; bottom:2cqw; right:auto; left:-4cqw; transform:rotate(-8deg); z-index:1}
+.ls-th .pt-ppl.n3 img:nth-child(2){top:-2cqw; right:9cqw; transform:rotate(2deg)}
+.ls-th .pt-ppl.n3 img:nth-child(3){top:auto; bottom:4cqw; right:-2cqw; transform:rotate(9deg); z-index:2}
+a:hover .ls-th .pt-ppl img{transform:rotate(0) translateY(-1cqw)}
+.pt-play{position:absolute; z-index:3; left:-2cqw; top:50%; display:grid; place-items:center; width:13cqw; height:13cqw; margin-top:-6.5cqw; border-radius:50%; background:#1C4599;
+  box-shadow:0 10px 20px -8px rgba(16,36,71,.6), 0 0 0 max(4px,1.3cqw) rgba(255,255,255,.7); transition:transform .35s cubic-bezier(.16,1,.3,1)}
+.k-tour .pt-play{background:#fff}.k-tour .pt-play svg{fill:#102447}
+.pt-play svg{width:42%; height:42%; margin-left:8%; fill:#fff}
+.pt-ppl.n2 .pt-play,.pt-ppl.n3 .pt-play{left:auto; right:-3cqw; top:auto; bottom:-2cqw; margin:0}
+.pt-ppl.n0 .pt-play{left:auto; right:0; top:auto; bottom:0; margin:0}
+a:hover .pt-play{transform:scale(1.1)}
+@media (prefers-reduced-motion: reduce){ .ls-th .pt-ppl img,.pt-play{transition:none} .k-up .pt-k i{animation:none} }

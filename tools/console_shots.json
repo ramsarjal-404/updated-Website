@@ -1,0 +1,138 @@
+[
+ {
+  "file": "lepide-identify-1.svg",
+  "source": "https://www.lepide.com/imagesrd/updated-screenshots/classified-files.jpg",
+  "module": "identify",
+  "crumb": [
+   "Home",
+   "Lepide Identify",
+   "Reports",
+   "File Server",
+   "Classified Files (File Server)"
+  ],
+  "title": "Classified Files (File Server)",
+  "desc": "Shows all files classified with sensitive data patterns.",
+  "chips": [
+   [
+    "File Server(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "File Path",
+   "Content Type(s)",
+   "Compliance",
+   "Classification Date Time"
+  ],
+  "widths": [
+   "20%",
+   "27%",
+   "31%",
+   "22%"
+  ],
+  "rows": [
+   [
+    "912.608.010.59",
+    "German passport number",
+    "General Data Protection Regulation",
+    "17-10-2023 16:10:28"
+   ],
+   [
+    "DCD01",
+    "Credit Card - American Express",
+    "CCPA",
+    "21-01-2025 11:38:12"
+   ],
+   [
+    "DCD01",
+    "Sexual Orientation",
+    "CCPA",
+    "04-10-2023 10:15:48"
+   ],
+   [
+    "DCD01",
+    "Credit Card - American Express",
+    "CCPA",
+    "16-01-2024 12:51:07"
+   ],
+   [
+    "912.608.010.59",
+    "German passport number",
+    "General Data Protection Regulation",
+    "12-01-2024 06:25:21"
+   ]
+  ]
+ },
+ {
+  "file": "lepide-auditor-2b.svg",
+  "source": "(none on the live site: the page's own sample data, assets/auditor.js)",
+  "module": "auditor",
+  "crumb": [
+   "Home",
+   "Lepide Auditor",
+   "Reports",
+   "Active Directory",
+   "Deleted Objects (Active Directory)"
+  ],
+  "title": "Deleted Objects (Active Directory)",
+  "desc": "Shows objects deleted from Active Directory and lets you restore them.",
+  "chips": [
+   [
+    "Domain(s)",
+    "All"
+   ]
+  ],
+  "cols": [
+   "Object",
+   "Deleted By",
+   "Type",
+   "Deleted At",
+   "Action"
+  ],
+  "widths": [
+   "22%",
+   "22%",
+   "18%",
+   "20%",
+   "18%"
+  ],
+  "rows": [
+   [
+    "OU=Contractors",
+    "lpde4\\Neal.Gamby",
+    "Organizational unit",
+    "05-11-2026 09:12:40",
+    {
+     "link": "Restore"
+    }
+   ],
+   [
+    "Kelly.Maxwell",
+    "lpde4\\Paul.Allen",
+    "User",
+    "04-11-2026 17:48:03",
+    {
+     "link": "Restore"
+    }
+   ],
+   [
+    "SG-Finance-Read",
+    "lpde4\\Ash.Williams",
+    "Security group",
+    "04-11-2026 11:20:16",
+    {
+     "link": "Restore"
+    }
+   ],
+   [
+    "Default Domain Policy link",
+    "lpde4\\Marty.Byrde",
+    "Group Policy",
+    "03-11-2026 08:05:51",
+    {
+     "link": "Restore"
+    }
+   ]
+  ]
+ }
+]

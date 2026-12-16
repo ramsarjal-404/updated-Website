@@ -1,0 +1,134 @@
+/* "All posts" / "All guides" index on the listings, and the results on search.html (tools/build_index.py, assets/post-index.js). */
+.pi{margin-top:clamp(56px,8vh,96px); scroll-margin-top:calc(var(--header-h) + 12px)}
+.pi-head{display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:6px 24px; margin-bottom:10px}
+.pi-h{margin:0; font-size:clamp(1.6rem,1.1rem + 1.4vw,2.2rem); font-weight:800; letter-spacing:-.022em; color:var(--ink)}
+.pi-sub{margin:0; font-size:15px; color:var(--muted)}
+.pi .lib-tabs button[aria-pressed="true"],.sr-tabs button[aria-pressed="true"]{background:#102447}
+.pi-tools{display:flex; flex-wrap:wrap; gap:10px; align-items:center}
+.pi-sortw{position:relative; display:inline-flex}
+.pi-sortw::after{content:""; position:absolute; right:18px; top:50%; width:8px; height:8px; margin-top:-6px; border:solid #1C4599; border-width:0 2px 2px 0; transform:rotate(45deg); pointer-events:none}
+.pi-sort{appearance:none; -webkit-appearance:none; height:50px; padding:0 44px 0 18px; border-radius:50px; border:1px solid #D9E2EC; background:#fff; box-shadow:0 10px 24px -18px rgba(16,36,71,.35);
+  font:700 14px var(--font); color:#102447; cursor:pointer}
+.pi-sort:focus-visible{outline:2px solid #1C4599; outline-offset:2px}
+.pi-count{margin:16px 0 8px; font-size:13.5px; font-weight:700; color:#627188}
+.pi-count:focus{outline:none}
+.pi-list{list-style:none; margin:0; padding:0; border-top:1px solid var(--line)}
+.pi-row{border-bottom:1px solid var(--line); content-visibility:auto; contain-intrinsic-size:auto 112px}   /* rows off screen aren't laid out or drawn until scrolled to: the full list is in the page for search and for readers without JavaScript */
+.pi-row[hidden]{display:none}
+.pi-row a{display:grid; grid-template-columns:168px minmax(0,1fr) 22px; column-gap:28px; row-gap:4px; padding:20px 12px; border-radius:12px; text-decoration:none; color:inherit;
+  transition:background var(--dur-fast) var(--ease-std)}
+.pi-row a:hover{background:#fff}
+.pi-row a:focus-visible{outline:2px solid var(--brand); outline-offset:-2px}
+.pi-meta{grid-row:1 / span 2; display:flex; flex-direction:column; align-items:flex-start; gap:7px; font-size:13px; font-weight:600; color:#627188}
+.pi-tp{font-size:11.5px; font-weight:800; letter-spacing:.03em; color:var(--brand); background:#EEF5FC; border-radius:50px; padding:3px 10px}
+.pi-t{font-size:17px; font-weight:700; line-height:1.35; color:var(--ink); text-wrap:pretty}
+.pi-row a:hover .pi-t{color:var(--brand)}
+.pi-d{font-size:14.5px; line-height:1.55; color:var(--fg); max-width:78ch}
+.pi-row svg{grid-column:3; grid-row:1 / span 2; align-self:center; width:20px; height:20px; fill:none; stroke:var(--brand); stroke-width:2; stroke-linecap:round; stroke-linejoin:round; opacity:.55;
+  transition:transform var(--dur-fast) var(--ease-out), opacity var(--dur-fast)}
+.pi-row a:hover svg{opacity:1; transform:translateX(3px)}
+.pi-t mark,.sr-list mark{background:#FFE7A3; color:inherit; border-radius:3px; padding:0 1px}
+.pi-empty,.sr-empty{padding:36px 0; text-align:center; color:var(--fg)}
+.pi-empty p,.sr-empty p{margin:0 0 12px}
+.pi-empty-t{font-weight:700; color:var(--ink)}
+.pi-clear{appearance:none; border:1px solid var(--line-strong); background:#fff; border-radius:50px; padding:10px 18px; font:700 14px var(--font); color:var(--brand); cursor:pointer}
+.pi-site{margin-left:10px; font-weight:700; color:var(--brand)}
+.pi-pages{display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:6px; margin-top:28px}
+.pi-pages[hidden]{display:none}
+.pi-pages button{min-width:44px; height:44px; padding:0 12px; border-radius:50px; border:1px solid #D9E2EC; background:#fff; font:700 14px var(--font); color:#102447; cursor:pointer}
+.pi-pages button:hover:not(:disabled){border-color:#1C4599; color:#1C4599}
+.pi-pages button[aria-current="page"]{background:#102447; border-color:#102447; color:#fff}
+.pi-pages button:disabled{opacity:.4; cursor:default}
+.pi-pages button:focus-visible{outline:2px solid #1C4599; outline-offset:2px}
+.pi-pages span{padding:0 4px; color:#627188; font-weight:700}
+.pi-latest{margin-bottom:8px}
+
+/* search.html */
+.sr{padding-block:calc(var(--header-h) + clamp(36px,6vh,64px)) clamp(72px,11vh,120px)}
+.sr h1{margin:14px 0 20px; font-size:var(--fs-h1); line-height:var(--lh-h1); letter-spacing:-.03em; font-weight:800}
+.sr-form{display:flex; gap:10px; flex-wrap:wrap; max-width:760px; margin-bottom:22px}
+.sr-box{flex:1; min-width:min(100%,280px); height:56px}
+.sr-box input{font-size:16px}
+.sr-form .btn{height:56px}
+.sr-tabs{margin-bottom:4px}
+.sr-tabs:empty{display:none}
+.sr-list .pi-row a{grid-template-columns:150px minmax(0,1fr) 22px}
+.sr-list .pi-t mark{background:#FFE7A3}
+
+@media (max-width:760px){
+  .pi-bar{position:static}
+  .pi-tools{width:100%}
+  .pi-tools .lib-srch{flex:1; min-width:0}
+  .pi-row a,.sr-list .pi-row a{grid-template-columns:minmax(0,1fr); padding:16px 4px; row-gap:6px}
+  .pi-meta{grid-row:auto; flex-direction:row; flex-wrap:wrap; align-items:center; gap:6px 12px}
+  .pi-row svg{display:none}
+  .pi-t{font-size:16.5px}
+  .pi-d{font-size:14px}
+}
+
+/* search and sort on the first row (searching is the main job), topics under them */
+.pi-bar{position:static; flex-wrap:wrap; justify-content:flex-start; gap:12px; margin-top:18px}
+.pi-tools{order:-1; flex:1 1 100%; flex-wrap:nowrap}
+.pi-tools .lib-srch{flex:1; min-width:0; max-width:640px; height:52px}
+.pi-tools .lib-srch input{font-size:15px}
+@media (max-width:760px){
+  .pi-sort{padding:0 36px 0 14px; font-size:13.5px}
+  .pi-sortw::after{right:15px}
+  .pi-tools .lib-srch{padding:0 14px}
+}
+
+/* author pages (tools/build_index.py) */
+.au-who{display:flex; align-items:center; gap:22px; margin:18px 0 0}
+.au-who img{flex:none; width:96px; height:96px; border-radius:50%; object-fit:cover; background:#EEF3FB; box-shadow:0 0 0 4px #fff, 0 14px 30px -16px rgba(16,36,71,.5)}
+.au-who h1{margin:4px 0 6px}
+.au-n{margin:0; font-size:15px; font-weight:600; color:var(--muted)}
+.au-bio{max-width:62ch; margin:20px 0 0; font-size:16px; line-height:1.65; color:var(--fg)}
+.au-page .pi{margin-top:clamp(36px,6vh,56px)}
+@media (max-width:560px){ .au-who{flex-direction:column; align-items:flex-start; gap:14px} .au-who img{width:76px; height:76px} }
+
+/* topic hubs (tools/topics.py, tools/build_index.py) */
+.tp-row{display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin:14px 0 4px}
+.tp-row span{font-size:12px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--muted); margin-right:4px}
+.tp-row a{display:inline-flex; align-items:center; min-height:36px; padding:0 14px; border-radius:50px; border:1px solid #D5DEEE; background:#fff; font-size:13.5px; font-weight:700; color:#102447; text-decoration:none}
+.tp-row a:hover{border-color:#1C4599; color:#1C4599}
+.tp-row a[aria-current]{background:#102447; border-color:#102447; color:#fff}
+.tp-lede{max-width:60ch; margin:0 0 8px; font-size:var(--fs-intro); line-height:var(--lh-body); color:var(--fg);font-weight:400}
+.tp-h{margin:clamp(36px,6vh,56px) 0 14px; font-size:13px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; color:var(--muted)}
+.tp-cards{display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:12px}
+.tp-card{display:flex; flex-direction:column; gap:4px; padding:18px 20px; border-radius:16px; background:#fff; border:1px solid var(--line); text-decoration:none; color:inherit; transition:border-color var(--dur-fast), transform var(--dur-fast) var(--ease-out)}
+.tp-card:hover{border-color:#1C4599; transform:translateY(-2px)}
+.tp-card small{font-size:11.5px; font-weight:800; letter-spacing:.06em; text-transform:uppercase; color:var(--brand)}
+.tp-card b{font-size:16px; line-height:1.3; color:var(--ink)}
+.tp-card span{font-size:13.5px; line-height:1.5; color:var(--muted)}
+.pi .tp-row{margin:0 0 10px}
+
+/* dated index: the day large in its own column, topic and reading time above the title */
+.pi-row a{grid-template-columns:96px max-content minmax(0,1fr) 44px; column-gap:0; row-gap:0; align-items:center; padding:22px 8px}
+.pi-meta{display:contents}
+.pi-meta time{grid-column:1; grid-row:1 / span 3; align-self:center; margin-right:28px; text-align:center; font-size:12px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:#627188; line-height:1.2}
+.pi-meta time b{display:block; margin-bottom:6px; font:800 2.6rem/1 var(--font); letter-spacing:-.03em; color:var(--ink)}
+.pi-ic{grid-column:1; grid-row:1 / span 3; align-self:center; justify-self:center; margin-right:28px; display:grid; place-items:center; width:58px; height:58px; border-radius:16px; background:#EEF5FC; color:var(--brand)}
+.pi-row .pi-ic svg{grid-column:auto; grid-row:auto; justify-self:center; align-self:center; margin:0; width:26px; height:26px; padding:0; border:0; border-radius:0; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; opacity:1; transform:none}
+.pi-row a:hover .pi-ic svg{background:none; stroke:currentColor}
+.pi-tp{grid-column:2; grid-row:1; padding:0; background:none; border-radius:0; font-size:11.5px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--pi-c,var(--brand))}
+.pi-meta > span:not(.pi-tp):not(.pi-ic){grid-column:3; grid-row:1; font-size:12px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:var(--pi-c,var(--brand))}
+.pi-meta > span:not(.pi-tp):not(.pi-ic)::before{content:"·"; margin:0 8px}
+.pi-t{grid-column:2 / 4; grid-row:2; margin:6px 0; font:800 1.3rem/1.25 var(--font); letter-spacing:-.015em}
+.pi-d{grid-column:2 / 4; grid-row:3; font-size:15px}
+.pi-row svg{grid-column:4; grid-row:1 / span 3; justify-self:end; box-sizing:content-box; width:18px; height:18px; padding:12px; border-radius:50%; border:1px solid #C9D6EE; opacity:1; transition:background var(--dur-fast), border-color var(--dur-fast), stroke var(--dur-fast)}
+.pi-row a:hover svg{transform:none; background:var(--brand); border-color:var(--brand); stroke:#fff}
+.pi-row[data-topic="Access Management"]{--pi-c:#0F6E56}
+.pi-row[data-topic="Compliance"]{--pi-c:#6A3FB5}
+.pi-row[data-topic="Audit &amp; Visibility"],.pi-row[data-topic="Audit & Visibility"]{--pi-c:#A64300}
+.pi-row[data-topic="Ransomware"]{--pi-c:#C9221B}
+@media (max-width:640px){
+  .pi-row a,.sr-list .pi-row a{grid-template-columns:62px max-content minmax(0,1fr); padding:18px 4px}   /* .sr-list: the search page's own rule was cancelling the date column on phones */
+  .pi-meta time{margin-right:14px; font-size:12px}
+  .pi-meta time b{font-size:1.9rem}
+  .pi-ic{width:44px; height:44px; margin-right:14px; border-radius:12px}
+  .pi-row .pi-ic svg{width:21px; height:21px}
+  .pi-t{font-size:1.1rem}
+  .pi-d{font-size:14px}
+  .pi-row svg{display:none}
+  .pi-row .pi-ic svg{display:block}
+}

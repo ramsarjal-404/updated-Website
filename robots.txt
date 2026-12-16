@@ -1,0 +1,33 @@
+# Lepide website concept: a design prototype, not the live site (https://www.lepide.com).
+# It must stay out of search results so it never competes with lepide.com as duplicate content.
+#
+# How: every page carries <meta name="robots" content="noindex, nofollow">.
+# Search engines are allowed to fetch the pages on purpose, so they can read that rule and keep the pages out of
+# their index. (Blocking them here would hide the rule, and a linked page could still be listed by its address.)
+User-agent: *
+Allow: /
+
+# AI crawlers ignore noindex, so they are blocked from the whole prototype.
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ChatGPT-User
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /

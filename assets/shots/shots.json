@@ -1,0 +1,839 @@
+{
+ "lepide-identify-2.svg": {
+  "page": "lepide-identify.html",
+  "alt": "Screenshot of the Lepide console: Satisfy DSARs with eDiscovery (eDiscovery search)",
+  "bw": 707.2,
+  "bh": 324.8,
+  "l": 28,
+  "t": 28,
+  "W": 764,
+  "H": 381
+ },
+ "lepide-identify-1.svg": {
+  "page": "lepide-identify.html",
+  "alt": "Screenshot of the Lepide console: Persistent data classification (New document)",
+  "bw": 707.2,
+  "bh": 588.2,
+  "l": 28,
+  "t": 28,
+  "W": 764,
+  "H": 645
+ },
+ "active-directory-auditing-4.svg": {
+  "page": "active-directory-auditing.html",
+  "alt": "Screenshot of the Lepide console: Compare Group Policy changes instantly (Default Domain Policy, Monday 09:00, Today 10:07)",
+  "bw": 640,
+  "bh": 287.6,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 344
+ },
+ "active-directory-auditing-3.svg": {
+  "page": "active-directory-auditing.html",
+  "alt": "Screenshot of the Lepide console: Audit user behavior in Active Directory (Logon activity: Kelly.Maxwell)",
+  "bw": 640,
+  "bh": 335.1,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 392
+ },
+ "active-directory-auditing-2.svg": {
+  "page": "active-directory-auditing.html",
+  "alt": "Screenshot of the Lepide console: Audit the state of your Active Directory (State of Active Directory)",
+  "bw": 640,
+  "bh": 280,
+  "l": 28,
+  "t": 28,
+  "W": 711,
+  "H": 341
+ },
+ "active-directory-auditing-1.svg": {
+  "page": "active-directory-auditing.html",
+  "alt": "Screenshot of the Lepide console: Audit Active Directory changes and events (All Active Directory changes)",
+  "bw": 640,
+  "bh": 310.2,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 367
+ },
+ "entra-id-auditing-4.svg": {
+  "page": "entra-id-auditing.html",
+  "alt": "Screenshot of the Lepide console: Privileged user/group monitoring (Privileged group changes)",
+  "bw": 640,
+  "bh": 310.2,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 367
+ },
+ "entra-id-auditing-3.svg": {
+  "page": "entra-id-auditing.html",
+  "alt": "Screenshot of the Lepide console: Audit successful and failed login attempts (Sign-in activity: Kelly.Maxwell)",
+  "bw": 640,
+  "bh": 335.1,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 392
+ },
+ "entra-id-auditing-2.svg": {
+  "page": "entra-id-auditing.html",
+  "alt": "Screenshot of the Lepide console: Entra ID permissions auditing (Entra ID role assignments, Monday 09:00, Today 10:07)",
+  "bw": 640,
+  "bh": 280,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 336
+ },
+ "entra-id-auditing-1.svg": {
+  "page": "entra-id-auditing.html",
+  "alt": "Screenshot of the Lepide console: Auditing Entra ID configuration changes (Entra ID configuration changes)",
+  "bw": 640,
+  "bh": 310.2,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 367
+ },
+ "exchange-auditing-7.svg": {
+  "page": "exchange-auditing.html",
+  "alt": "Screenshot of the Lepide console: Track database changes (Mailbox database changes)",
+  "bw": 640,
+  "bh": 310.2,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 367
+ },
+ "exchange-auditing-6.svg": {
+  "page": "exchange-auditing.html",
+  "alt": "Screenshot of the Lepide console: Monitor email content (Classified emails)",
+  "bw": 640,
+  "bh": 310.2,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 367
+ },
+ "exchange-auditing-5.svg": {
+  "page": "exchange-auditing.html",
+  "alt": "Screenshot of the Lepide console: Track mailbox activity (Mailbox activity)",
+  "bw": 640,
+  "bh": 310.2,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 367
+ },
+ "exchange-auditing-4.svg": {
+  "page": "exchange-auditing.html",
+  "alt": "Screenshot of the Lepide console: Audit server configuration settings (Exchange server configuration)",
+  "bw": 640,
+  "bh": 280,
+  "l": 28,
+  "t": 28,
+  "W": 711,
+  "H": 341
+ },
+ "exchange-auditing-3.svg": {
+  "page": "exchange-auditing.html",
+  "alt": "Screenshot of the Lepide console: Audit mailbox property changes (Mailbox: Lou.Bloom, Monday 09:00, Today 10:07)",
+  "bw": 640,
+  "bh": 280,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 336
+ },
+ "exchange-auditing-2.svg": {
+  "page": "exchange-auditing.html",
+  "alt": "Screenshot of the Lepide console: Audit Exchange mailbox access and logins (Mailbox access: Kelly.Maxwell)",
+  "bw": 640,
+  "bh": 335.1,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 392
+ },
+ "exchange-auditing-1.svg": {
+  "page": "exchange-auditing.html",
+  "alt": "Screenshot of the Lepide console: Audit Exchange mailbox permissions (Mailbox permission changes)",
+  "bw": 640,
+  "bh": 310.2,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 367
+ },
+ "file-server-auditing-4.svg": {
+  "page": "file-server-auditing.html",
+  "alt": "Screenshot of the Lepide console: Classify sensitive data (Data classified at creation)",
+  "bw": 640,
+  "bh": 310.2,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 367
+ },
+ "file-server-auditing-3.svg": {
+  "page": "file-server-auditing.html",
+  "alt": "Screenshot of the Lepide console: Audit and identify file server risks (File server risk summary)",
+  "bw": 640,
+  "bh": 280,
+  "l": 28,
+  "t": 28,
+  "W": 711,
+  "H": 341
+ },
+ "file-server-auditing-2.svg": {
+  "page": "file-server-auditing.html",
+  "alt": "Screenshot of the Lepide console: Proactively audit file and folder access/permissions (Access attempts: Lou.Bloom)",
+  "bw": 640,
+  "bh": 335.1,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 392
+ },
+ "file-server-auditing-1.svg": {
+  "page": "file-server-auditing.html",
+  "alt": "Screenshot of the Lepide console: Audit critical file server changes and interactions (All file server changes)",
+  "bw": 640,
+  "bh": 310.2,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 367
+ },
+ "lepide-ai-2.svg": {
+  "page": "lepide-ai.html",
+  "alt": "Screenshot of the Lepide console: AI audit log analysis with natural language security queries (Ask your audit data)",
+  "bw": 707.2,
+  "bh": 304.8,
+  "l": 28,
+  "t": 28,
+  "W": 764,
+  "H": 361
+ },
+ "lepide-ai-1.svg": {
+  "page": "lepide-ai.html",
+  "alt": "Screenshot of the Lepide console: Reduce alert fatigue with AI-powered security analytics (This morning's alerts)",
+  "bw": 707.2,
+  "bh": 523.6,
+  "l": 28,
+  "t": 28,
+  "W": 764,
+  "H": 797
+ },
+ "lepide-auditor-3.svg": {
+  "page": "lepide-auditor.html",
+  "alt": "Screenshot of the Lepide console: Ease your journey towards compliance (All file server interactions)",
+  "tab": "",
+  "bw": 707.2,
+  "bh": 565.1,
+  "l": 28,
+  "t": 28,
+  "W": 764,
+  "H": 622
+ },
+ "lepide-detect-3.svg": {
+  "page": "lepide-detect.html",
+  "alt": "Screenshot of the Lepide console: Advanced AI-led threat detection workflows (Threat detection workflow)",
+  "bw": 707.2,
+  "bh": 546.2,
+  "l": 28,
+  "t": 28,
+  "W": 764,
+  "H": 603
+ },
+ "lepide-detect-2.svg": {
+  "page": "lepide-detect.html",
+  "alt": "Screenshot of the Lepide console: Deploy pre-defined, AI-driven threat models (Threat models)",
+  "bw": 707.2,
+  "bh": 514.8,
+  "l": 28,
+  "t": 28,
+  "W": 764,
+  "H": 571
+ },
+ "lepide-detect-1.svg": {
+  "page": "lepide-detect.html",
+  "alt": "Screenshot of the Lepide console: Detect anomalies in user behavior (Anomaly analysis)",
+  "bw": 707.2,
+  "bh": 599.8,
+  "l": 28,
+  "t": 28,
+  "W": 764,
+  "H": 656
+ },
+ "lepide-protect-4.svg": {
+  "page": "lepide-protect.html",
+  "alt": "Screenshot of the Lepide console: Use policy management to revoke permissions (Create permissions policy)",
+  "bw": 707.2,
+  "bh": 426.7,
+  "l": 28,
+  "t": 28,
+  "W": 764,
+  "H": 483
+ },
+ "lepide-protect-3.svg": {
+  "page": "lepide-protect.html",
+  "alt": "Screenshot of the Lepide console: Delegate permissions management to team leaders (Team management)",
+  "bw": 707.2,
+  "bh": 505.9,
+  "l": 28,
+  "t": 28,
+  "W": 764,
+  "H": 562
+ },
+ "lepide-protect-2.svg": {
+  "page": "lepide-protect.html",
+  "alt": "Screenshot of the Lepide console: Remove inactive users to reduce your threat surface (Stale users across file servers)",
+  "bw": 707.2,
+  "bh": 657.2,
+  "l": 28,
+  "t": 28,
+  "W": 764,
+  "H": 714
+ },
+ "lepide-protect-1.svg": {
+  "page": "lepide-protect.html",
+  "alt": "Screenshot of the Lepide console: Identify and revoke excessive permissions using AI-led technology (Least privileges by shared folder)",
+  "bw": 707.2,
+  "bh": 554.8,
+  "l": 28,
+  "t": 28,
+  "W": 764,
+  "H": 611
+ },
+ "lepide-trust-3.svg": {
+  "page": "lepide-trust.html",
+  "alt": "Screenshot of the Lepide console: Spot data at risk (Share discovery)",
+  "bw": 707.2,
+  "bh": 318.9,
+  "l": 28,
+  "t": 28,
+  "W": 764,
+  "H": 375
+ },
+ "lepide-trust-2.svg": {
+  "page": "lepide-trust.html",
+  "alt": "Screenshot of the Lepide console: Revoke excessive permissions (Users with excessive permissions)",
+  "bw": 707.2,
+  "bh": 562.0,
+  "l": 28,
+  "t": 28,
+  "W": 764,
+  "H": 619
+ },
+ "lepide-trust-1.svg": {
+  "page": "lepide-trust.html",
+  "alt": "Screenshot of the Lepide console: Analyze permissions (Effective permissions)",
+  "bw": 707.2,
+  "bh": 557.1,
+  "l": 28,
+  "t": 28,
+  "W": 764,
+  "H": 614
+ },
+ "microsoft-365-auditing-5.svg": {
+  "page": "microsoft-365-auditing.html",
+  "alt": "Screenshot of the Lepide console: Identify Stale Data in SharePoint Online (Stale data in SharePoint Online)",
+  "bw": 640,
+  "bh": 280,
+  "l": 28,
+  "t": 28,
+  "W": 711,
+  "H": 341
+ },
+ "microsoft-365-auditing-4.svg": {
+  "page": "microsoft-365-auditing.html",
+  "alt": "Screenshot of the Lepide console: Identify Excessive Permissions to Implement Zero Trust (Excessive permissions)",
+  "bw": 640,
+  "bh": 280,
+  "l": 28,
+  "t": 28,
+  "W": 711,
+  "H": 341
+ },
+ "microsoft-365-auditing-3.svg": {
+  "page": "microsoft-365-auditing.html",
+  "alt": "Screenshot of the Lepide console: More than Just Microsoft 365 Auditing (Sign-in activity: Lou.Bloom)",
+  "bw": 640,
+  "bh": 335.1,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 392
+ },
+ "microsoft-365-auditing-2.svg": {
+  "page": "microsoft-365-auditing.html",
+  "alt": "Screenshot of the Lepide console: Identify Sensitive Data Being Shared and Lock it Down (Sales-targets.xlsx permissions, Before sharing, After sharing)",
+  "bw": 640,
+  "bh": 280,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 336
+ },
+ "microsoft-365-auditing-1.svg": {
+  "page": "microsoft-365-auditing.html",
+  "alt": "Screenshot of the Lepide console: See When Data is Shared Externally (External sharing in Microsoft 365)",
+  "bw": 640,
+  "bh": 310.2,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 367
+ },
+ "microsoft-365-copilot-security-1.svg": {
+  "page": "microsoft-365-copilot-security.html",
+  "alt": "Screenshot of the Lepide console: Dedicated Copilot security dashboard (Copilot security dashboard)",
+  "bw": 686.4,
+  "bh": 422.1,
+  "l": 28,
+  "t": 28,
+  "W": 743,
+  "H": 479
+ },
+ "sharepoint-auditing-8.svg": {
+  "page": "sharepoint-auditing.html",
+  "alt": "Screenshot of the Lepide console: Audit and Report on Stale Data (Stale data in SharePoint Online)",
+  "bw": 640,
+  "bh": 280,
+  "l": 28,
+  "t": 28,
+  "W": 711,
+  "H": 341
+ },
+ "sharepoint-auditing-7.svg": {
+  "page": "sharepoint-auditing.html",
+  "alt": "Screenshot of the Lepide console: Deliver improved insight, when you need it (SharePoint audit reporting)",
+  "bw": 640,
+  "bh": 280,
+  "l": 28,
+  "t": 28,
+  "W": 711,
+  "H": 341
+ },
+ "sharepoint-auditing-6.svg": {
+  "page": "sharepoint-auditing.html",
+  "alt": "Screenshot of the Lepide console: Display all SharePoint user profile changes (SharePoint user profile changes)",
+  "bw": 640,
+  "bh": 310.2,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 367
+ },
+ "sharepoint-auditing-5.svg": {
+  "page": "sharepoint-auditing.html",
+  "alt": "Screenshot of the Lepide console: Audit SharePoint configuration changes (Finance Site settings, Monday 09:00, Today 10:07)",
+  "bw": 640,
+  "bh": 280,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 336
+ },
+ "sharepoint-auditing-4.svg": {
+  "page": "sharepoint-auditing.html",
+  "alt": "Screenshot of the Lepide console: Spot users with excessive permissions (Excessive permissions in SharePoint)",
+  "bw": 640,
+  "bh": 280,
+  "l": 28,
+  "t": 28,
+  "W": 711,
+  "H": 341
+ },
+ "sharepoint-auditing-3.svg": {
+  "page": "sharepoint-auditing.html",
+  "alt": "Screenshot of the Lepide console: Keep track of permission changes (SharePoint permission changes)",
+  "bw": 640,
+  "bh": 310.2,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 367
+ },
+ "sharepoint-auditing-2.svg": {
+  "page": "sharepoint-auditing.html",
+  "alt": "Screenshot of the Lepide console: Audit SharePoint data access (SharePoint data access)",
+  "bw": 640,
+  "bh": 310.2,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 367
+ },
+ "sharepoint-auditing-1.svg": {
+  "page": "sharepoint-auditing.html",
+  "alt": "Screenshot of the Lepide console: See when data is shared externally (External sharing in SharePoint)",
+  "bw": 640,
+  "bh": 310.2,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 367
+ },
+ "sql-server-auditing-6.svg": {
+  "page": "sql-server-auditing.html",
+  "alt": "Screenshot of the Lepide console: Secure SQL Server audit delegation (Report access on the web console)",
+  "bw": 640,
+  "bh": 310.2,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 367
+ },
+ "sql-server-auditing-5.svg": {
+  "page": "sql-server-auditing.html",
+  "alt": "Screenshot of the Lepide console: Monitor the health of your SQL Server (Health of SQL01)",
+  "bw": 640,
+  "bh": 280,
+  "l": 28,
+  "t": 28,
+  "W": 711,
+  "H": 341
+ },
+ "sql-server-auditing-4.svg": {
+  "page": "sql-server-auditing.html",
+  "alt": "Screenshot of the Lepide console: Detect changes made to SQL logins (Login activity: svc-deploy)",
+  "bw": 640,
+  "bh": 335.1,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 392
+ },
+ "sql-server-auditing-3.svg": {
+  "page": "sql-server-auditing.html",
+  "alt": "Screenshot of the Lepide console: Track all SQL user modifications (SQL Server user changes)",
+  "bw": 640,
+  "bh": 310.2,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 367
+ },
+ "sql-server-auditing-2.svg": {
+  "page": "sql-server-auditing.html",
+  "alt": "Screenshot of the Lepide console: Audit SQL Server permission changes (SQL Server permission changes)",
+  "bw": 640,
+  "bh": 310.2,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 367
+ },
+ "sql-server-auditing-1.svg": {
+  "page": "sql-server-auditing.html",
+  "alt": "Screenshot of the Lepide console: In-Depth auditing of SQL configuration changes (All SQL Server changes)",
+  "bw": 640,
+  "bh": 310.2,
+  "l": 28,
+  "t": 28,
+  "W": 696,
+  "H": 367
+ },
+ "lepide-auditor-2a.svg": {
+  "page": "lepide-auditor.html",
+  "alt": "Screenshot of the Lepide console: Speed up and simplify IT management with instant visibility and control (Account lockouts)",
+  "tab": "Trace an account lockoutFind the source of an AD lockout, not just the fact of it.",
+  "bw": 707.2,
+  "bh": 369.8,
+  "l": 28,
+  "t": 28,
+  "W": 764,
+  "H": 426
+ },
+ "lepide-auditor-2b.svg": {
+  "page": "lepide-auditor.html",
+  "alt": "Screenshot of the Lepide console: Speed up and simplify IT management with instant visibility and control (Deleted objects)",
+  "tab": "Restore a deleted objectRoll back unwanted changes without a backup hunt.",
+  "bw": 707.2,
+  "bh": 369.8,
+  "l": 28,
+  "t": 28,
+  "W": 764,
+  "H": 426
+ },
+ "lepide-auditor-2c.svg": {
+  "page": "lepide-auditor.html",
+  "alt": "Screenshot of the Lepide console: Speed up and simplify IT management with instant visibility and control (Password reminders)",
+  "tab": "Send password remindersRemind users on a schedule, before tickets arrive.",
+  "bw": 707.2,
+  "bh": 429,
+  "l": 28,
+  "t": 28,
+  "W": 764,
+  "H": 485
+ },
+ "lepide-auditor-1a.svg": {
+  "page": "lepide-auditor.html",
+  "alt": "Screenshot of the Lepide console: Fast and simple change audit reports for user directories and file servers (All file server interactions)",
+  "tab": "All file server interactionsEvery copy, move and new folder, by user.",
+  "bw": 707.2,
+  "bh": 516.3,
+  "l": 28,
+  "t": 28,
+  "W": 764,
+  "H": 573
+ },
+ "lepide-auditor-1b.svg": {
+  "page": "lepide-auditor.html",
+  "alt": "Screenshot of the Lepide console: Fast and simple change audit reports for user directories and file servers (Failed logons)",
+  "tab": "Failed logonsWho failed, where, and the reason why.",
+  "bw": 707.2,
+  "bh": 516.3,
+  "l": 28,
+  "t": 28,
+  "W": 764,
+  "H": 573
+ },
+ "lepide-auditor-1c.svg": {
+  "page": "lepide-auditor.html",
+  "alt": "Screenshot of the Lepide console: Fast and simple change audit reports for user directories and file servers (All Entra ID changes)",
+  "tab": "All Entra ID changesUsers, groups and policies in your cloud directory.",
+  "bw": 707.2,
+  "bh": 516.3,
+  "l": 28,
+  "t": 28,
+  "W": 764,
+  "H": 573
+ },
+ "active-directory-security-tool-story-2.svg": {
+  "page": "active-directory-security-tool.html",
+  "alt": "Screenshot of the Lepide console: Who has admin rights (Easily audit the structure of your Active Directory)",
+  "bw": 584.3,
+  "bh": 320,
+  "l": 28,
+  "t": 28,
+  "W": 641,
+  "H": 376
+ },
+ "active-directory-security-tool-story-1.svg": {
+  "page": "active-directory-security-tool.html",
+  "alt": "Screenshot of the Lepide console: All object changes (Track and store all Active Directory events for future investigations)",
+  "bw": 584.3,
+  "bh": 334.2,
+  "l": 28,
+  "t": 28,
+  "W": 641,
+  "H": 391
+ },
+ "data-access-governance-story-4.svg": {
+  "page": "data-access-governance.html",
+  "alt": "Screenshot of the Lepide console: Permission changes (Keep on top of permission changes)",
+  "bw": 584.3,
+  "bh": 334.2,
+  "l": 28,
+  "t": 28,
+  "W": 641,
+  "H": 391
+ },
+ "data-access-governance-story-3.svg": {
+  "page": "data-access-governance.html",
+  "alt": "Screenshot of the Lepide console: Excessive permissions (Remediate over-permissioned users)",
+  "bw": 584.3,
+  "bh": 320,
+  "l": 28,
+  "t": 28,
+  "W": 641,
+  "H": 376
+ },
+ "data-access-governance-story-2.svg": {
+  "page": "data-access-governance.html",
+  "alt": "Screenshot of the Lepide console: Effective permissions · \\\\fs01\\Finance (Analyze effective permissions)",
+  "bw": 584.3,
+  "bh": 320,
+  "l": 28,
+  "t": 28,
+  "W": 641,
+  "H": 376
+ },
+ "data-access-governance-story-1.svg": {
+  "page": "data-access-governance.html",
+  "alt": "Screenshot of the Lepide console: Sensitive files and folders (Discover sensitive data)",
+  "bw": 584.3,
+  "bh": 346.7,
+  "l": 28,
+  "t": 28,
+  "W": 641,
+  "H": 403
+ },
+ "detect-and-prevent-insider-threats-story-5.svg": {
+  "page": "detect-and-prevent-insider-threats.html",
+  "alt": "Screenshot of the Lepide console: Compliance dashboard (Dedicated compliance dashboards)",
+  "bw": 584.3,
+  "bh": 320,
+  "l": 28,
+  "t": 28,
+  "W": 656,
+  "H": 376
+ },
+ "detect-and-prevent-insider-threats-story-4.svg": {
+  "page": "detect-and-prevent-insider-threats.html",
+  "alt": "Screenshot of the Lepide console: Threat model: mass file access (Automate threat response and containment)",
+  "bw": 584.3,
+  "bh": 342.8,
+  "l": 28,
+  "t": 28,
+  "W": 641,
+  "H": 399
+ },
+ "detect-and-prevent-insider-threats-story-3.svg": {
+  "page": "detect-and-prevent-insider-threats.html",
+  "alt": "Screenshot of the Lepide console: Audit trail · Lou.Bloom (Investigate incidents with full audit trails)",
+  "bw": 584.3,
+  "bh": 334.2,
+  "l": 28,
+  "t": 28,
+  "W": 641,
+  "H": 391
+ },
+ "detect-and-prevent-insider-threats-story-2.svg": {
+  "page": "detect-and-prevent-insider-threats.html",
+  "alt": "Screenshot of the Lepide console: Least privilege policy (Enforce least privilege to reduce risk)",
+  "bw": 584.3,
+  "bh": 320,
+  "l": 28,
+  "t": 28,
+  "W": 641,
+  "H": 376
+ },
+ "detect-and-prevent-insider-threats-story-1.svg": {
+  "page": "detect-and-prevent-insider-threats.html",
+  "alt": "Screenshot of the Lepide console: File reads · Lou.Bloom (Monitor the behavior of your privileged users)",
+  "bw": 584.3,
+  "bh": 320,
+  "l": 28,
+  "t": 28,
+  "W": 641,
+  "H": 376
+ },
+ "microsoft-365-copilot-security-story-3.svg": {
+  "page": "microsoft-365-copilot-security.html",
+  "alt": "Screenshot of the Lepide console: High-risk prompt detected (Copilot threat detection)",
+  "bw": 584.3,
+  "bh": 342.8,
+  "l": 28,
+  "t": 28,
+  "W": 641,
+  "H": 399
+ },
+ "microsoft-365-copilot-security-story-2.svg": {
+  "page": "microsoft-365-copilot-security.html",
+  "alt": "Screenshot of the Lepide console: Copilot users (Monitor Copilot access)",
+  "bw": 584.3,
+  "bh": 320,
+  "l": 28,
+  "t": 28,
+  "W": 641,
+  "H": 376
+ },
+ "microsoft-365-copilot-security-story-1.svg": {
+  "page": "microsoft-365-copilot-security.html",
+  "alt": "Screenshot of the Lepide console: Copilot conversation (Spot data access with complete conversation visibility)",
+  "bw": 584.3,
+  "bh": 320,
+  "l": 28,
+  "t": 28,
+  "W": 641,
+  "H": 376
+ },
+ "ransomware-protection-solution-story-9.svg": {
+  "page": "ransomware-protection-solution.html",
+  "alt": "Screenshot of the Lepide console: Incident report (Report with confidence)",
+  "bw": 584.3,
+  "bh": 335.7,
+  "l": 28,
+  "t": 28,
+  "W": 641,
+  "H": 392
+ },
+ "ransomware-protection-solution-story-8.svg": {
+  "page": "ransomware-protection-solution.html",
+  "alt": "Screenshot of the Lepide console: Classified files under threat (Identify the potential damage)",
+  "bw": 584.3,
+  "bh": 346.7,
+  "l": 28,
+  "t": 28,
+  "W": 641,
+  "H": 403
+ },
+ "ransomware-protection-solution-story-7.svg": {
+  "page": "ransomware-protection-solution.html",
+  "alt": "Screenshot of the Lepide console: Threat model: ransomware (Dedicated ransomware threat model)",
+  "bw": 584.3,
+  "bh": 342.8,
+  "l": 28,
+  "t": 28,
+  "W": 641,
+  "H": 399
+ },
+ "ransomware-protection-solution-story-6.svg": {
+  "page": "ransomware-protection-solution.html",
+  "alt": "Screenshot of the Lepide console: Anomaly · Ash.Williams (Identify changes in user behavior)",
+  "bw": 584.3,
+  "bh": 335.1,
+  "l": 28,
+  "t": 28,
+  "W": 641,
+  "H": 392
+ },
+ "ransomware-protection-solution-story-5.svg": {
+  "page": "ransomware-protection-solution.html",
+  "alt": "Screenshot of the Lepide console: Files and folders renamed (Spot files being renamed)",
+  "bw": 584.3,
+  "bh": 334.2,
+  "l": 28,
+  "t": 28,
+  "W": 641,
+  "H": 391
+ },
+ "ransomware-protection-solution-story-4.svg": {
+  "page": "ransomware-protection-solution.html",
+  "alt": "Screenshot of the Lepide console: Failed file reads · last hour (Detect failed file reads)",
+  "bw": 584.3,
+  "bh": 320,
+  "l": 28,
+  "t": 28,
+  "W": 641,
+  "H": 376
+ },
+ "ransomware-protection-solution-story-3.svg": {
+  "page": "ransomware-protection-solution.html",
+  "alt": "Screenshot of the Lepide console: Open shares (Open shares)",
+  "bw": 584.3,
+  "bh": 320,
+  "l": 28,
+  "t": 28,
+  "W": 641,
+  "H": 376
+ },
+ "ransomware-protection-solution-story-2.svg": {
+  "page": "ransomware-protection-solution.html",
+  "alt": "Screenshot of the Lepide console: Excessive permissions by user (Users with excessive permissions)",
+  "bw": 584.3,
+  "bh": 320,
+  "l": 28,
+  "t": 28,
+  "W": 641,
+  "H": 376
+ },
+ "ransomware-protection-solution-story-1.svg": {
+  "page": "ransomware-protection-solution.html",
+  "alt": "Screenshot of the Lepide console: Inactive users (Identify and disable inactive users)",
+  "bw": 584.3,
+  "bh": 320,
+  "l": 28,
+  "t": 28,
+  "W": 641,
+  "H": 376
+ }
+}

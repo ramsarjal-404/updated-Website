@@ -1,0 +1,85 @@
+/* Article hub (Blog, How-to, Cyber Learning, News, Knowledgebase): the Front page layout.
+   The newest item leads with its cover image, then the sliding tabs and search (assets/library.css) over a grid of cards
+   with the posts' own images. Paging and filtering: assets/library.js. */
+.ar a{color:inherit; text-decoration:none}
+.ar-h{font-size:13px; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color:#627188; margin:clamp(40px,6vh,60px) 0 6px}
+/* covers: the live og images (2:1); How-to's are screenshots, framed like an app window */
+.ar-img{position:relative; display:block; aspect-ratio:2/1; border-radius:14px; overflow:hidden; background:#EEF4FD}
+.ar-img img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:transform .8s cubic-bezier(.16,1,.3,1)}
+a:hover .ar-img img{transform:scale(1.04)}
+.ar-img.shot{background:#E6EDF8; padding:14px 14px 0}
+.ar-img.shot::before{content:""; position:absolute; left:14px; right:14px; top:14px; height:16px; border-radius:8px 8px 0 0; background:#fff; border-bottom:1px solid #D9E2EC; z-index:1;
+  background-image:radial-gradient(circle at 10px 8px,#E5372F 3px,transparent 3.5px),radial-gradient(circle at 22px 8px,#C9D6EE 3px,transparent 3.5px),radial-gradient(circle at 34px 8px,#C9D6EE 3px,transparent 3.5px)}
+.ar-img.shot img{inset:30px 14px 0; width:calc(100% - 28px); height:calc(100% - 30px); object-fit:cover; object-position:left top; box-shadow:0 10px 24px -14px rgba(16,36,71,.45)}
+a:hover .ar-img.shot img{transform:translateY(-4px)}
+.ar-fb svg{position:absolute; inset:0; width:100%; height:100%}
+.ar-fb svg.ar-lg{inset:auto; left:50%; top:50%; width:24%; height:auto; transform:translate(-50%,-50%); color:#fff}
+/* the lead */
+.ar-lead{display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:clamp(22px,3.5vw,52px); align-items:center; padding:clamp(14px,1.8vw,20px); border-radius:26px; background:#fff; border:1px solid #D9E2EC; transition:box-shadow .4s}
+.ar-lead:hover{box-shadow:0 30px 50px -34px rgba(16,36,71,.45)}
+.ar-lead .ar-img{border-radius:18px}
+.ar-lead > div{min-width:0; padding-right:clamp(0px,1.5vw,16px)}
+.ar-lead .lib-tt{margin-top:12px}
+.ar-lead h2{font:700 var(--fs-h2)/var(--lh-h2) var(--font); letter-spacing:-.03em; color:#102447; margin:4px 0 12px}
+.ar-x{font-size:15.5px; line-height:1.6; color:#334155; margin:0 0 18px}
+.ar-lead .ar-by,.ar-lead .ar-meta{margin-bottom:18px}
+/* author and date */
+.ar-by{display:flex; align-items:center; gap:10px}
+.ar-by img,.ar-by i{width:30px; height:30px; border-radius:50%; object-fit:cover; flex:none; display:inline-grid; place-items:center; background:#DCE8F8; color:#1C4599; font:800 11px "Open Sans",sans-serif; font-style:normal}
+.ar-by > span{display:flex; flex-direction:column; line-height:1.3}
+.ar-by b{font-size:13px; color:#102447}
+.ar-by small{font-size:12px; color:#627188}
+.ar-meta{display:flex; gap:8px; font-size:13px; font-weight:600; color:#627188}
+/* the grid */
+.ar-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px}
+.ar-card{display:flex; flex-direction:column; padding:12px 12px 18px; border-radius:20px; background:#fff; border:1px solid #D9E2EC; animation:libIn .45s cubic-bezier(.16,1,.3,1) backwards;
+  transition:transform .35s cubic-bezier(.16,1,.3,1), box-shadow .35s, border-color .35s}
+.ar-card:hover{transform:translateY(-4px); border-color:#C9D6EE; box-shadow:0 24px 40px -28px rgba(16,36,71,.45)}
+.ar-card[hidden]{display:none}
+.ar-card .lib-tt{margin:14px 6px 0}
+.ar-card h3{font:800 1.12rem/1.28 var(--font); letter-spacing:-.012em; color:#102447; margin:6px 6px 12px; transition:color .25s}
+.ar-card .ar-img + h3{margin-top:16px}
+.ar-card:hover h3{color:#1C4599}
+.ar-cx{font-size:14px; line-height:1.5; color:#334155; margin:-4px 6px 12px}
+.ar-foot{margin-top:auto; padding:12px 6px 0; border-top:1px solid #EEF1F7}
+.ar-card:focus-visible,.ar-lead:focus-visible{outline:2px solid #1C4599; outline-offset:4px}
+.ar-more{text-align:center; margin-top:30px}
+.ar-more button{border:1px solid #C9D6EE; background:#fff; color:#1C4599; font:800 14px "Open Sans",sans-serif; padding:13px 28px; border-radius:50px; cursor:pointer; transition:background .2s,border-color .2s}
+.ar-more button:hover{background:#EEF5FC; border-color:#1C4599}
+.ar-more button:focus-visible{outline:2px solid #1C4599; outline-offset:3px}
+.ar-more button[hidden]{display:none}
+/* knowledgebase: a docs landing */
+.kb-prods{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px}
+.kb-prod{display:grid; grid-template-columns:auto minmax(0,1fr) auto; grid-template-rows:auto auto; gap:6px 18px; align-items:center; padding:24px; border-radius:22px; background:#fff; border:1px solid #D9E2EC; transition:transform .35s cubic-bezier(.16,1,.3,1), box-shadow .35s}
+.kb-prod:hover{transform:translateY(-3px); box-shadow:0 24px 40px -28px rgba(16,36,71,.45)}
+.kb-ic{grid-row:span 2; display:grid; place-items:center; width:60px; height:60px; border-radius:16px; background:#EEF4FD}
+.kb-prod > span:nth-child(2){display:flex; flex-direction:column; gap:4px}
+.kb-prod b{font:800 1.25rem/1.2 var(--font); color:#102447}
+.kb-prod small{font-size:14px; color:#334155}
+.kb-prod em{font-style:normal; font-size:12px; font-weight:800; color:#627188; background:#F8FAFC; border-radius:50px; padding:4px 10px; align-self:start}
+.kb-prod .lib-rm{grid-column:2}
+.kb-secs{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; margin-top:14px}
+.kb-sec{padding:22px; border-radius:20px; background:#fff; border:1px solid #D9E2EC}
+.kb-sh{display:flex; justify-content:space-between; align-items:center; margin-bottom:10px}
+.kb-sh h3{margin:0; font:800 1.15rem/1.2 var(--font); color:#102447}
+.kb-sh em{font-style:normal; font-size:12px; font-weight:800; color:#1C4599; background:#EEF4FD; border-radius:50px; padding:3px 9px}
+.kb-sec ul{list-style:none; margin:0; padding:0}
+.kb-sec li a{display:flex; gap:10px; align-items:flex-start; padding:9px 8px; margin:0 -8px; border-radius:10px; font-size:14.5px; font-weight:600; color:#334155; transition:background .2s,color .2s}
+.kb-sec li a:hover{background:#F8FAFC; color:#1C4599}
+.kb-sec li svg{width:17px; height:17px; flex:none; margin-top:2px; fill:none; stroke:#1C4599; stroke-width:1.8; stroke-linejoin:round}
+.kb-all{display:inline-flex; margin-top:10px}
+.kb-pdf{margin:30px 0 0; padding:18px 22px; border-radius:16px; background:#EEF4FD; font-weight:600; color:#334155}
+.kb-pdf a{color:#1C4599; font-weight:800; text-decoration:underline; text-underline-offset:3px}
+@media (prefers-reduced-motion: reduce){ .ar-card{animation:none; transition:none} .ar-img img{transition:none} }
+@media (max-width:980px){ .ar-grid{grid-template-columns:repeat(2,minmax(0,1fr))} .kb-secs{grid-template-columns:1fr} }
+@media (max-width:760px){ .ar-lead{grid-template-columns:1fr} .kb-prods{grid-template-columns:1fr} }
+@media (max-width:600px){ .ar-grid{grid-template-columns:1fr} .kb-prod{grid-template-columns:auto minmax(0,1fr)} .kb-prod em{display:none} }
+/* How-to covers: each guide's own screen drawn as SVG (Windows consoles, PowerShell, SSMS, admin centres), the row it is about picked out */
+.ar-sk{background:#E6EDF8}
+.ar-sk .sc{position:absolute; left:5%; top:9%; width:90%; height:91%; border-radius:8px 8px 0 0; box-shadow:0 18px 30px -20px rgba(16,36,71,.55); transition:transform .6s cubic-bezier(.16,1,.3,1)}
+a:hover .ar-sk .sc{transform:translateY(-4px)}
+/* illustrations for stories without a photo (tools/news_art.py) */
+.ar-art .fl, .ar-art .fl2{transform-box:fill-box; transition:transform .9s cubic-bezier(.16,1,.3,1)}
+a:hover .ar-art .fl{transform:translateY(-6px)}
+a:hover .ar-art .fl2{transform:translate(5px,-5px)}
+@media (prefers-reduced-motion: reduce){ .ar-art .fl, .ar-art .fl2{transition:none} }

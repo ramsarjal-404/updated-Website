@@ -1,0 +1,59 @@
+/* Platform Overview hero (platform-overview.html): a working AI prompt with a customer file attached.
+   Switch the policy or the AI tool to see what happens to it; limit the file to see the data side.
+   The "prompt demo" hero. Script: assets/po-hero.js. Data in the demo is illustrative. */
+
+.ph{position:relative; isolation:isolate; overflow:hidden; background:var(--c-pale); text-align:center;
+  padding:calc(var(--header-h) + 56px + env(safe-area-inset-top,0px)) 0 clamp(48px,7vh,72px)}
+.ph h1{margin:0; font-size:clamp(42px,5.4vw,80px); line-height:1; letter-spacing:-.045em; font-weight:800; color:var(--ink); text-wrap:balance}
+.ph h1 span{color:var(--brand)}
+.ph p{margin:0}
+.ph .ph-lead{margin-top:14px; font-size:clamp(19px,1.75vw,25px); line-height:1.3; font-weight:700; letter-spacing:-.015em; color:var(--ink)}
+.ph .ph-lead span{color:var(--brand)}
+.ph .ctas{justify-content:center; margin-top:26px}
+.ph button{font-family:inherit; cursor:pointer}
+.ph :is(a,button):focus-visible{outline:3px solid var(--accent); outline-offset:3px}
+.ph svg.ic{width:1.25em; height:1.25em; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; flex:none}
+
+.pr-card{max-width:860px; margin:30px auto 0; background:#fff; border-radius:22px; text-align:left; box-shadow:0 30px 60px -38px rgba(16,36,71,.45)}
+.pr-in{padding:20px 22px 18px}
+.pr-tools{display:flex; flex-wrap:wrap; gap:6px; margin:-4px 0 14px -6px}
+.pr-tools button{display:inline-flex; align-items:center; gap:7px; padding:7px 12px; border:0; border-radius:20px; background:none; font-size:14px; font-weight:600; color:var(--muted); transition:background 180ms, color 180ms}
+.pr-tools button img{width:17px; height:17px}
+.pr-tools button[aria-pressed="true"]{background:var(--c-pale); color:var(--ink)}
+@media (hover:hover) and (pointer:fine){ .pr-tools button:hover{color:var(--ink)} }
+.pr-txt{min-height:1.5em; font-size:clamp(18px,1.6vw,21px); line-height:1.4; color:var(--ink); font-weight:500}
+.pr-txt i{display:inline-block; width:2px; height:1.1em; margin-left:2px; vertical-align:-.18em; background:var(--brand); animation:pr-caret 1s steps(1) infinite}
+@keyframes pr-caret{50%{opacity:0}}
+.pr-foot{display:flex; align-items:center; justify-content:space-between; gap:12px; margin-top:16px}
+.pr-file{position:relative; overflow:hidden; display:inline-flex; align-items:center; gap:10px; padding:8px 14px 8px 8px; border-radius:12px; background:var(--c-grey); box-shadow:inset 0 0 0 1px var(--ui-border); font-size:14px; font-weight:600; color:var(--ink); min-width:0}
+.pr-file > span:nth-child(2){overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.pr-xl{width:32px; height:32px; border-radius:8px; display:grid; place-items:center; flex:none; font-size:10.5px; font-weight:800; letter-spacing:.02em; color:#fff; background:#1D7A4B}
+.pr-file em{font-style:normal; font-size:13px; color:var(--risk-text); white-space:nowrap}
+.pr-file::after{content:""; position:absolute; inset:0 auto 0 0; width:44%; background:linear-gradient(90deg, transparent, rgba(46,152,212,.35)); transform:translateX(-110%)}
+.ph.scan .pr-file::after{animation:pr-scan .9s var(--ease-io)}
+@keyframes pr-scan{to{transform:translateX(260%)}}
+.pr-send{flex:none; width:44px; height:44px; border:0; border-radius:50%; background:var(--brand); color:#fff; display:grid; place-items:center; transition:transform 160ms var(--ease-out), background 200ms}
+.pr-send:hover{background:var(--brand-hover)} .pr-send:active{transform:scale(.95)} .pr-send svg{width:20px; height:20px}
+.pr-pol{display:flex; align-items:center; flex-wrap:wrap; gap:10px 16px; padding:14px 22px; background:#F5F9FE; border-top:1px solid var(--ui-border); font-size:14.5px; font-weight:600; color:var(--ink)}
+.pr-seg{display:inline-flex; padding:3px; border-radius:24px; background:#E2ECF8; margin-left:auto}
+.pr-seg button{border:0; background:none; padding:8px 16px; border-radius:20px; font-size:14px; font-weight:700; color:var(--fg); transition:background 180ms, color 180ms; white-space:nowrap}
+.pr-seg button[aria-checked="true"]{background:#fff; color:var(--brand); box-shadow:0 1px 4px rgba(16,36,71,.18)}
+.pr-out{display:grid; grid-template-columns:1fr 1fr; border-top:1px solid var(--ui-border)}
+.pr-out > div{padding:16px 22px 18px; font-size:14.5px; line-height:1.45; min-height:104px; color:var(--fg)}
+.pr-out > div + div{border-left:1px solid var(--ui-border)}
+.pr-out h2{margin:0 0 6px; font-size:13px; font-weight:600; letter-spacing:0; line-height:1.4; color:var(--muted)}
+.pr-out b{display:flex; align-items:center; gap:8px; font-size:16px; letter-spacing:-.01em; color:var(--ink)}
+.pr-out b.bad{color:var(--risk-text)} .pr-out b.warn{color:var(--warn-text)} .pr-out b.ok{color:var(--ok-text)}
+.pr-out p{margin-top:3px}
+.pr-fix{margin-top:2px; padding:2px 0; border:0; background:none; font-size:14.5px; font-weight:700; color:var(--brand); text-decoration:underline; text-underline-offset:3px}
+.pr-res{transition:opacity 200ms, transform 260ms var(--ease-out)}
+.ph.wait .pr-res{opacity:0; transform:translateY(6px)}
+
+@media (max-width:760px){
+  .pr-in{padding:16px} .pr-pol{padding:14px 16px} .pr-seg{margin-left:0; width:100%} .pr-seg button{flex:1; padding:9px 4px}
+  .pr-out{grid-template-columns:1fr} .pr-out > div{padding:14px 16px; min-height:0} .pr-out > div + div{border-left:0; border-top:1px solid var(--ui-border)}
+  .pr-file em{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .ph *,.ph *::after{animation:none!important; transition-duration:1ms!important}
+}

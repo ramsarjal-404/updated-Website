@@ -1,0 +1,38 @@
+/* Book a demo: what to expect, and the time picker after the form. The live demo: the one-field form. */
+.dm-expect{list-style:none; margin:10px 0 4px; padding:0; display:flex; flex-wrap:wrap; gap:6px 16px; font-size:13.5px; font-weight:600; color:#334155}
+.dm-expect li{display:inline-flex; align-items:center; gap:6px}
+.dm-expect svg,.cal-booked .dm-tick svg{width:16px; height:16px; fill:none; stroke:#2E7D32; stroke-width:2.6; stroke-linecap:round; stroke-linejoin:round}
+.cal{text-align:left}
+.cal h2{margin:0 0 6px}
+.cal-tz{margin:0 0 18px; font-size:14px; color:#627188}
+.cal fieldset{border:0; margin:0 0 16px; padding:0; min-width:0}
+.cal legend{padding:0; margin:0 0 8px; font-size:12px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; color:#627188}
+#calDays{display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:8px}
+#calSlots{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:8px}
+.cal-day,.cal-slot{position:relative; display:block; cursor:pointer}
+.cal-day input,.cal-slot input{position:absolute; inset:0; opacity:0; margin:0; cursor:inherit}
+.cal-day span,.cal-slot span{display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:44px; border:1px solid #D5DEEE; border-radius:12px; background:#fff;
+  font-size:14px; font-weight:700; color:#102447; transition:border-color 150ms, background 150ms}
+.cal-day span{padding:8px 4px}
+.cal-day small{font-size:11.5px; font-weight:700; color:#627188; text-transform:uppercase; letter-spacing:.06em}
+.cal-day:hover span,.cal-slot:hover span{border-color:#1C4599}
+.cal-day input:checked + span,.cal-slot input:checked + span{background:#102447; border-color:#102447; color:#fff}
+.cal-day input:checked + span small{color:#BFD3F5}
+.cal-day input:focus-visible + span,.cal-slot input:focus-visible + span{outline:2px solid #1C4599; outline-offset:2px}
+.cal-slot.off{cursor:not-allowed}
+.cal-slot.off span{background:#F4F6FA; border-style:dashed; color:#7A8399; text-decoration:line-through}
+.cal-ok{width:100%; margin-top:4px}
+.cal-ok:disabled{opacity:.55; cursor:not-allowed}
+.cal-alt{margin:12px 0 0; font-size:14px; color:#627188; text-align:center}
+.cal-booked{text-align:center}
+.cal-booked:focus,.cal:focus{outline:none}
+.ia-sub{margin:6px 0 0; font-size:14.5px; line-height:1.55; color:#627188}
+.ia-form .dm-go{width:100%; margin-top:14px}
+.ia-form .tr-assure{justify-content:center}
+.ia-opened{font-weight:700; color:#2E7D32}
+@media (max-width:520px){
+  #calDays{grid-template-columns:repeat(5,minmax(54px,1fr)); overflow-x:auto}
+  #calSlots{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+.dm-done .co-linkbtn{appearance:none; border:0; background:none; padding:4px 0; font:700 14px var(--font); color:#1C4599; text-decoration:underline; text-underline-offset:3px; cursor:pointer}
+.dm-done .co-note{margin:14px 0 0; font-size:13px; color:#627188}
