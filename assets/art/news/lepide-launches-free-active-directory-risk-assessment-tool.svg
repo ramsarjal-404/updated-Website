@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice"><defs>
+  <linearGradient id="prisCF" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B2C9FF"/><stop offset="1" stop-color="#5F86F4"/></linearGradient>
+  <linearGradient id="prisCW" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D3E0FF"/></linearGradient>
+  <linearGradient id="prisCB" x1="0" y1="0" x2=".5" y2="1"><stop offset="0" stop-color="#8CB1FF"/><stop offset="1" stop-color="#2D57DB"/></linearGradient>
+  <linearGradient id="prisCN" x1="0" y1="0" x2=".5" y2="1"><stop offset="0" stop-color="#3D69EE"/><stop offset="1" stop-color="#0F2A80"/></linearGradient>
+  <linearGradient id="prisCH" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <filter id="prisCZ" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="34"/></filter>
+  <filter id="prisCS" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#061447" flood-opacity=".38"/></filter>
+</defs>
+<rect width="600" height="300" fill="url(#prisCF)"/>
+<circle cx="150" cy="40" r="150" fill="#F2F6FF" opacity=".7" filter="url(#prisCZ)"/>
+<circle cx="520" cy="290" r="130" fill="#0A1959" opacity=".25" filter="url(#prisCZ)"/>
+<g fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="1.5"><circle cx="470" cy="320" r="150"/><circle cx="470" cy="320" r="215"/><circle cx="470" cy="320" r="280"/></g>
+<g class="fl"><g filter="url(#prisCS)"><path d="M168 214a132 132 0 0 1 264 0z" fill="url(#prisCW)"/></g>
+  <path d="M170 213a130 130 0 0 1 260 0" fill="none" stroke="#fff" stroke-width="2"/>
+  <path d="M204.2 207.3A96 96 0 0 1 246.3 134.4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#C9D8FF" stroke-width="20"/>
+  <path d="M254.9 129.2A96 96 0 0 1 339.0 126.3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="url(#prisCB)" stroke-width="20"/>
+  <path d="M348.0 130.9A96 96 0 0 1 395.5 204.0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="url(#prisCN)" stroke-width="20"/>
+  <path d="M300 214L363.0 164.7" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#0A1959" stroke-width="8"/>
+  <circle cx="300" cy="214" r="15" fill="url(#prisCN)" stroke="#fff" stroke-width="3"/></g>
+<g class="fl"><g transform="rotate(10 483.0 97.0)"><g filter="url(#prisCS)"><rect x="448" y="62" width="70" height="70" rx="19" fill="url(#prisCN)"/></g><rect x="452" y="66" width="62" height="32" rx="15" fill="url(#prisCH)" opacity=".8"/><rect x="448.75" y="62.75" width="68.5" height="68.5" rx="19" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1.5"/><path d="M483 80l17 29h-34z" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#fff" stroke-width="4.5"/><path d="M483 91v7M483 103v.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#fff" stroke-width="4.5"/></g></g>
+<g class="fl"><g transform="rotate(-12 120.0 116.0)"><g filter="url(#prisCS)"><rect x="92" y="88" width="56" height="56" rx="16" fill="url(#prisCW)"/></g><rect x="96" y="92" width="48" height="26" rx="12" fill="url(#prisCH)" opacity=".8"/><rect x="92.75" y="88.75" width="54.5" height="54.5" rx="16" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1.5"/><circle cx="120" cy="106" r="6" fill="#2D57DB"/><circle cx="107" cy="126" r="5" fill="#8CB1FF"/><circle cx="133" cy="126" r="5" fill="#8CB1FF"/><path d="M120 112l-11 10M120 112l11 10" stroke="#2D57DB" stroke-width="2.5"/></g></g>
+<path transform="translate(420 252) scale(0.7)" d="M0-12c1.5 8 4 10.5 12 12-8 1.5-10.5 4-12 12-1.5-8-4-10.5-12-12 8-1.5 10.5-4 12-12z" fill="#fff" opacity="0.9"/><path transform="translate(196 60) scale(0.7)" d="M0-12c1.5 8 4 10.5 12 12-8 1.5-10.5 4-12 12-1.5-8-4-10.5-12-12 8-1.5 10.5-4 12-12z" fill="#fff" opacity="0.8"/></svg>

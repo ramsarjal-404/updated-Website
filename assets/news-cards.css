@@ -33,3 +33,10 @@
   .ar-lead.np > div{min-height:0}
   .ar-lead.np h2{margin-top:6px}
 }
+/* the cover art is an image file, not inline SVG: its soft glows and shadows are SVG filters, which the browser recomputed
+   whenever a cover scrolled into view and made scrolling stutter; as an image it is drawn once. The whole picture drifts
+   up a little on hover, in place of the old per-shape lift */
+.ar-fb img.ar-art{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; transition:transform .9s cubic-bezier(.16,1,.3,1)}
+.np-cov{overflow:hidden}
+@media (hover:hover){ a:hover .ar-fb img.ar-art{transform:scale(1.035) translateY(-4px)} }
+@media (prefers-reduced-motion: reduce){ .ar-fb img.ar-art{transition:none} }

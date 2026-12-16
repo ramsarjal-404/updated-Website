@@ -118,3 +118,7 @@
 .lcv--iso{background:#0A0D35}
 .lcv--iso .lcv-art{position:absolute; inset:0; width:100%; height:100%; transform:none; right:auto; top:0; display:block; opacity:1}
 .dx-lead-img.dx-cover > img{aspect-ratio:12/5; height:auto}
+/* most covers are image files (assets/art/covers): the inline art's blur and shadow effects were recomputed whenever a
+   cover scrolled into view, which made scrolling stutter; an image is drawn once. It fills the frame the way the inline
+   art's preserveAspectRatio="xMidYMid slice" did */
+.lcv--iso img.lcv-art{object-fit:cover}

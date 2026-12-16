@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice"><defs>
+  <linearGradient id="psecLF" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3567EA"/><stop offset="1" stop-color="#0D2B7E"/></linearGradient>
+  <linearGradient id="psecLW" x1="0" y1="0" x2=".4" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#D3E0FF"/></linearGradient>
+  <linearGradient id="psecLB" x1="0" y1="0" x2=".5" y2="1"><stop offset="0" stop-color="#8CB1FF"/><stop offset="1" stop-color="#2D57DB"/></linearGradient>
+  <linearGradient id="psecLN" x1="0" y1="0" x2=".5" y2="1"><stop offset="0" stop-color="#3D69EE"/><stop offset="1" stop-color="#0F2A80"/></linearGradient>
+  <linearGradient id="psecLH" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <filter id="psecLZ" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="34"/></filter>
+  <filter id="psecLS" x="-40%" y="-40%" width="180%" height="190%"><feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#061447" flood-opacity=".38"/></filter>
+</defs>
+<rect width="600" height="300" fill="url(#psecLF)"/>
+<circle cx="150" cy="40" r="150" fill="#7FB0FF" opacity=".7" filter="url(#psecLZ)"/>
+<circle cx="520" cy="290" r="130" fill="#0A1959" opacity=".25" filter="url(#psecLZ)"/>
+<g fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="1.5"><circle cx="470" cy="320" r="150"/><circle cx="470" cy="320" r="215"/><circle cx="470" cy="320" r="280"/></g>
+<g class="fl2"><g transform="rotate(-14 210.0 152.0)"><g filter="url(#psecLS)"><rect x="150" y="92" width="120" height="120" rx="30" fill="url(#psecLB)"/></g><rect x="154" y="96" width="112" height="55" rx="26" fill="url(#psecLH)" opacity=".8"/><rect x="150.75" y="92.75" width="118.5" height="118.5" rx="30" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1.5"/></g></g>
+<g class="fl"><g transform="translate(300 150)"><g filter="url(#psecLS)"><path d="M0-92c27 21 58 31 92 31v62c0 60-39 99-92 120-53-21-92-60-92-120v-62c34 0 65-10 92-31z" fill="url(#psecLW)"/></g>
+  <path d="M0-74c23 17 49 26 76 27v53c0 50-32 82-76 100-44-18-76-50-76-100v-53c27-1 53-10 76-27z" fill="none" stroke="#fff" stroke-width="2" opacity=".9"/>
+  <path d="M-34 4l24 24 46-50" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="url(#psecLN)" stroke-width="17"/></g></g>
+<g class="fl"><g transform="rotate(10 455.0 101.0)"><g filter="url(#psecLS)"><rect x="418" y="64" width="74" height="74" rx="20" fill="url(#psecLW)"/></g><rect x="422" y="68" width="66" height="34" rx="16" fill="url(#psecLH)" opacity=".8"/><rect x="418.75" y="64.75" width="72.5" height="72.5" rx="20" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1.5"/><g transform="translate(455 101) rotate(-45)"><rect x="-26" y="-10" width="52" height="20" rx="10" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#2D57DB" stroke-width="4"/><path d="M-4-10v20M4-10v20" stroke="#2D57DB" stroke-width="3"/></g></g></g>
+<g class="fl"><g transform="rotate(-8 477.0 199.0)"><g filter="url(#psecLS)"><rect x="446" y="168" width="62" height="62" rx="18" fill="url(#psecLN)"/></g><rect x="450" y="172" width="54" height="29" rx="14" fill="url(#psecLH)" opacity=".8"/><rect x="446.75" y="168.75" width="60.5" height="60.5" rx="18" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1.5"/><path d="M480 184l-12 17h11l-4 14 13-18h-11z" fill="#fff"/></g></g>
+<path transform="translate(112 70) scale(1)" d="M0-12c1.5 8 4 10.5 12 12-8 1.5-10.5 4-12 12-1.5-8-4-10.5-12-12 8-1.5 10.5-4 12-12z" fill="#fff" opacity="0.9"/><path transform="translate(520 46) scale(0.7)" d="M0-12c1.5 8 4 10.5 12 12-8 1.5-10.5 4-12 12-1.5-8-4-10.5-12-12 8-1.5 10.5-4 12-12z" fill="#fff" opacity="0.7"/><path transform="translate(384 252) scale(0.6)" d="M0-12c1.5 8 4 10.5 12 12-8 1.5-10.5 4-12 12-1.5-8-4-10.5-12-12 8-1.5 10.5-4 12-12z" fill="#fff" opacity="0.6"/></svg>
