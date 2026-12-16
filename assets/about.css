@@ -53,3 +53,8 @@
 .ab-vb .ab-pl{left:auto; top:8%; right:5%; margin:0; width:12%; height:auto; aspect-ratio:1; min-width:52px}
 .ab-vb .ab-pl svg{width:38%; height:38%}
 @media (prefers-reduced-motion: reduce){ .ab-wall{transition:none} }
+/* awards: the badges as they appear on lepide.com, each on its own white tile (the source images are 123px wide, so they are never scaled up) */
+.ab-aw-list{display:flex; flex-wrap:wrap; gap:16px; margin:26px 0 0; padding:0; list-style:none}
+.ab-aw-list li{display:grid; place-items:center; width:180px; height:148px; border:1px solid #D9E2EC; border-radius:20px; background:#fff}
+.ab-aw-list img{width:123px; height:auto}
+@media (max-width:560px){ .ab-aw-list{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px} .ab-aw-list li{width:auto; height:132px} }
