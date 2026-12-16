@@ -296,8 +296,15 @@
   // the header sits just under the bar, and slides up with it as the page scrolls. The bar is drawn over the top of the first
   // section, which keeps the bar's height as a transparent top border (nav.css), so its background shows through
   const main = document.querySelector('main');
+  // the scroll offset is written only on the few elements that use it (the header and any sticky side panel), never on the
+  // root: a root custom property is inherited by the whole page, so changing it each scroll step made the browser restyle and
+  // repaint everything, including the blurred cover art, and scrolling near the top stuttered
+  const offEls = () => document.querySelectorAll('.nv, .cv-side');
+  let lastH = '', lastOff = '';
+  const setOff = v => { lastOff = v; offEls().forEach(el => el.style.setProperty('--ab-off', v)); };
   const sync = () => { if (html.classList.contains('ab-closing')) return; const h = bar.isConnected ? bar.offsetHeight : 0;
-    html.style.setProperty('--ab-h', h + 'px'); html.style.setProperty('--ab-off', Math.max(0, h - scrollY) + 'px'); };
+    if (h + 'px' !== lastH) { lastH = h + 'px'; html.style.setProperty('--ab-h', lastH); html.style.setProperty('--ab-off', lastH); }
+    const off = Math.max(0, h - scrollY) + 'px'; if (off !== lastOff) setOff(off); };
   addEventListener('scroll', sync, { passive: true }); addEventListener('resize', sync); sync();
   // The page is laid out in its final place from the first frame, so nothing moves in layout terms (Core Web Vitals count
   // layout moves as layout shift even when a transform hides them). ab.js drew the bar, the header and the page pulled
@@ -330,8 +337,8 @@
   // close: remembered for this visitor, and the bar folds up out of the way
   bar.querySelector('.ab-x').addEventListener('click', () => {
     try { localStorage.setItem('lp-ab', AB.id); } catch (e) {}
-    html.classList.add('ab-closing'); html.style.setProperty('--ab-h', '0px'); html.style.setProperty('--ab-off', '0px');
-    const done = () => { bar.remove(); html.classList.remove('has-ab', 'ab-closing'); html.style.removeProperty('--ab-h'); html.style.removeProperty('--ab-off'); dispatchEvent(new Event('lp-ab-closed')); };
+    html.classList.add('ab-closing'); html.style.setProperty('--ab-h', '0px'); html.style.setProperty('--ab-off', '0px'); setOff('0px');
+    const done = () => { bar.remove(); html.classList.remove('has-ab', 'ab-closing'); html.style.removeProperty('--ab-h'); html.style.removeProperty('--ab-off'); offEls().forEach(el => el.style.removeProperty('--ab-off')); dispatchEvent(new Event('lp-ab-closed')); };
     calm ? done() : setTimeout(done, 350);
     (nv.querySelector('.nv-cta') || document.getElementById('main') || document.body).focus?.();
   });
